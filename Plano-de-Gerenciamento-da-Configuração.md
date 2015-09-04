@@ -34,7 +34,9 @@ Será utilizado o GitHub como ferramenta de apoio para a gerência de configura�
 #### 3.                 Processo de utilização do repositório
 ##### 3.1               Política de branches       
 Serão mantidas duas branches fixas no repositório, as branches master e approval. A branch master armazenará o código revisado e estável da aplicação, enquanto a branch approval armazenará o código produzido pela equipe que ainda necessita de revisão. Após a aprovação do código da branch approval pela equipe de gerência, a branch master será atualizada com o novo código.
+
 Para cada issue a ser resolvida, deve-se criar uma branch, dentro da branch approval, com o número da respectiva issue, seguindo o seguinte padrão: ‘issueXXX’, onde ‘XXX’ corresponde ao número da issue.
+
 Após a mesclagem da branch issueXXX com a branch approval, a branch issueXXX deve ser apagada do repositório.
 
 
