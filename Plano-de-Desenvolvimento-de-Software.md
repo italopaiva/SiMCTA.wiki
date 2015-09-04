@@ -58,9 +58,7 @@ Esse plano será revisado e refinado, quando necessário, ao final de cada itera
 
 #### 3.                  Organização do Projeto
 ##### 3.1               Estrutura Organizacional
-A equipe de trabalho do projeto é estruturada da seguinte forma:
-**[Descreva a estrutura organizacional da equipe do projeto, incluindo as autoridades de gerenciamento e outras autoridades de revisão.]**
-
+A equipe de trabalho do projeto é estruturada de modo a permitir que todos do grupo trabalhem igualmente. Assim foi definido que a cada iteração terá uma dupla de gerentes que ficará responsável por planejar, acompanhar e verificar a iteração. Essa estrutura pode ser vista na imagem seguinte.
 ##### 3.2               Interfaces Externas
 O projeto possui uma interface de comunicação externa com a interessada no projeto Milene Serrado, que é responsável por monitorar e acompanhar o projeto, dessa forma A aprovação do projeto é realizada por ela.
 
