@@ -23,10 +23,10 @@ Para o plano de desenvolvimento de software do SiMCTA foram considerado os segui
 
 
 ##### 1.3               Definições, Acrônimos e Abreviações
-Consultar [Documento de Visão]**(Colocar link do visão)**, seção Glossário.
+Consultar [Documento de Visão](https://github.com/italopaiva/SiMCTA/wiki/Documento-de-Vis%C3%A3o), seção Glossário.
 
 ##### 1.4               Referências
-[Documento de Visão]**(Colocar link do visão)**
+[Documento de Visão](https://github.com/italopaiva/SiMCTA/wiki/Documento-de-Vis%C3%A3o)
 
 ##### 1.5               Visão Geral
 Os aspectos, presentes nesse documento, definidos para o projeto são:
