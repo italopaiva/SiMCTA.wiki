@@ -137,7 +137,7 @@ O gerenciamento de requisitos será realizado através do sistema de issues do G
 
 ·         **Controle de Programação:** 
 
-Para padronização do desenvolvimento do sistema, o código-fonte do sistema deve seguir a [folha de estilo]**(COLOCAR LINK)** definida. 
+Para padronização do desenvolvimento do sistema, o código-fonte do sistema deve seguir a [folha de estilo](Folha-de-estilos) definida. 
 
 O controle do desenvolvimento também será realizado através da gerência de configuração definida.
 
@@ -155,4 +155,4 @@ Baixa|Médio|Mudança do escopo ao longo do desenvolvimento do projeto|Deixar um
 
 ·        ** Gerenciamento de Configuração: **
 
-A Gerência de configuração do projeto pode ser vista no [Plano de Gerenciamento da Configuração]** (colocar link)**.
+A Gerência de configuração do projeto pode ser vista no [Plano de Gerenciamento da Configuração](Plano-de-Gerenciamento-da-Configuração).
