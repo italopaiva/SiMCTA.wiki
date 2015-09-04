@@ -1,5 +1,5 @@
 # SiMCTA
-## Plano de Iteração
+## Planos de Iteração
  
 Aqui estão presentes os planos de todas as iterações planejadas seguindo o Processo Unificado Ágil.
 
