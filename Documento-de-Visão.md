@@ -8,6 +8,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 02/09/2015|1.0|Criação do documento|Edson, Emilie, Hugo, Ítalo
+03/09/2015|1.0|Adição do estudo de softwares concorrentes gratuitos| Edson 
 
 #### 1. Introdução
 O objetivo deste documento é estabelecer uma visão do SiMCTA que visa solucionar o problema da ineficiência na gestão de matrículas que o Centro de Treitamento Automotivo (CTA) enfrenta atualmente. Com isso, esse documento apresenta as necessidades macro do CTA, características gerais e envolvidos. 
@@ -75,31 +76,39 @@ Controlar as turmas|Dificuldade no acompanhamento das informações sobre turmas
 Conhecer os cursos existentes|Visualização de informações desatualizadas sobre os cursos|Média|Documentos que possuem todos os dados sobre os cursos em diferentes versões|Sistema que o usuário tenha acesso aos dados sobre os cursos na sua versão mais atual
 
 ##### 3.5 Alternativas e Concorrência
-###### 3.5.1 Compra de um software já existente.
-Há uma grande oferta de sistemas de gerenciamento escolar pagos. Geralmente, eles já atendem a muitas instituições de ensino e detêm grande experiência no domínio escolar. Exemplos:
+###### 3.5.1 Aquisição de um software já existente
+Há uma grande oferta de sistemas de gerenciamento escolar pagos. Geralmente, as empresas que oferecem soluções de software em gerenciamento escolar já atendem a muitas instituições de ensino e detêm grande experiência no domínio escolar. A maioria das soluções pagas já estão construídas e são oferecidas na plataforma web. Elas oferecem várias opções de personalização, e algumas ainda podem ser customizadas de acordo com o cliente. Exemplos:
+
 
 **iScholar Gestão Escolar -** “sistema integrado de gestão escolar que atende as necessidades de todos os departamentos de uma instituição de ensino. É uma ferramenta poderosa que pode ser utilizada por instituições de grande, médio e pequeno porte, e de vários segmentos, como cursos de idiomas, creches, infantis, pré-escolas, fundamental, médio, pré-vestibulares, profissionalizantes, preparatórias para concursos públicos, entre outras.”
 
 **Mannesoft PRIME Gestão Escolar -** um sistema de gestão, desenvolvido especialmente para a área educacional. Um ERP Educacional para você, gestor de instituições de ensino, que precisa suprir suas necessidades.
-Software Unicollege para Gestão Educacional - “Sistema destinado a instituições de ensino que permite integrar os diversos processos organizacionais, oferecendo rapidez no atendimento ao cliente e facilidade na obtenção de informações para tomada de decisões.” (Datalógica Informática).
+
+**Software Unicollege para Gestão Educacional -** “Sistema destinado a instituições de ensino que permite integrar os diversos processos organizacionais, oferecendo rapidez no atendimento ao cliente e facilidade na obtenção de informações para tomada de decisões.” (Datalógica Informática).
 
 Apesar de diferentes, a maioria das soluções de sistemas de gerenciamento escolar têm características semelhantes. Em geral, elas apresentam as seguintes vantagens e desvantagens:
 a. Vantagens
 * Grande experiência no domínio escolar.
 * Soluções configuráveis e flexíveis, podendo se adaptar às características da escola, tais como horários, grades curriculares, calendários escolares e cálculo de notas finais.
 * Opções de softwares on-line, acessíveis por meio da internet.
+* Suporte técnico especializado.
 b. Desvantagens
 * Soluções muito robustas para o contexto em questão.
 * Alto custo de compra e manutenção.
 
-###### 3.5.2 Implantação de um software gratuito.
+###### 3.5.2 Implantação de um software gratuito
+A principal solução de gerenciamento escolar gratuita existente é o i-Educar. Porém, sua implementação é voltada para atender às necessidades governamentais, especificamente, às necessidades dos municípios, centralizando as informações educacionais na esfera municipal. Outra solução interessante é o fedena, um sistema de código aberto, desenvolvido em Ruby on Rails para gerenciamento de alunos e professores muito poderoso e repleto de recursos avançados para controle de escolas, universidade e demais entidades de ensino. Ele pode ser baixado e utilizado livremente, sem nenhum tipo de taxa ou pagamento.Há também uma versão comercial que pode ser adquirida, e assim, os desenvolvedores prestam o suporte necessário para novos usuários.
+Os demais softwares gratuitos são pouco conhecidos, têm implementações restritas a um tema específico (ex.: organização de horário de turmas) e suporte ineficiente ou inexistente. Exemplo: FED - Sistema programador de horários para instituições de ensino em geral. Leve e simples, mas com muitas funcionalidades relativas a organização de horários.
+Principais características da maioria dos softwares gratuitos de gerenciamento escolar:
+
 a. Vantagens
-* Grande experiência no domínio escolar.
-* Soluções configuráveis e flexíveis, podendo se adaptar às características da escola, tais como horários, grades curriculares, calendários escolares e cálculo de notas finais.
-* Opções de softwares on-line, disponíveis por meio da internet.
+* Baixo ou nenhum custo de aquisição.
+* Soluções mais simples.
 
 b. Desvantagens
-
+* Pouco ou nenhum suporte técnico.
+* Em geral, soluções bastante limitadas.
+* Softwares não customizados.
 
 #### 4. Visão Geral do Produto
 O software SiMCTA auxiliará o CTA Cursos no gestão dos seus alunos, cursos, professores, turmas e pagamentos, permitindo a matrícula informatizada dos alunos nos cursos ou pacotes de cursos, expedição de certificados, criação e gerenciamento das turmas e acompanhamento dos pagamentos realizados.
@@ -142,3 +151,8 @@ Nessa seção estão definidos termos pertencentes ao domínio do projeto.
 **Informação adicional:** Esse conjunto de cursos possui um desconto no valor total.
 
 **Exemplo:** Pacote de instalação de acessórios é constituído pelos cursos de Instalação de Som Automotivo, Personalização de Som Automotivo, Alarme, Vidro e Trava Elétrica e Aplicação de Películas.
+
+#### 8. Referências Bibliográficas
+Datalógica Informática. Software Unicollege. 2015. 
+
+Disponível em: <http://datalogica.net/html/gestao_educational.htm>
