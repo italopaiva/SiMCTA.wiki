@@ -6,122 +6,94 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 04/09/2015|1.0|Criação do documento|Emilie Morais
 
-#### 1. Arquivos
+#### 1. Idioma
+* O idioma utilizado deve ser o inglês.
 
-*O nome do arquivo deve ser o mesmo nome da classe pública que o arquivo abriga.
+#### 2. Arquivos
 
-*O arquivo deve conter, em ordem:
-1. Declaração dos pacotes;
-2. Declaração das importações;
-3. Somente uma classe pública;
+* O nome do arquivo deve ser o mesmo nome da classe pública que o arquivo abriga.
 
-#### 2. Pacotes (_Package Statement_)
+* O arquivo deve conter, em ordem:
 
-O limite de caracteres por linha não se aplica à declaração de pacotes.
-Os pacotes são declarados após qualquer comentário inicial em um arquivo fonte.
-Pacotes do tipo “java.<nome do pacote>” são listados primeiro, seguidos das classes  das extensões de Java (pacotes do tipo “javax.<nome do pacote>”) e, por último, os pacotes das classes específicas do sistema e outras API’s utilizadadas.
+  1. Declaração dos pacotes;
+  2. Declaração das importações;
+  3. Somente uma classe pública;
 
+#### 3. Pacotes (_Package Statement_)
 
-Importações (import statement)
+* Os pacotes são declarados após qualquer comentário inicial em um arquivo fonte.
+* Pacotes do tipo “java.<nome do pacote>” são listados primeiro, seguidos das classes  das extensões de Java (pacotes do tipo “javax.<nome do pacote>”) e, por último, os pacotes das classes específicas do sistema e outras API’s utilizadas.
 
-O limite de caracteres por linha não se aplica à declaração de importações.
-São declaradas após os pacotes.
+#### 4. Importações (_Import Statement_)
 
-Declaração de Classes
+* São declaradas após os pacotes.
 
-Os nomes das classes devem começar com letra maiúscula, devem estar no singular e não podem ser abreviados.
-Para nomes com mais de uma palavra, cada palavra adicional também deve começar com letra maiúscula;
-Não deve se usar preposições, artigos e qualquer tipo de caractere específico de uma língua (como o ‘ç’, por exemplo).
+#### 5. Declaração de Classes
+* Os nomes das classes devem começar com letra maiúscula, devem estar no singular e não podem ser abreviados.
+* Para nomes com mais de uma palavra, cada palavra adicional também deve começar com letra maiúscula.
 
-Ordem dos membros da classe
+#### 6. Ordem dos membros da classe
+* Após a declaração do nome da classe e de seus supertipos, segue-se a ordem a seguir de declarações:
+  1. Comentários de implementação, se houver;
+  2. Constantes;
+  3. Variáveis de classe (modificador static);
+  4. Variáveis de instância;
+  5. Construtores;
+  6. Métodos;
 
-Após a declaração do nome da classe e de seus supertipos, segue-se a ordem a seguir de declarações:
-Comentários de implementação, se houver;
-Constantes;
-Variáveis de classe (modificador static);
-Variáveis de instância;
-Construtores;
-Métodos;
-Quanto aos modificadores de acesso, segue-se a seguinte ordem:
-Públicas (public);
-Protegidas (protected);
-Sem modificadores;
-Privadas (private);
+  _Exemplo 1:_
+           
+           // Nome do arquivo = FirstClass.java
 
-Exemplo 1:
-// Nome do arquivo = FirstClass.java
+           package mvc.model;
 
-package mvc.model;
+           import java.util.Scanner;
 
-import java.util.Scanner;
-
-public class FirstClass
-{
-	private String nomeCliente;
-	
-	
-public void cadastrarCliente ()
-{
-	// Corpo do método
-}
-}
+           public class FirstClass{
+  	   
+           private String ClientName;
+		
+                      public void registerClient (){
+           	           // Method body
+                      }
+           }
 
 
-VÁRIAVEIS
+#### 7. Variáveis
 
-Deve ser feita apenas uma declaração por linha.
+* Deve ser feita apenas uma declaração por linha.
+* Para variáveis de instância e de classe:
+   1. Todas as variáveis devem ter nomes significativos, sem abreviações (exceto em casos de componentes visuais).
+   2. Todas as variáveis formadas por uma única palavra devem ser escritas somente com letras minúsculas. As que são formadas por mais de uma palavra são escritas com a primeira letra em maiúscula de cada palavra adicional (padrão _lowerCamelCase_).
 
-Para variáveis de instância e de classe:
-Todas as variáveis devem ter nomes significativos, sem abreviações (exceto em casos de componentes visuais).
-Todas as variáveis formadas por uma única palavra devem ser escritas somente com letras minúsculas. As que são formadas por mais de uma palavra são escritas com a primeira letra em maiúscula de cada palavra adicional.
-Não se usa caracteres específicos de uma única língua.
-Os nomes devem seguir o padrão lowerCamelCase.
+* Para constantes:
+  1. Os nomes de constantes não devem ser abreviados, possibilitando o maior entendimento possível.
+  2. As palavras que compõem o nome da constante devem possuir todas as letras maiúsculas. No caso de nomes compostos é utilizado o _underline_ para separar as palavras.
 
-Para constantes:
-Os nomes de constantes não devem ser abreviados, possibilitando o maior entendimento possível.
-As palavras que compõem o nome da constante devem possuir todas as letras maiúsculas. No caso de nomes compostos é utilizado o underline para separar as palavras.
+#### 8. Métodos
+* Os nomes dos métodos devem ser um verbo ou uma frase verbal que indique a utilidade do método.
+* A escrita dos nomes deve ser em letra minúscula, e cada palavra adicional deve começar com letra maiúscula. (padrão _lowerCamelCase_)
+* Não se deve abreviar os nomes de métodos.
 
-Exemplo 2:
-	private int diaDoMes;
-	private int mesDoAno;
+ _Exemplo 3:_
 
+              public class FirstClass {
+	          private String clientName;
+                  private int clientAge;
 
+                  public FirstClass () { 
+ 	               // Constructor
+                  }
 
-MÉTODOS
+                  public void registerCliente (){
+	              // Method body
+                  }
 
-Os nomes dos métodos devem ser um verbo ou uma frase verbal que indique a utilidade do método.
-A escrita dos nomes deve ser em letra minúscula, e cada palavra adicional deve começar com letra maiúscula.
-Não se deve abreviar os nomes de métodos.
-Não se usa caracteres específicos de uma única língua.
-Os nomes devem seguir o padrão lowerCamelCase.
+                  public void calculateAge () {
+                      // Method body
+                  }
 
-Variáveis Locais
-
-Os nomes de variáveis locais segue o padrão da nomenclatura das variáveis de instância e de classe, porém são mais flexíveis a abreviações.
-Nomes compostos por apenas um caractere devem ser evitados, exceto para variáveis temporárias e de looping.
-Também só é permitida uma declaração por linha, de preferência mais perto possível do uso da variável, de modo a reduzir o escopo.
-
-Exemplo 3:
-public class FirstClass
-{
-	private String nomeCliente;
-private int idade;
-
-public FirstClass ()
-{
-	// Construtor
-}
-
-public void cadastrarCliente ()
-{
-	//Corpo do método
-}
-
-public void calcularIdade ()
-{
-	// Corpo do método
-}
-}
+              }
 
 COMANDOS
 
@@ -252,4 +224,3 @@ Exemplo 7:
 * Comentários com mais de uma linha para o programa.
 * Sempre com 1 espaço e letra maiúscula.
 */
-
