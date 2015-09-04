@@ -50,4 +50,4 @@ Serão utilizados todos os recursos alocados para o projeto, definidos no  [Plan
 
 #### 5.                  Critérios de Avaliação
 Será verificada a cobertura de teste, que deve estar com no mínimo 80%.
-E serão realizados testes funcionais pelo cliente para validação do incremento.
+Também serão realizados testes funcionais pelo cliente para validação do incremento.
