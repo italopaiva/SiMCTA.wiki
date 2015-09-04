@@ -16,7 +16,7 @@ Esse documento apresenta uma visão geral acerca do projeto de desenvolvimento d
 A finalidade deste documento é definir o projeto em alguns aspectos comuns em projetos de desenvolvimento, para que todos os interessados tenham conhecimento desses aspectos em uma visão unificada.
 
 ##### 1.2               Escopo
-Para o plano de desenvolvimento de software do SiMCTA foram considerado os seguintes aspectos:
+Para este plano foram considerados os seguintes aspectos:
 * Processo de desenvolvimento utilizado: Processo Unificado Ágil (AUP);
 * Definições gerais de projeto;
 * Visão. 
