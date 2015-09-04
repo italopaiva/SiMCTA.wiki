@@ -7,7 +7,8 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-31/08/2015|1.0|Criação do documento|Emilie Morais
+03/09/2015|1.0|Criação do documento|Emilie Morais
+04/09/2015|1.0|Adição da organização da equipe|Emilie Morais
 
 #### 1.                  Introdução
 Esse documento apresenta uma visão geral acerca do projeto de desenvolvimento do SiMCTA.
