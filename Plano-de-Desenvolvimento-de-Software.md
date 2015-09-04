@@ -77,7 +77,7 @@ Milene Serrano|Interessada
 #### 4.                  Processo de Gerenciamento
 Nessa seção estão descritos alguns tópicos em relação ao projeto, como estimativas do projeto, plano de fases, releases, marcos e iterações e também os recursos utilizados.	
 ##### 4.1               Estimativas do Projeto
-
+![prazo](https://lh6.googleusercontent.com/uXgEb--ygM4u3iZ9odVIFbMPa_907n14ioE-zB0K9pfHWqVDMjWKaiOn3dYVjH_rpsY3nJizy8SlJZg=w1338-h534)
 #### 4.2               Plano do Projeto
 O projeto está dividido em iterações e cada iteração é divida em quatro fases de acordo com o processo utilizado. As fases são: Concepção, Elaboração, Construção e Transição. Também foram determinadas Releases  e alguns marcos de verificação por parte de uma das interessadas no projeto.
 
