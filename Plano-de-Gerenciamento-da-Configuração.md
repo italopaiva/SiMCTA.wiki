@@ -39,6 +39,9 @@ Após a mesclagem da branch issueXXX com a branch approval, a branch issueXXX de
 
 
 ##### 3.2.              Padrão de nomenclatura
-* Os commits devem possuir suas mensagens escritas em inglês e seguir o padrão: “Issue #XXX - message[...]”, onde ‘XXX’ é o número da issue, para que assim possa ser possível o hiperlink entre os commits e as issues no repositório;
+* Os commits devem possuir suas mensagens escritas em inglês e seguir o padrão: 
+      
+    “Issue #XXX - message[...]”, onde ‘XXX’ é o número da issue, para que assim possa ser possível o hiperlink   entre os commits e as issues no repositório;
+
 * As issues serão escritas em português;
 
