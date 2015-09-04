@@ -131,11 +131,11 @@ Os recursos físicos serão os computadores pessoais  de cada membro da equipe.
 ##### 4.3               Controle e Monitoramento do Projeto
 Nessa seção estão descritos os aspectos a serem monitorados e controlados no projeto.
 
-·        **Gerenciamento de Requisitos:**
+·        **Gerenciamento de Requisitos: **
 
 O gerenciamento de requisitos será realizado através do sistema de issues do GitHub, sua utilização está melhor explicada na gerência de configuração.
 
-·         **Controle de Programação:** 
+·         **Controle de Programação: ** 
 
 Para padronização do desenvolvimento do sistema, o código-fonte do sistema deve seguir a [folha de estilo](Folha-de-estilos) definida. 
 
