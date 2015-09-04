@@ -1,4 +1,4 @@
-##### Aqui encontram-se os artefatos gerais do projeto em suas últimas versões.
+##### Artefatos gerais do projeto
 
 > [Plano de Desenvolvimento de Software](https://github.com/italopaiva/SiMCTA/wiki/Plano-de-Desenvolvimento-de-Software)
 
