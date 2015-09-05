@@ -53,7 +53,7 @@ Data|Versão|Descrição|Autor
   	   
            private String ClientName;
 		
-                      public void registerClient (){
+                      public void registerClient(){
            	           // Method body
                       }
            }
@@ -81,146 +81,127 @@ Data|Versão|Descrição|Autor
 	          private String clientName;
                   private int clientAge;
 
-                  public FirstClass () { 
+                  public FirstClass(){ 
  	               // Constructor
                   }
 
-                  public void registerCliente (){
+                  public void registerCliente(){
 	              // Method body
                   }
 
-                  public void calculateAge () {
+                  public void calculateAge(){
                       // Method body
                   }
 
               }
 
-COMANDOS
+#### 9. Comandos
 
-Estruturas Condicionais
-Estruturas de if/else devem possuir chaves para indicar seus blocos independente da quantidade de linhas.
-Sempre que utilizar do recurso if, necessariamente, utilize um else e escreva um comentário, mesmo que este pareça ser redundante.
-Na estrutura switch, o comando break deve estar na última linha do campo case.
-Todos os campos case devem conter chaves delimitando seus respectivos blocos.
-Toda estrutura switch deve conter uma cláusula default que, se vazia, deve haver um comentário.
+##### 9.1 Estruturas Condicionais
+* Estruturas de if/else devem possuir chaves para indicar seus blocos independente da quantidade de linhas.
+* Sempre que utilizar do recurso if, necessariamente, utilize um else e escreva um comentário, mesmo que este pareça ser redundante.
+* Na estrutura switch, o comando break deve estar na última linha do campo case.
+* Todos os campos case devem conter chaves delimitando seus respectivos blocos.
+* Toda estrutura switch deve conter uma cláusula default que, se vazia, deve haver um comentário.
 
-Estruturas de repetição
+##### 9.2 Estruturas de repetição
 
-No laço de repetição for, a atribuição e comparação não necessitam de espaço entre os termos.
-No laço de repetição while e do-while, a comparação não necessita de espaço entre os termos.
+* No laço de repetição for, a atribuição e comparação necessitam de espaço entre os termos.
+* No laço de repetição while e do-while, a comparação necessita de espaço entre os termos.
 
-Exemplo 4:
+ _Exemplo 4:_
 
-for (i=0; i > tamanhoTurma; i++)
-{
-	// Comando do for
-}
+            for(i = 0; i > tamanhoTurma; i++){
+	         // Comando do for
+            }
 
-while (i < TamanhoTurma)
-{
-	// Comando do while
-}
+            while(i < TamanhoTurma){
+	        // Comando do while
+            }
 
-do
-{
-	// Comando do do while
+           do{
+	        // Comando do do while
 
-}while(i < tamanhoTurma)
+           } while(i < tamanhoTurma);
 
-Tratamento de exceções
+##### 9.3 Tratamento de exceções
 
-Exemplo 5:
-try
-{
-	// Comando do try
-}
-catch(Exception e)
-{
-	//Comando do catch
-}
-finally
-{
-	// Comando do finally
-}
+    _Exemplo 5:_
 
+               try {
+	           // Comando do try
+               }
+               catch(Exception e) {
+	          //Comando do catch
+               }
 
+#### 10.Espaçamentos e identação
+
+##### 10.1 Regras Gerais
+
+* O código deve conter todas as chaves começando na mesma linha do comando.
+* Serão utilizados como unidade de identação quatro (4) espaços em branco.  
+* Em métodos que recebem outros métodos como parâmetros, os métodos passados devem ser aplicados em uma variável antes de ser utilizados como parâmetros. 
+
+##### 10.2 Linhas em branco
+
+* A declaração de variáveis deve ser separada de qualquer outro código por uma linha em branco.
+* Antes de um comentário deve se inserir uma linha em branco.
+* Entre as sentenças package e import deve se inserir uma linha em branco.
+* Entre blocos lógicos dentro de um método deve se inserir uma linha em branco.
+* Entre declarações de métodos deve se inserir uma linha em branco.
+* Entre a declaração da classe e o bloco das variáveis de instância deve se inserir uma linha em branco.
+* No final do corpo de um método não é necessário deixar uma linha em branco entre o corpo e a chave.
+
+##### 10.3 Espaços em branco
+
+* Para atribuições é necessário um espaço entre a variável e o conteúdo.
+* Sempre que houver uso de vírgula (como em parâmetros de métodos), deve haver um espaço entre a vírgula e o termo subsequente.
+*Para comparações é necessário um espaço entre as variáveis ou valores em questão e o operador.
+
+##### 10.4 Quebra de linha
+
+* A linha é quebrada depois de uma vírgula.
+* A linha é quebrada antes de um operador.
+* A nova linha é alinhada com o começo da expressão do mesmo nível da linha anterior.
+
+  _Exemplo 6:_
+           public class FirstClass{ 
 	
-ESPAÇAMENTOS E IDENTAÇÃO
-
-Regras Gerais
-
-O código deve conter todas as chaves começando abaixo das suas linhas de comando.
- Serão utilizados como unidade de identação quatro (4) espaços em branco.  
-Em métodos que recebem outros métodos como parâmetros, os métodos passados devem ser aplicados em uma variável antes de ser utilizados como parâmetros. 
-
-Linhas em branco
-
-Nos blocos que possuem chaves, deve haver uma única linha em branco entre as chaves e seu respectivo conteúdo.
-A declaração de variáveis deve ser separada de qualquer outro código por uma linha em branco.
-Antes de um comentário deve se inserir uma linha em branco.
-Entre as sentenças package e import deve se inserir uma linha em branco.
-Entre blocos lógicos dentro de um método deve se inserir uma linha em branco.
-Entre declarações de métodos deve se inserir uma linha em branco.
-Entre a declaração da classe e o bloco das variáveis de instância deve se inserir uma linha em branco.
-
-Espaços em branco
-
-Para atribuições é necessário um espaço entre a variável e o conteúdo.
-Sempre que houver uso de vírgula (como em parâmetros de métodos), deve haver um espaço entre a vírgula e o termo subsequente.
-Deve existir espaço entre o nome do método e os parênteses que contém os seus parâmetros, tanto na declaração do escopo do método quanto no uso do mesmo.
-Para comparações é necessário um espaço entre as variáveis ou valores em questão e o operador.
-Se houver mais de um parêntese em uma sentença, é necessário um espaço entre o começo e o fim do conteúdo do parêntese mais externo.
-
-
-
-Quebra de linha
-
-A linha é quebrada depois de uma vírgula.
-A linha é quebrada antes de um operador.
-A nova linha é alinhada com o começo da expressão do mesmo nível da linha anterior.
-
-Exemplo 6: 
-public class FirstClass 
-{ 
-	private String nomeCliente; 
-	private int opcao; 
+               private String clientName; 
+	       private int option; 
 	
-if( nomeCliente.isEmpty() ) 
-	{ 
-		// Bloco do if 
-	} 
-	else 
-	{ 
-		// Bloco do else 
-	} 
+               if(nomeCliente.isEmpty()){ 
+		   // Bloco do if 
+	       } 
+	       else{
+		   // Bloco do else 
+	       } 
 	
-switch(opcao) 
-	{ 
-		case 1: 
-		{
+               switch(opcao){ 
+	           case 1:{
 			 // Conteúdo case 1 
-			break; 
-		} 
-		default: 
-		{ 
+		         break; 
+		   } 
+		   default:{ 
 			// Conteúdo default break; 
-		}
-	 }
- }
+		   }
+	       }
+           }
 
-COMENTÁRIOS
+#### 11. Comentários
 
-O conteúdo dos comentários em uma única linha deve ser separado por um único espaço das barras duplas (‘//’), não sendo necessário o uso de ponto final para indicar o fim do comentário.
-Já os comentários que precisem de mais de uma linha, os símbolos ‘/*’ e ‘*/’ devem estar cada um em uma linha diferente e o conteúdo do comentário em linhas diferentes das que se encontram os símbolos. No caso em que o contexto permitir, é necessário o uso de ponto final.
-Ao gerar comentários em blocos, que precisam mais de uma linha, cada linha de comentário deve começar com "* " antes de seu conteúdo.
-Todos os comentários devem começar com letra maiúscula.
-Os comentários de documentação seguirão o padrão Java, utilizando os símbolos ‘/**’ e ‘*/’ como delimitações.
+* O conteúdo dos comentários em uma única linha deve ser separado por um único espaço das barras duplas (‘//’), não sendo necessário o uso de ponto final para indicar o fim do comentário.
+* Já os comentários que precisem de mais de uma linha, os símbolos ‘/*’ e ‘*/’ devem estar cada um em uma linha diferente e o conteúdo do comentário em linhas diferentes das que se encontram os símbolos. No caso em que o contexto permitir, é necessário o uso de ponto final.
+* Ao gerar comentários em blocos, que precisam mais de uma linha, cada linha de comentário deve começar com "* " antes de seu conteúdo.
+* Todos os comentários devem começar com letra maiúscula.
+* Os comentários de documentação seguirão o padrão Java, utilizando os símbolos ‘/**’ e ‘*/’ como delimitações.
 
-Exemplo 7:
+   _Exemplo 7:_
 
-// Comentários de uma linha para o programa
+              // Comentários de uma linha para o programa
 
-/*
-* Comentários com mais de uma linha para o programa.
-* Sempre com 1 espaço e letra maiúscula.
-*/
+              /*
+               * Comentários com mais de uma linha para o programa.
+               * Sempre com 1 espaço e letra maiúscula.
+              */
