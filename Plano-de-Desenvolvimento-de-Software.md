@@ -67,7 +67,7 @@ O projeto possui uma interface de comunicação externa com a interessada no pro
 
 ##### 3.3               Papéis e Responsabilidades
 Pessoa|Papéis no AUP
------------- | -------------
+------------ | -------------|
 Emilie Morais|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e Testador
 Edson Gomes|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e Testador
 Hugo Martins|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e Testador
@@ -98,8 +98,8 @@ Release|Características|Data
 
 Iteração|Casos de Uso|Objetivos
 -------|---------------|------------------------------------------------------------------------------------------
-1|UC01, UC02, UC03, UC04|Produzir os artefatos da fase de Concepção e iniciar alguns artefatos da fase de Elaboração e Produzir incremento de software
-2|UC05, UC06, UC07, UC08, UC09 |Refinar os artefatos da fase de Concepção e produzir artefatos da fase de Elaboração, Produzir incremento de software e Integrar incremento de software
+1|UC01 UC02 UC03 UC04|Produzir os artefatos da fase de Concepção e iniciar alguns artefatos da fase de Elaboração e Produzir incremento de software
+2|UC05 UC06 UC07 UC08 UC09 |Refinar os artefatos da fase de Concepção e produzir artefatos da fase de Elaboração, Produzir incremento de software e Integrar incremento de software
 
 
 ##### 4.2.4          Programação do Projeto
