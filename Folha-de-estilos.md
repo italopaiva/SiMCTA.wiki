@@ -126,7 +126,7 @@ Data|Versão|Descrição|Autor
 
 ##### 9.3 Tratamento de exceções
 
-    _Exemplo 4:_
+   _Exemplo 4:_
 
                try {
 	           // Comando do try
