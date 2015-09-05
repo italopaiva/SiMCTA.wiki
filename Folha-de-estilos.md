@@ -75,7 +75,7 @@ Data|Versão|Descrição|Autor
 * A escrita dos nomes deve ser em letra minúscula, e cada palavra adicional deve começar com letra maiúscula. (padrão _lowerCamelCase_)
 * Não se deve abreviar os nomes de métodos.
 
- _Exemplo 3:_
+ _Exemplo 2:_
 
               public class FirstClass {
 	          private String clientName;
@@ -109,7 +109,7 @@ Data|Versão|Descrição|Autor
 * No laço de repetição for, a atribuição e comparação necessitam de espaço entre os termos.
 * No laço de repetição while e do-while, a comparação necessita de espaço entre os termos.
 
- _Exemplo 4:_
+ _Exemplo 3:_
 
             for(i = 0; i > tamanhoTurma; i++){
 	         // Comando do for
@@ -126,12 +126,12 @@ Data|Versão|Descrição|Autor
 
 ##### 9.3 Tratamento de exceções
 
-    _Exemplo 5:_
+    _Exemplo 4:_
 
                try {
 	           // Comando do try
                }
-               catch(Exception e) {
+               catch(Exception e){
 	          //Comando do catch
                }
 
@@ -165,7 +165,8 @@ Data|Versão|Descrição|Autor
 * A linha é quebrada antes de um operador.
 * A nova linha é alinhada com o começo da expressão do mesmo nível da linha anterior.
 
-  _Exemplo 6:_
+  _Exemplo 5:_
+
            public class FirstClass{ 
 	
                private String clientName; 
@@ -197,7 +198,7 @@ Data|Versão|Descrição|Autor
 * Todos os comentários devem começar com letra maiúscula.
 * Os comentários de documentação seguirão o padrão Java, utilizando os símbolos ‘/**’ e ‘*/’ como delimitações.
 
-   _Exemplo 7:_
+   _Exemplo 6:_
 
               // Comentários de uma linha para o programa
 
