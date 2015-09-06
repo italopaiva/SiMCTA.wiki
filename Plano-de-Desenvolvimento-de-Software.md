@@ -140,7 +140,7 @@ O controle do desenvolvimento também será realizado através da gerência de c
 
 **Controle de Qualidade:**
 
-O controle de qualidade do código será feito através da cobertura de código, considerando um nível mínimo aceitável de 80%. 
+O controle de qualidade do código será feito através da cobertura de código, considerando um nível mínimo aceitável de 80%. Também serão realizados testes funcionais pelo cliente para validação de cada incremento.
 
 **Gerenciamento de Riscos:**
 
