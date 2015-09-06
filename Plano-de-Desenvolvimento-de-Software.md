@@ -88,7 +88,9 @@ Data final:| 23/11
 O projeto está dividido em iterações e cada iteração é divida em quatro fases de acordo com o processo utilizado. As fases são: Concepção, Elaboração, Construção e Transição. Também foram determinadas Releases  e alguns marcos de verificação por parte de uma das interessadas no projeto.
 
 ##### 4.2.1          Plano de Fase
-**	·  gráfico de Gantt mostrando a alocação do tempo para as iterações ou fases do projeto**
+![cronograma](https://drive.google.com/file/d/0B-BDFq9ZvJNdWVhGQ1J3LUFmTGM/view?usp=sharing)
+
+
 ##### 4.2.2     Releases     
 
 Release|Características|Data
@@ -157,5 +159,5 @@ A Gerência de configuração do projeto pode ser vista no [Plano de Gerenciamen
 
 * Versão do Java: 1.8.0
 * IDE: Eclipse Luna 4.4
-* Teste: JUnit
+* Teste: JUnit 4
 * Banco de Dados: MySQL
