@@ -26,7 +26,7 @@ Para este plano foram considerados os aspectos da Visão do projeto.
 
 ##### 1.4               Visão Geral
 
-[Esta subseção deve descrever o conteúdo restante do documento Regras de Negócios e explicar como ele está organizado.]
+Este documento apresenta todas as regras de negócio que devem compor o produto.
 
 #### 2.                  Definições
 Nesta seção serão listadas as regras de negócios que devem ser atribuídas ao sistema para o seu correto funcionamento. Cada Regra de negócio está identificada por um código denominado RN e o número da mesma. 
