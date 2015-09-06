@@ -63,7 +63,7 @@ Esse plano será revisado e refinado, quando necessário, ao final de cada itera
 ##### 3.1               Estrutura Organizacional
 A equipe de trabalho do projeto é estruturada de modo a permitir que todos do grupo trabalhem igualmente. Assim foi definido que a cada iteração terá uma dupla de gerentes que ficará responsável por planejar, acompanhar e verificar a iteração. Essa estrutura pode ser vista na imagem seguinte.
 
-![estrutura](https://lh3.googleusercontent.com/Ozu0DM5t1Nazp9xOeGbYEdoZdRUOdlTS6tqQgiDyqmRqutPi4zadzEOsS-sYuePM9sjx-d0kj7J9YJE=w1338-h534)
+![estrutura](https://lh4.googleusercontent.com/38_ZOZ2jMdPlLgPWnPOXBrOoac3zeBIfNC1Pp3GHp8porBRP5Cp3tjWgPVSMA7CGmB6KtPILJe7pOyA=w1000-h503)
 ##### 3.2               Interfaces Externas
 O projeto possui uma interface de comunicação externa com a interessada no projeto Milene Serrado, que é responsável por monitorar e acompanhar o projeto, dessa forma A aprovação do projeto é realizada por ela.
 
