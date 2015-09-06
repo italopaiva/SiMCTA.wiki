@@ -52,4 +52,5 @@ O curso não é excluído definitivamente do sistema. Caso for solicitada a excl
 ##### RN06
 Quando um curso estiver sendo ministrado, o sistema não pode permitir a criação de outra turma do mesmo curso no mesmo turno. Isso só será permitido quando o período dessa turma for finalizada.
 
-##### RN07 O código da turma dos cursos devem seguir a nomenclatura que é formada pela abreviação do nome do curso (03 letras), o turno, o mês e o ano da ocorrência do curso (SOM MA MM/AA).
+##### RN07 
+O código da turma dos cursos devem seguir a nomenclatura que é formada pela abreviação do nome do curso (03 letras), o turno, o mês e o ano da ocorrência do curso (SOM MA MM/AA).
