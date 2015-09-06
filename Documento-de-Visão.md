@@ -56,7 +56,7 @@ Na tabela a seguir estão listados os usuários do sistema.
 Nome|Descrição|Responsabilidades|Envolvido que representará o usuário
 ----|---------|-----------------|-------------------------------------------------------------------
 Secretário|Usuário direto do sistema|Matricular os alunos,Criar as turmas,Acompanhar a matrícula do aluno,Solicitar certificado|Emilie Morais
-Diretor|Usuário direto do sistema|Matricular os alunos,Criar as turmas,Acompanhar a matrícula do aluno,Solicitar certificado, Atualizar informações sobre os cursos, Criar pacotes de cursos|Emilie Morais
+Diretor|Usuário direto do sistema|Matricular os alunos,Criar as turmas,Acompanhar a matrícula do aluno,Solicitar certificado, Atualizar informações sobre os cursos, Criar [pacotes](Documento-de-Visão#71-pacote) de cursos|Emilie Morais
 
 ##### 3.3 Ambiente do Usuário
 Nessa subseção estão descritas características do ambiente do usuário, como:
