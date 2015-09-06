@@ -35,7 +35,7 @@ Nesta seção serão listadas as regras de negócios que devem ser atribuídas a
 
 ID| Descrição
 -----|----------------------------------------------------------------
-RN01|O cadastro dos cursos devem conter os seguintes campos: Nome do curso, Duração do curso, Descrição do curso e Duração do curso.
+RN01|O cadastro dos cursos devem conter os seguintes campos: Nome do curso, Descrição do curso, Valor do curso e Duração do curso.
 RN02|O cadastro do curso só será efetuado quando os campos de Nome do curso, Duração do curso, Descrição do curso e Valor do curso forem preenchidos.
 RN03|O campo de Valor do curso deve ser no formado de moeda.
 RN04|O nome do curso não pode ser alterado. 
