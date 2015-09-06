@@ -6,6 +6,6 @@
 #### Artefatos Produzidos
 [Plano de Iteração](Plano-de-Iteração-1)
 
-[Modelo de Domínio](Modelo-de-Domínio-1)
+[Modelo de Domínio](Modelo-de-Domínio-Iteração-1)
 
 #### Casos de Uso
