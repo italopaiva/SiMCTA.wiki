@@ -26,6 +26,7 @@ Para este plano foram considerados os seguintes aspectos:
 
 ##### 1.3               Definições, Acrônimos e Abreviações
 [AUP - _Agile Unified Process](http://www.ambysoft.com/unifiedprocess/agileUP.html)
+
 Consultar Documento de Visão, seção [Glossário](Documento-de-Visão#7-gloss%C3%A1rio).
 
 ##### 1.4               Referências
