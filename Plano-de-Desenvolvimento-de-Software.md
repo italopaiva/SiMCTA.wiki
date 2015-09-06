@@ -9,6 +9,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 03/09/2015|1.0|Criação do documento|Emilie Morais
 04/09/2015|1.0|Adição da organização da equipe|Emilie Morais
+05/09/2015|1.0|Adição do cronograma das iterações 1 e 2 e da seção de Ambiente| Emilie Morais e Ítalo Paiva
 
 #### 1.                  Introdução
 Esse documento apresenta uma visão geral acerca do projeto de desenvolvimento do SiMCTA.
@@ -151,3 +152,10 @@ Média|Médio|Mudança do escopo ao longo do desenvolvimento do projeto|Deixar u
 **Gerenciamento de Configuração:**
 
 A Gerência de configuração do projeto pode ser vista no [Plano de Gerenciamento da Configuração](Plano-de-Gerenciamento-da-Configuração).
+
+**Ambiente:**
+
+* Versão do Java: 1.8.0
+* IDE: Eclipse Luna 4.4
+* Teste: JUnit
+* Banco de Dados: MySQL
