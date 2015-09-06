@@ -160,3 +160,4 @@ A Gerência de configuração do projeto pode ser vista no [Plano de Gerenciamen
 * IDE: Eclipse Luna 4.4
 * Teste: JUnit 4
 * Banco de Dados: MySQL 5.5.44
+   * MySQL Connector 5.1.18
