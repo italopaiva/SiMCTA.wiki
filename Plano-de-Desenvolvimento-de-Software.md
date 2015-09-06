@@ -24,6 +24,7 @@ Para este plano foram considerados os seguintes aspectos:
 
 
 ##### 1.3               Definições, Acrônimos e Abreviações
+AUP - _Agile Unified Process_
 Consultar [Documento de Visão](https://github.com/italopaiva/SiMCTA/wiki/Documento-de-Vis%C3%A3o), seção Glossário.
 
 ##### 1.4               Referências
@@ -125,28 +126,28 @@ Os recursos físicos serão os computadores pessoais  de cada membro da equipe.
 ##### 4.3               Controle e Monitoramento do Projeto
 Nessa seção estão descritos os aspectos a serem monitorados e controlados no projeto.
 
-·        **Gerenciamento de Requisitos: **
+**Gerenciamento de Requisitos:**
 
 O gerenciamento de requisitos será realizado através do sistema de issues do GitHub, sua utilização está melhor explicada na gerência de configuração.
 
-·         **Controle de Programação: ** 
+**Controle de Programação:** 
 
 Para padronização do desenvolvimento do sistema, o código-fonte do sistema deve seguir a [folha de estilo](Folha-de-estilos) definida. 
 
 O controle do desenvolvimento também será realizado através da gerência de configuração definida.
 
-·         **Controle de Qualidade: **
+**Controle de Qualidade:**
 
 O controle de qualidade do código será feito através da cobertura de código, considerando um nível mínimo aceitável de 80%. 
 
-·         **Gerenciamento de Riscos: **
+**Gerenciamento de Riscos:**
 
 Classificação de probabilidade (Alta, Média, Baixa)|Classificação de impacto (Alto, Médio, Baixo)|Impacto e Descrição do Risco|Estratégia de Diminuição e/ou Plano de Contingência|Ação a ser tomada
 -------------|-----------------|----------------|-----------------|-------------------
 Baixa|Alto|Integrante da equipe sair do projeto|Motivar a equipe|Realocar equipe nas tarefas considerando o novo número de integrantes
 Média|Alto|Falha no cumprimento dos prazos de entrega|Deixar um tempo (dias) na iteração de reserva para eventuais atrasos
-Baixa|Médio|Mudança do escopo ao longo do desenvolvimento do projeto|Deixar um tempo (dias) na iteração de reserva para eventuais mudanças|Procurar revisar o escopo definido a cada iteração realizada para alocar da melhor forma possível o escopo adaptado nas iterações.
+Média|Médio|Mudança do escopo ao longo do desenvolvimento do projeto|Deixar um tempo (dias) na iteração de reserva para eventuais mudanças|Procurar revisar o escopo definido a cada iteração realizada para alocar da melhor forma possível o escopo adaptado nas próximas iterações.
 
-·        ** Gerenciamento de Configuração: **
+**Gerenciamento de Configuração:**
 
 A Gerência de configuração do projeto pode ser vista no [Plano de Gerenciamento da Configuração](Plano-de-Gerenciamento-da-Configuração).
