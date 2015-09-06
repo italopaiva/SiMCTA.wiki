@@ -17,7 +17,7 @@ A finalidade desse plano é definir os principais aspectos considerados no plane
 O projeto SiMCTA está fazendo uso do Processo Unificado Ágil (AUP), para isso o desenvolvimento do projeto está dividido em iterações e o escopo desse documento é a definição da iteração de número 1.
 
 ##### 1.3               Definições, Acrônimos e Abreviações
-Consultar [Documento de Visão](https://github.com/italopaiva/SiMCTA/wiki/Documento-de-Vis%C3%A3o), seção Glossário.
+Consultar Documento de Visão, seção [Glossário](Documento-de-Visão#7-gloss%C3%A1rio).
 
 ##### 1.4               Referências
 Esse plano de iteração utilizou como referência os seguintes documentos:
