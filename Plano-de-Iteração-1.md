@@ -40,13 +40,13 @@ O plano está organizado nos seguintes aspectos:
 Serão utilizados todos os recursos alocados para o projeto, definidos no  [Plano de Desenvolvimento de Software](https://github.com/italopaiva/SiMCTA/wiki/Plano-de-Desenvolvimento-de-Software).
 
 #### 4.                  Casos de Uso
-[UC01 - Cadastrar Curso](UC01-Cadastrar-Curso)
+[UC01 - Cadastrar Curso](UC01---Cadastrar-Curso)
 
-[UC02 - Alterar Curso]()
+[UC02 - Alterar Curso](UC02---Alterar-Curso)
 
-[UC03 - Consultar Curso]()
+[UC03 - Consultar Curso](UC03---Consultar-Curso)
 
-[UC04 - Excluir Curso]()
+[UC04 - Excluir Curso](UC04---Excluir-Curso)
 
 #### 5.                  Critérios de Avaliação
 Será verificada a cobertura de teste, que deve estar com no mínimo 80%.
