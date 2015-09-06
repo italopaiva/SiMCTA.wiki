@@ -20,13 +20,8 @@ Para este plano foram considerados os seguintes aspectos:
 * Processo de desenvolvimento utilizado: Processo Unificado Ágil (AUP);
 * Definições gerais de projeto;
 
-##### 1.3               Definições, Acrônimos e Abreviações
-
-
-##### 1.4               Referências
-
-
 ##### 1.5               Visão Geral
+Esse documento apresenta a ferramenta utilizada como repositório e seu processo de utilização.
 
 #### 2.                 Ferramentas
 Será utilizado o GitHub como ferramenta de apoio para a gerência de configuração do projeto, como controle de armazenamento e de versão.
