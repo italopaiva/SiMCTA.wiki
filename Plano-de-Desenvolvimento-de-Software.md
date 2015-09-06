@@ -88,7 +88,6 @@ Data final:| 23/11
 O projeto está dividido em iterações e cada iteração é divida em quatro fases de acordo com o processo utilizado. As fases são: Concepção, Elaboração, Construção e Transição. Também foram determinadas Releases  e alguns marcos de verificação por parte de uma das interessadas no projeto.
 
 ##### 4.2.1          Plano de Fase
-![cronograma](https://lh6.googleusercontent.com/msrynUBsKhWRdFVUa9_a4tVeqrD0UIjAKuBHq8t4s7Ax9tQ3fxc6Wg_ygy98TsxJoDQbEJ6JKa6y9Qs=w1000-h503-rw)
 
 
 ##### 4.2.2     Releases     
