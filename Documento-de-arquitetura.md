@@ -27,9 +27,16 @@ Nesse documento é apresentada a representação da arquitetura, suas metas e re
 
 #### 2.                  Representação da Arquitetura
 
-A arquitetura escolhida é a arquitetura de quatro camadas. Essas quatro camadas são: _Model, View, Controller_ e _DAO_. Na imagem abaixo pode ser vista  
 
+Para o SiMCTA a arquitetura proposta é a de quatro camadas, sendo: _Model, View, Controller_ e _DAO_. 
 
+A camada _Model_ é responsável por estabelecer o modelo que representa a classe, dessa forma, contém seus atributos, ela se comunica diretamente apenas com a camada _Controller_.
+
+A camada _Controller_ é responsável por processar as informações provenientes da _View_, ou seja, solicitadas pelo usuário, utilizando ou alterando dados da _Model_. Essa camada também estabelece comunicação com o banco de dados por intermédio da camada _DAO_.
+
+Dessa forma, a camada _DAO_ (Data Access Object) é responsável por comunicar diretamente com o banco de dados. Na imagem abaixo pode ser vista a estrutura de comunicação estabelecida entre as camadas.
+ 
+![arquitetura](http://i.imgur.com/Qf8ePeV.png)
 3.                  Metas e Restrições de Arquitetura
 [Esta seção descreve os requisitos de software e os objetivos que têm um impacto significativo na arquitetura, como proteção, segurança, privacidade, uso de um produto desenvolvido internamente e adquirido pronto para ser usado, portabilidade, distribuição e reutilização. Ela também captura as restrições especiais que podem ser aplicáveis: estratégia de design e implementação, ferramentas de desenvolvimento, estrutura das equipes, cronograma, código-fonte legado e assim por diante.]
 4.                  Visão de Casos de Uso
