@@ -50,7 +50,7 @@ Wiki. Wikipédia. Disponível em: <https://pt.wikipedia.org/wiki/Wiki>. Acessado
 ROGERS, Y.; SHARP, H.; PREECE, J. Design de interação: além da interação humano-computador. 3ª edição. Porto Alegre: Bookman, 2013. 600p.
 
 ##### 1.5 Visão Geral
-Este documento está estruturado em forma de seções enumerados em ordem crescente que abordam, cada uma, a partir do item 2 um requisito específico do sistema. Desta forma, nas seções 2, 3, 4, 5 e 6, são apresentados os requisitos referentes a Funcionalidade, Usabilidade, Confiabilidade, Desempenho e Suportabilidade, respectivamente. Já a seção 7 elenca as Restrições de Design e a seção 8, os Requisitos de Sistema de Ajuda. Nas últimas seções são descritos, em sequência, da seção 9 a 13, os requisitos associados a Componentes Comprados, Interfaces, Licenciamento, Observações Legais e Direitos Autorais, e, por fim, Padrões Aplicáveis.
+Este documento está estruturado em forma de seções enumerados em ordem crescente que abordam, cada uma, a partir do item 2 um requisito específico do sistema. Desta forma, nas seções 2, 3, 4, 5 e 6, são apresentados os requisitos referentes a Funcionalidade, Usabilidade, Confiabilidade, Desempenho e Suportabilidade, respectivamente. Já a seção 7 elenca as Restrições de Design e a seção 8, os Requisitos de Sistema de Ajuda. Nas últimas seções são descritos, em sequência, da seção 9 a 11, os requisitos associados a Interfaces, Observações Legais e Direitos Autorais, e, por fim, Padrões Aplicáveis.
 
 #### 2. Funcionalidade
 ##### 2.1               Tratamento de erros
