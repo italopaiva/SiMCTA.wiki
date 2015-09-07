@@ -9,6 +9,8 @@
 
 >> [Regras de negócio](Regras-de-negócio)
 
+>> [Especificação Suplementar](Especificação-Suplementar)
+
 >> [Documento de Arquitetura](Documento-de-arquitetura)
 
 >**Iterações**
