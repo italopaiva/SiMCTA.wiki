@@ -9,6 +9,7 @@
 
 >> [Regras de negócio](Regras-de-negócio)
 
+>> [Documento de Arquitetura](Documento-de-arquitetura)
 >**Iterações**
 >> [1ª Iteração](Iteração-1)
 
