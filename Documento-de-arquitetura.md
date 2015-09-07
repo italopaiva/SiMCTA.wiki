@@ -69,9 +69,8 @@ Para a arquitetura definida os pacotes devem ser estruturados conforme a imagem 
 ![Imgur](http://i.imgur.com/MH0MAch.png)
 
 #### 8.                  Visão de Implementação
-##### 8.1               Visão Geral
 
-##### 8.2               Camadas
+##### 8.1              Camadas
 
 Foram elaborados dois diagramas de classes, apenas para as camadas _Model_ e _DAO_.
 ###### 8.2.1 _Model_
