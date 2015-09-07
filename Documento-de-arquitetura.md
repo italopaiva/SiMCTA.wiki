@@ -20,7 +20,8 @@ Esse documento trata de elementos arquiteturais e leva em consideração as espe
 ##### 1.3               Definições, Acrônimos e Abreviações
 
 ##### 1.4               Referências
-[Casos de Uso](Iteração-1)
+[Casos de Uso](Iteração-1#casos-de-uso)
+
 [Diagrama de Classes](Diagrama-de-Classes-1)
 
 ##### 1.5               Visão Geral
