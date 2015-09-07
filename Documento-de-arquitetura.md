@@ -11,11 +11,11 @@ Data|Versão|Descrição|Autor
 
 
 #### 1.                  Introdução
-	Esse documento apresenta uma visão acerca da arquitetura de software utilizada para o desenvolvimento do SiMCTA.
+Esse documento apresenta uma visão acerca da arquitetura de software utilizada para o desenvolvimento do SiMCTA.
 ##### 1.1               Finalidade
-	A finalidade do documento de arquitetura é estabelecer uma visão acerca da estrutura do SiMCTA.
+A finalidade do documento de arquitetura é estabelecer uma visão acerca da estrutura do SiMCTA.
 ##### 1.2               Escopo
-	...SiMCTA
+...SiMCTA
 	
 ##### 1.3               Definições, Acrônimos e Abreviações
 
@@ -37,11 +37,24 @@ A camada _Controller_ é responsável por processar as informações proveniente
 Dessa forma, a camada _DAO_ (Data Access Object) é responsável por comunicar diretamente com o banco de dados. Na imagem abaixo pode ser vista a estrutura de comunicação estabelecida entre as camadas.
  
 ![arquitetura](http://i.imgur.com/Qf8ePeV.png)
-3.                  Metas e Restrições de Arquitetura
-[Esta seção descreve os requisitos de software e os objetivos que têm um impacto significativo na arquitetura, como proteção, segurança, privacidade, uso de um produto desenvolvido internamente e adquirido pronto para ser usado, portabilidade, distribuição e reutilização. Ela também captura as restrições especiais que podem ser aplicáveis: estratégia de design e implementação, ferramentas de desenvolvimento, estrutura das equipes, cronograma, código-fonte legado e assim por diante.]
-4.                  Visão de Casos de Uso
-[Esta seção lista os casos de uso ou cenários do modelo de casos de uso se eles representam uma funcionalidade central e significativa do sistema final ou se têm uma ampla cobertura de arquitetura, ou seja, se experimentam muitos elementos arquiteturais ou se enfatizam ou ilustram um determinado ponto frágil da arquitetura.]
-4.1               Realizações de Casos de Uso
+
+#### 3.                  Metas e Restrições de Arquitetura
+
+A arquitetura escolhida permite ao sistema uma maior modularização, facilitando a manutenção do software e a integração com futuros módulos previstos.
+
+#### 4.                  Visão de Casos de Uso
+Os casos de uso selecionados para a definição da arquitetura foram os casos de uso alocados para a 
+[1ª iteração](Iteração-1) do projeto.
+
+ID|Caso de Uso
+---|---------------------
+UC01| Cadastrar Curso
+UC02| Alterar Curso
+UC03| Consultar Curso
+UC04| Excluir Curso
+
+
+##### 4.1               Realizações de Casos de Uso
 [Esta seção ilustra o funcionamento do software, apresentando algumas realizações (ou cenários) de casos de uso selecionadas e explica como os diversos elementos do modelo de design contribuem para a respectiva funcionalidade.]
 5.                  Visão Lógica
 [Esta seção descreve as partes significativas do ponto de vista da arquitetura do modelo de design, como sua divisão em subsistemas e pacotes. Além disso, para cada pacote significativo, ela mostra sua divisão em classes e utilitários de classe. Apresente as classes significativas do ponto de vista da arquitetura e descreva suas responsabilidades, bem como alguns relacionamentos, operações e atributos de grande importância.]
