@@ -64,7 +64,7 @@ Esse plano será revisado e refinado, quando necessário, ao final de cada itera
 ##### 3.1               Estrutura Organizacional
 A equipe de trabalho do projeto é estruturada de modo a permitir que todos do grupo trabalhem igualmente. Assim foi definido que a cada iteração terá uma dupla de gerentes que ficará responsável por planejar, acompanhar e verificar a iteração. Essa estrutura pode ser vista na imagem seguinte.
 
-![estrutura](http://i.imgur.com/NdCxlIy.png)
+![estrutura](http://i.imgur.com/oiQw1th.png)
 ##### 3.2               Interfaces Externas
 O projeto possui uma interface de comunicação externa com a interessada no projeto Milene Serrado, que é responsável por monitorar e acompanhar o projeto, dessa forma A aprovação do projeto é realizada por ela.
 
@@ -89,8 +89,7 @@ Data final:| 23/11
 O projeto está dividido em iterações e cada iteração é divida em quatro fases de acordo com o processo utilizado. As fases são: Concepção, Elaboração, Construção e Transição. Também foram determinadas Releases  e alguns marcos de verificação por parte de uma das interessadas no projeto.
 
 ##### 4.2.1          Plano de Fase
-
-
+![Imgur](http://i.imgur.com/BPM6Gv4.png)
 ##### 4.2.2     Releases     
 
 Release|Características|Data
