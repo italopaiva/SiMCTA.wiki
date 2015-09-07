@@ -55,28 +55,34 @@ UC04| Excluir Curso
 
 
 ##### 4.1               Realizações de Casos de Uso
-[Esta seção ilustra o funcionamento do software, apresentando algumas realizações (ou cenários) de casos de uso selecionadas e explica como os diversos elementos do modelo de design contribuem para a respectiva funcionalidade.]
-5.                  Visão Lógica
-[Esta seção descreve as partes significativas do ponto de vista da arquitetura do modelo de design, como sua divisão em subsistemas e pacotes. Além disso, para cada pacote significativo, ela mostra sua divisão em classes e utilitários de classe. Apresente as classes significativas do ponto de vista da arquitetura e descreva suas responsabilidades, bem como alguns relacionamentos, operações e atributos de grande importância.]
-5.1               Visão Geral
-[Esta subseção descreve toda a decomposição do modelo de design em termos de camadas e de hierarquia de pacotes.]
-5.2               Pacotes de Design Significativos do Ponto de Vista da Arquitetura
-[Para cada pacote significativo, inclua uma subseção com o respectivo nome, uma breve descrição e um diagrama com todos os pacotes e classes significativos nele contidos.
-Para cada classe significativa no pacote, inclua o respectivo nome, uma breve descrição e, opcionalmente, uma descrição de algumas de suas responsabilidades, operações e atributos mais importantes.]
-6.                  Visão de Processos
-[Esta seção descreve a decomposição do sistema em processos leves (threads simples de controle) e processos pesados (agrupamentos de processos leves). Organize a seção em grupos de processos que se comunicam ou interagem. Descreva os modos principais de comunicação entre processos, como transmissão de mensagens e interrupções.]
-7.                  Visão de Implantação
-[Esta seção descreve uma ou mais configurações da rede física (hardware) na qual o software é implantado e executado. Ela é uma visão do Modelo de Implantação. Para cada configuração, ela deve indicar no mínimo os nós físicos (computadores, CPUs) que executam o software e as respectivas interconexões (barramento, LAN, ponto a ponto e assim por diante.) Inclua também um mapeamento dos processos da Visão de Processos nos nós físicos.]
-8.                  Visão de Implementação
-[Esta seção descreve a estrutura geral do modelo de implementação, a divisão do software em camadas e subsistemas no modelo de implementação e todos os componentes significativos do ponto de vista da arquitetura.]
-8.1               Visão Geral
-[Esta subseção nomeia e define as diversas camadas e o seu conteúdo, as regras que determinam a inclusão em uma camada específica e as fronteiras entre as camadas. Inclua um diagrama de componentes que mostre os relacionamentos entre as camadas. ]
-8.2               Camadas
-[Para cada camada, inclua uma subseção com o respectivo nome, uma lista dos subsistemas localizados na camada e um diagrama de componentes.]
-9.                  Visão de Dados (opcional)
-[Uma descrição da perspectiva de armazenamento de dados persistentes do sistema. Esta seção será opcional se os dados persistentes forem poucos ou inexistentes ou se a conversão entre o Modelo de Design e o Modelo de Dados for trivial.]
-10.             Tamanho e Desempenho
-[Uma descrição das principais características de dimensionamento do software que têm um impacto na arquitetura, bem como as restrições do desempenho desejado.]
-11.             Qualidade
-[Uma descrição de como a arquitetura do software contribui para todos os recursos (exceto a funcionalidade) do sistema: extensibilidade, confiabilidade, portabilidade e assim por diante. Se essas características tiverem significado especial, como, por exemplo, implicações de proteção, segurança ou privacidade, elas devem ser claramente delineadas.]
- Artefatos >  Conjunto de Artefatos de Análise e Design >  Documento de Arquitetura de Software >  rup_sad.htm
+**[Esta seção ilustra o funcionamento do software, apresentando algumas realizações (ou cenários) de casos de uso selecionadas e explica como os diversos elementos do modelo de design contribuem para a respectiva funcionalidade.]**
+
+#### 5.                  Visão Lógica
+
+O usuário estabelece comunicação com a _View_ na qual requisita algum tipo de ação do sistema, assim a _View_ solicita para a _Controller_ a ação requerida. A _Controller_ processa as informações 
+através da comunicação com a _Model_ e com a _DAO_ e retorna o resultado para a _View_ apresentando para o usuário.
+
+##### 5.1               Visão Geral
+![Imgur](http://i.imgur.com/MH0MAch.png)
+
+#### 8.                  Visão de Implementação
+##### 8.1               Visão Geral
+
+##### 8.2               Camadas
+
+Foram elaborados dois diagramas de classes, apenas para as camadas _Model_ e _DAO_.
+###### 8.2.1 _Model_
+![Imgur](http://i.imgur.com/V9n1YIR.png)
+
+###### 8.2.2 _DAO_
+
+![Imgur](http://i.imgur.com/HymU0r7.png)
+
+
+
+
+
+
+
+
+
