@@ -34,7 +34,7 @@ O plano está organizado nos seguintes aspectos:
 
 
 #### 2.                  Plano
-**[Diagramas detalhados mostrando linhas de tempo, marcos intermediários, quando o teste será iniciado, a versão beta, demonstrações, entre outros, referentes à iteração.]**
+![cronograma](https://lh5.googleusercontent.com/58ZGobtagkSoTYkPj8QGPV3frYbWh7yYo2FbcsZNlirOb8TtKC-tCzsxLYZ6G1jVn63tQ0nAR1drh_M=w1277-h517-rw)
 
 #### 3.                  Recursos
 Serão utilizados todos os recursos alocados para o projeto, definidos no  [Plano de Desenvolvimento de Software](https://github.com/italopaiva/SiMCTA/wiki/Plano-de-Desenvolvimento-de-Software).
