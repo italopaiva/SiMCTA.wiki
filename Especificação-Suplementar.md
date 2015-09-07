@@ -35,6 +35,13 @@ Wiki - expressão havaiana que significa "rápido, ligeiro, veloz": Software, ge
 
 ###### 1.4.1 Internas (Artefatos) 
 
+>> [Plano de Gerência de Configuração](Plano-de-Gerenciamento-da-Configuração)
+
+>> [Documento de Visão](https://github.com/italopaiva/SiMCTA/wiki/Documento-de-Vis%C3%A3o)
+
+>> [Regras de negócio](Regras-de-negócio)
+
+>> [Documento de Arquitetura](Documento-de-arquitetura)
 ###### 1.4.2 Externas
 
 Driver JDBC. Wikipédia. Disponível em: <https://pt.wikipedia.org/wiki/Driver_JDBC>. Acessado em 07 de setembro de 2015 às 1h00.
