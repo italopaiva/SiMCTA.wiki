@@ -42,6 +42,8 @@ Dessa forma, a camada _DAO_ (Data Access Object) é responsável por comunicar d
 
 A arquitetura escolhida permite ao sistema uma maior modularização, facilitando a manutenção do software e a integração com futuros módulos previstos.
 
+O sistema deve ser implementado utilizando a linguagem Java e o banco de dados MySQL.
+
 #### 4.                  Visão de Casos de Uso
 Os casos de uso selecionados para a definição da arquitetura foram os casos de uso alocados para a 
 [1ª iteração](Iteração-1) do projeto.
