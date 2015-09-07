@@ -8,6 +8,8 @@
 
 [Modelo de Domínio](Modelo-de-Domínio-Iteração-1)
 
+[Diagrama de Classes](Diagrama-de-Classes-1)
+
 #### Casos de Uso
 [UC01 - Cadastrar Curso](UC01---Cadastrar-Curso)
 
