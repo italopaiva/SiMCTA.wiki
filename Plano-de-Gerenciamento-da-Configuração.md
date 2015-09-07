@@ -34,7 +34,7 @@ Para cada issue a ser resolvida, deve-se criar uma branch, dentro da branch appr
 
 Após a mesclagem da branch issueXXX com a branch approval, a branch issueXXX deve ser apagada do repositório.
 
-![git](https://lh4.googleusercontent.com/oobCQmqkmDNEbzFRAB7TuxN-G8UVxg3_MdsSJ7Zf1Bb9k8Lxz41am1NnKJN1DQGy-rTc0gNDfrFrdC8=w1000-h503)
+![git](http://i.imgur.com/NdCxlIy.png)
 ##### 3.2.              Padrão de nomenclatura
 * Os commits devem possuir suas mensagens escritas em inglês e seguir o padrão: 
       
