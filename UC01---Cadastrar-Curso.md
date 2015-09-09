@@ -33,11 +33,13 @@ Novo curso registrado.
 #### 4. Fluxo de Eventos
 ##### 4.1 Fluxo Básico
 Ator | Sistema
-----|----
+-----|----
 1. Seleciona opção de Cadastrar Curso. |
  | 2. Exibe formulário para preenchimento dos dados do curso.
 3. Preenche o formulário e solicita o registro dos dados. |
- | 4. Verifica se os dados informados estão apropriados para serem salvos, registra os dados do curso e informa que o curso foi registrado com sucesso.
+ | 4. Verifica os dados informados.
+ | 5. Registra os dados do curso.
+ | 6. Informa que o curso foi registrado com sucesso.
 
 ##### 4.2 Fluxos Alternativos
 ##### 4.3 Fluxo de Exceção
