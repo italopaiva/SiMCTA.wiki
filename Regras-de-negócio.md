@@ -41,6 +41,13 @@ RN03|O campo de Valor do curso deve ser no formato de moeda.
 RN04|O nome do curso não pode ser alterado. 
 RN05|O curso não é excluído definitivamente do sistema. Caso for solicitada a exclusão de algum curso, este será desativado, mas seus dados ainda permanecerão em registro.
 
+##### RN01:
+Campo| Formato| Obrigatoriedade| Valor
+-----------|----------------|-----------------|-----------------------
+Nome|String|Sim| - 
+Descrição|String|Sim| - 
+Valor|Integer|Sim| Padrão: 0000,00 
+Duração|Integer|Sim| Padrão: 00
 
 ##### Turmas
 ID| Descrição
