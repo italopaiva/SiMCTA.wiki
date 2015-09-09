@@ -12,23 +12,20 @@ Data|Versão|Descrição|Autor
 #### 1. Caso de Uso: UC03 - Consultar Curso
 
 ##### 1.1 Breve Descrição
-Este caso de uso tem a finalidade de consultar um curso já cadastrado.
+Este caso de uso permite ao Funcionário consultar um curso já cadastrado para visualizar os cursos existentes.
 
 ##### 1.2 Escopo
 Sistema SiMCTA
 ##### 1.3 Nível
 Objetivo do usuário
 ##### 1.4 Ator Principal
-Funcionário
-##### 1.5 Interessados e Interesses
-Funcionário: deseja consultar os dados de um curso cadastrado.
-
-Dono da Empresa: deseja ter consultar seus cursos.
+Funcionário: representa o Secretário e o Diretor. 
 
 #### 2. Pré-Condições
-Usuário logado e identificado.
+Não há.
+
 #### 3. Pós-Condições
-Pelo menos um curso já registrado.
+Não há.
 
 #### 4. Fluxo de Eventos
 ##### 4.1 Fluxo Básico
