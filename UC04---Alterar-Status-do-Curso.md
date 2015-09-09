@@ -1,4 +1,4 @@
-# **Especificação de caso de Uso - Desativar Curso**
+# **Especificação de caso de Uso - Alterar Status do Curso**
 
 ##  ***SiMCTA***
    
