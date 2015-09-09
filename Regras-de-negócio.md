@@ -44,7 +44,7 @@ RN05|O curso não é excluído definitivamente do sistema. Caso for solicitada a
 ##### Tabela dos campos do curso:
 Campo| Formato| Obrigatoriedade| Valor
 -----------|----------------|-----------------|-----------------------
-Nome|Texro|Sim| - 
+Nome|Texto|Sim| - 
 Descrição|Texto|Sim| - 
 Valor|Número|Sim| Padrão: 0000,00 
 Duração|Número|Sim| Padrão: 00
