@@ -39,7 +39,7 @@ Ator | Sistema
 3. Preenche o formulário e solicita o registro dos dados. |
  | 4. Verifica os dados informados.
  | 5. Registra os dados do curso.
- | 6. Informa que o curso foi registrado com sucesso.
+ | 6. Informa que o curso foi registrado.
 
 ##### 4.2 Fluxos Alternativos
 ##### 4.3 Fluxo de Exceção
