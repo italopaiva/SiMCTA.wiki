@@ -38,7 +38,7 @@ Ator | Sistema
  | 2. Exibe lista de cursos cadastrados.
 3. Escolhe o curso a ser alterado. |
  | 4. Exibe formulário já preenchido com os dados do curso escolhido.
-5. Preenche o formulário e solicita a alteração dos dados. |
+5. Preenche o formulário e solicita a alteração dos dados. [RN04](Regras-de-negócio#cursos) |
  | 4. Verifica os dados informados.
  | 5. Altera os dados do curso.
  | 6. Informa que o curso foi alterado.
