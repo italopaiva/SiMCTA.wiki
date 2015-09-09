@@ -37,9 +37,8 @@ ID| Descrição
 -----|----------------------------------------------------------------
 RN01|O cadastro dos cursos devem conter os seguintes campos: Nome do curso, Descrição do curso, Valor do curso e Duração do curso.
 RN02|Todos os campos do cadastro do curso devem ser preenchidos.
-RN03|O campo de Valor do curso deve ser no formato de moeda.
-RN04|O nome do curso não pode ser alterado. 
-RN05|O curso não é excluído definitivamente do sistema. Caso for solicitada a exclusão de algum curso, este será desativado, mas seus dados ainda permanecerão em registro.
+RN03|O nome do curso não pode ser alterado. 
+RN04|O curso não é excluído definitivamente do sistema. Caso for solicitada a exclusão de algum curso, este será desativado, mas seus dados ainda permanecerão em registro.
 
 ##### Tabela dos campos do curso:
 Campo| Formato| Obrigatoriedade| Valor
@@ -52,5 +51,5 @@ Duração|Número|Sim| Padrão: 00
 ##### Turmas
 ID| Descrição
 -----|----------------------------------------------------------------
-RN06|Quando um curso estiver sendo ministrado, o sistema não pode permitir a criação de outra turma do mesmo curso no mesmo turno. Isso só será permitido quando o período dessa turma for finalizada.
-RN07|O código da turma dos cursos devem seguir a nomenclatura que é formada pela abreviação do nome do curso (03 letras), o turno, o mês e o ano da ocorrência do curso (SOM MA MM/AA).
+RN05|Quando um curso estiver sendo ministrado, o sistema não pode permitir a criação de outra turma do mesmo curso no mesmo turno. Isso só será permitido quando o período dessa turma for finalizada.
+RN06|O código da turma dos cursos devem seguir a nomenclatura que é formada pela abreviação do nome do curso (03 letras), o turno, o mês e o ano da ocorrência do curso (SOM MA MM/AA).
