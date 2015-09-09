@@ -40,7 +40,7 @@ RN02|Todos os campos do cadastro do curso devem ser preenchidos.
 RN03|O campo de Valor do curso deve ser no formato de moeda.
 RN04|O nome do curso não pode ser alterado. 
 RN05|O curso não é excluído definitivamente do sistema. Caso for solicitada a exclusão de algum curso, este será desativado, mas seus dados ainda permanecerão em registro.
-RN06| O campo do nome do curso não pode aceitar os seguintes caracteres
+
 
 ##### Turmas
 ID| Descrição
