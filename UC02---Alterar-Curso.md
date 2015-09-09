@@ -12,7 +12,7 @@ Data|Versão|Descrição|Autor
 #### 1. Caso de Uso: UC02 - Alterar Curso
 
 ##### 1.1 Breve Descrição
-Este caso de uso tem a finalidade de alterar um curso já cadastrado para atualizar suas informações.
+Este caso de uso permite ao Diretor alterar um curso já cadastrado para atualizar suas informações.
 
 ##### 1.2 Escopo
 Sistema SiMCTA
