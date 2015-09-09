@@ -36,7 +36,7 @@ Ator | Sistema
 -----|----
 1. Seleciona opção de Cadastrar Curso. |
  | 2. Exibe formulário para preenchimento dos dados do curso. [RN01](Regras-de-negócio#cursos)
-3. Preenche o formulário e solicita o registro dos dados. [RN03](Regras-de-negócio#cursos) |
+3. Preenche o formulário e solicita o registro dos dados. |
  | 4. Verifica os dados informados.
  | 5. Registra os dados do curso. [RN02](Regras-de-negócio#cursos)
  | 6. Informa que o curso foi registrado.
