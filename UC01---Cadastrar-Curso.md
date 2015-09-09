@@ -7,19 +7,35 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
+08/09/2015| 1.0 | Modelagem inicial do caso de uso | Edson Gomes e Hugo Martins
 
-####              UC01 - Cadastrar Curso
+#### 1. Caso de Uso: UC01 - Cadastrar Curso
 
-#### Descrição
+##### 1.1 Breve Descrição
+Este caso de uso tem a finalidade de cadastrar um novo curso.
 
-#### Fluxo de Eventos
-##### Fluxo Básico
-##### Fluxos Alternativos
-##### Fluxo de Exceção
+##### 1.2 Escopo
+Sistema SiMCTA
+##### 1.3 Nível
+Objetivo do usuário
+##### 1.4 Ator Principal
+Funcionário
+##### 1.5 Interessados e Interesses
+Funcionário: deseja cadastrar as informações dos curso para melhorar e organizar seu trabalho.
 
-#### Requisitos Especiais
+Dono da Empresa: deseja ter seus cursos catalogados para melhor geri-los.
 
-#### Pré-Condições
-#### Pós-Condições
+#### 2. Pré-Condições
+#### 3. Pós-Condições
+
+
+#### 4. Fluxo de Eventos
+##### 4.1 Fluxo Básico
+##### 4.2 Fluxos Alternativos
+##### 4.3 Fluxo de Exceção
+
+#### 5. Requisitos Especiais
+
+
 
  
