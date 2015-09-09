@@ -40,7 +40,7 @@ Ator | Sistema
  | 4. Exibe os dados do curso escolhido.
  | 5. Pede uma confirmação da exclusão do curso.
 6. Confirma exclusão do curso. |
- | 7. Informa a exclusão do curso.
+ | 7. Informa a exclusão do curso. [RN05](Regras-de-negócio#cursos)
 
 ##### 4.2 Fluxos Alternativos
 ##### 4.3 Fluxo de Exceção
