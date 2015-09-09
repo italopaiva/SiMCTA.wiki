@@ -12,7 +12,7 @@ Data|Versão|Descrição|Autor
 #### 1. Caso de Uso: UC01 - Cadastrar Curso
 
 ##### 1.1 Breve Descrição
-Este caso de uso permite ao funcionário cadastrar um novo curso para manter os cursos existentes no sistema.
+Este caso de uso permite ao funcionário cadastrar um novo curso para manter os dados dos cursos existentes da escola no sistema.
 
 ##### 1.2 Escopo
 Sistema SiMCTA
