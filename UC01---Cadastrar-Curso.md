@@ -12,21 +12,16 @@ Data|Versão|Descrição|Autor
 #### 1. Caso de Uso: UC01 - Cadastrar Curso
 
 ##### 1.1 Breve Descrição
-Este caso de uso permite ao funcionário cadastrar um novo curso para manter os dados dos cursos existentes da escola no sistema.
+Este caso de uso permite ao diretor cadastrar um novo curso para manter os dados dos cursos existentes da escola no sistema.
 
 ##### 1.2 Escopo
 Sistema SiMCTA
 ##### 1.3 Nível
 Objetivo do usuário
 ##### 1.4 Ator Principal
-Funcionário
-##### 1.5 Interessados e Interesses
-Funcionário: deseja cadastrar as informações dos curso para melhorar e organizar seu trabalho.
-
-Dono da Empresa: deseja ter seus cursos catalogados para melhor geri-los.
-
+Diretor
 #### 2. Pré-Condições
-Usuário logado e identificado.
+Diretor estar autenticado.
 #### 3. Pós-Condições
 Novo curso registrado.
 
