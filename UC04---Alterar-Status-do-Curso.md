@@ -35,7 +35,7 @@ Ator | Sistema
 3. Seleciona a opção que permite desativar o curso. |
  | 4. Pede uma confirmação da desativação do curso.
 6. Confirma desativação do curso. |
- | 7. Informa a desativação do curso. [RN05](Regras-de-negócio#cursos)
+ | 7. Informa a desativação do curso. 
 
 ##### 4.2 Fluxos Alternativos
 Ator | Sistema
