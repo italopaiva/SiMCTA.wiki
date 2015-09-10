@@ -17,4 +17,4 @@
 
 [UC03 - Consultar Curso](UC03---Consultar-Curso)
 
-[UC04 - Alterar Status do Curso](UC04---Excluir-Curso)
+[UC04 - Alterar Status do Curso](UC04---Alterar-Status-do-Curso)
