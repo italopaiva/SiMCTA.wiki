@@ -46,7 +46,7 @@ Serão utilizados todos os recursos alocados para o projeto, definidos no  [Plan
 
 [UC03 - Consultar Curso](UC03---Consultar-Curso)
 
-[UC04 - Excluir Curso](UC04---Excluir-Curso)
+[UC04 - Alterar Status do Curso](UC04---Alterar-Status-do-Curso)
 
 #### 5.                  Critérios de Avaliação
 Serão realizados testes unitários criados a partir dos [Casos de Teste](Casos-de-Teste-Iteração-1).
