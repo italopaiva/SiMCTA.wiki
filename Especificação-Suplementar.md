@@ -56,7 +56,7 @@ Este documento está estruturado em forma de seções enumerados em ordem cresce
 ##### 2.1               Tratamento de erros
 O sistema deve ser capaz de se recuperar de erros, retornando ao ponto de processamento anterior ao erro.
 ##### 2.2              Segurança
-Toda utilização do sistema requer que o usuário esteja previamente autenticado, à exceção do login.
+Para funcionalidades que só podem ser acessadas pelo Diretor o sistema deve prover uma autenticação.
 
 #### 3. Usabilidade
 Os requisitos de usabilidade foram inspirados pelos princípios fundamentais de usabilidade desenvolvidos por Nielsen (ROGERS et al., 2013, apud NIELSEN, 2001, p. 48) e seus colegas.
@@ -75,14 +75,12 @@ O sistema permitirá que o usuário saia de lugares inesperados utilizando saíd
 O sistema manterá um padrão de palavras, mensagens e ações, para evitar que o usuário pense que termos diferentes significam a mesma coisa.
 
 #### 4. Confiabilidade
-
-##### 4.1               Exatidão:
-	<Verificar a necessidade de existir exatidão na realização de algum cálculo específico ou na saida do sistema.>
-##### 4.2              Disponibilidade:
+ 
+##### 4.1              Disponibilidade:
 O sistema estará disponível durante todo o horário de atendimento ao público, por pelo menos 11h, de 8h às 12h, de 13h às 18h e de 19h às 21h.
 	
 Em casos extremos, na ocorrência de falha crítica que inviabilize a utilização do sistema, ele deverá estar estar apto para uso em no máximo 1 dia.
-##### 4.3              Recuperabilidade:
+##### 4.2             Recuperabilidade:
 O sistema manterá os dados inseridos no preenchimento de formulários salvos em uma memória cache para que caso ocorra um erro, os dados digitados possam ser recuperados.
 
 Na ocorrência de alguma falha média, o sistema deve informar o problema ao usuário e retornar a tela inicial do sistema, em um tempo máximo de 10min.
@@ -109,7 +107,7 @@ O sistema comportará pelos menos 3 usuários conectados ao sistema gerenciador 
 #### 6.                  Suportabilidade
 
 ##### 6.1               Padrão de Codificação
-O sistema deverá ser implementado seguindo o Padrão de Codificação em Java definido pela equipe no início do projeto.
+O sistema deverá ser implementado seguindo o [Padrão de Codificação em Java](folha-de-estilos) definido pela equipe no início do projeto.
 
 #### 7. Restrições de Design
 ##### 7.1               Linguagem de software
@@ -153,4 +151,4 @@ Caso o SGBD MySQL esteja hospedado em um outro computador ou servidor diferente 
 
 #### 11.             Padrões Aplicáveis
 ##### 11.1            Compatibilidade com o sistema operacional
-É esperado que o sistema seja compatível com o sistema operacional Windows 7 ou superior.
+É esperado que o sistema seja compatível com o sistema operacional Windows XP ou superior.
