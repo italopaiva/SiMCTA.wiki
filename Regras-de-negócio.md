@@ -38,7 +38,7 @@ ID| Descrição
 RN01|O cadastro dos cursos devem conter os seguintes campos: Nome do curso, Descrição do curso, Valor do curso e Duração do curso.
 RN02|Todos os campos do cadastro do curso devem ser preenchidos.
 RN03|O nome do curso não pode ser alterado. 
-RN04|Caso for solicitada a desativação de algum curso, seus dados ainda permanecerão em registro, podendo ser reativados.
+
 
 ##### Tabela dos campos do curso:
 Campo| Formato| Obrigatoriedade| Valor
