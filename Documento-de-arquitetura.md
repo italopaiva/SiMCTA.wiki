@@ -56,7 +56,7 @@ ID|Caso de Uso
 UC01| Cadastrar Curso
 UC02| Alterar Curso
 UC03| Consultar Curso
-UC04| Excluir Curso
+UC04| Alterar Status Curso
 
 
 ##### 4.1               Realizações de Casos de Uso
