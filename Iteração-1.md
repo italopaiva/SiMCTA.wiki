@@ -10,6 +10,8 @@
 
 [Diagrama de Classes](Diagrama-de-Classes-1)
 
+[Diagrama de Casos de Uso](diagrama-de-casos-de-uso)
+
 #### Casos de Uso
 [UC01 - Cadastrar Curso](UC01---Cadastrar-Curso)
 
