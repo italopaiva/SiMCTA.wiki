@@ -30,24 +30,20 @@ Curso desativado ou ativado.
 ##### 4.1 Fluxo Básico
 Ator | Sistema
 -----|----
-1. Seleciona opção de Desativar Curso. |
- | 2. Exibe lista de cursos cadastrados.
-3. Escolhe o curso a ser desativado. |
- | 4. Exibe os dados do curso escolhido.
- | 5. Pede uma confirmação da desativação do curso.
+1. Consulta o curso que deseja alterar a disponibilidade. |
+ | 2. Exibe os dados do curso escolhido.
+3. Seleciona a opção que permite desativar o curso. |
+ | 4. Pede uma confirmação da desativação do curso.
 6. Confirma desativação do curso. |
  | 7. Informa a desativação do curso. [RN05](Regras-de-negócio#cursos)
 
 ##### 4.2 Fluxos Alternativos
 Ator | Sistema
 -----|----
-1. Seleciona opção de Ativar Curso. |
- | 2. Exibe lista de cursos desativados.
-3. Escolhe o curso a ser ativado. |
- | 4. Exibe os dados do curso escolhido.
- | 5. Pede uma confirmação da ativação do curso.
-6. Confirma ativação do curso. |
- | 7. Informa a ativação do curso. 
+2.1 Seleciona opção que permite ativar o curso. |
+ | 2.2 Pede uma confirmação da ativação do curso.
+2.3 Confirma ativação do curso. |
+ | 2.4 Informa a ativação do curso. 
 
 ##### 4.3 Fluxo de Exceção
 
