@@ -8,6 +8,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 05/09/2015|1.0|Criação do documento|Edson Gomes
+09/09/2015|1.0|Ajuste de alguns requisitos|Emilie Morais
 
 #### 1. Introdução
 Este documento é o repositório de todos os requisitos do sistema SiMCTA não documentados nos casos de uso.
