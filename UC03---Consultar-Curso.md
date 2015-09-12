@@ -31,12 +31,26 @@ Não há.
 ##### 4.1 Fluxo Básico
 Ator | Sistema
 -----|----
-1. Seleciona opção de Consultar Curso. |
- | 2. Exibe lista de cursos cadastrados.
-3. Escolhe o curso a ser consultado. |
+1. Seleciona opção de Consultar Curso. | 
+ | 2 Exibe lista de cursos cadastrados. [FA1]
+2. Digita o nome do curso a ser consultado.| [FE1]
+|3. Apresenta o curso consultado. 
  | 4. Exibe os dados do curso escolhido.
 
 ##### 4.2 Fluxos Alternativos
+
+FA1: Acessa o curso pela lista
+Ator | Sistema
+-----|----
+1. Escolhe o curso a ser consultado pela lista. |
+ | 2. Exibe os dados do curso escolhido.
+
 ##### 4.3 Fluxo de Exceção
+
+FE1: Curso não encontrado
+Ator | Sistema
+-----|----
+| Exibe uma mensagem informando que o curso não foi encontrado.
+| Volta para o passo 2 do fluxo principal. 
 
 #### 5. Requisitos Especiais
