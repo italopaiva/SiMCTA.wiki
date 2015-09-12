@@ -193,6 +193,7 @@ Data|Versão|Descrição|Autor
 #### 11. Comentários
 
 * O conteúdo dos comentários em uma única linha deve ser separado por um único espaço das barras duplas (‘//’), não sendo necessário o uso de ponto final para indicar o fim do comentário.
+  * Os comentários especiais de uma linha para destacar ou delimitar um grupo de linhas pode ser feito utilizando os delimitadores '/**' '*/'.
 * Já os comentários que precisem de mais de uma linha, os símbolos ‘/*’ e ‘*/’ devem estar cada um em uma linha diferente e o conteúdo do comentário em linhas diferentes das que se encontram os símbolos. No caso em que o contexto permitir, é necessário o uso de ponto final.
 * Ao gerar comentários em blocos, que precisam mais de uma linha, cada linha de comentário deve começar com "* " antes de seu conteúdo.
 * Todos os comentários devem começar com letra maiúscula.
@@ -201,8 +202,10 @@ Data|Versão|Descrição|Autor
    _Exemplo 6:_
 
               // Comentários de uma linha para o programa
+ 
+              /** Comentário especial de uma linha */
 
               /*
                * Comentários com mais de uma linha para o programa.
                * Sempre com 1 espaço e letra maiúscula.
-              */
+               */
