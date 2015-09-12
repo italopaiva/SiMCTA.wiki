@@ -32,15 +32,14 @@ Ator | Sistema
 1. Seleciona opção de Cadastrar Curso. |
  | 2. Exibe formulário para preenchimento dos dados do curso. [RN01](Regras-de-negócio#cursos)
 3. Preenche o formulário e solicita o registro dos dados. |
- | 4. Verifica os dados informados.
+ | 4. Verifica os dados informados. [FE01]
  | 5. Registra os dados do curso. [RN02](Regras-de-negócio#cursos)
  | 6. Informa que o curso foi registrado.
 
 ##### 4.2 Fluxos Alternativos
+
 ##### 4.3 Fluxo de Exceção
 
-#### 5. Requisitos Especiais
+FE01 - No passo 4 do fluxo principal, o sistema verifica a validade dos dados informados, caso algum campo não esteja de acordo com o padrão estabelecido na [RN01](Regras-de-negócio#cursos), o sistema exibe uma mensagem informando o erro ocorrido e volta ao passo 2 do fluxo principal.
 
 
-
- 
