@@ -34,7 +34,7 @@ O plano está organizado nos seguintes aspectos:
 
 
 #### 2.                  Plano
-![Imgur](http://i.imgur.com/bUj6vL3.png)
+![Imgur](http://i.imgur.com/rl57i06.png?1)
 
 #### 3.                  Recursos
 Serão utilizados todos os recursos alocados para o projeto, definidos no  [Plano de Desenvolvimento de Software](https://github.com/italopaiva/SiMCTA/wiki/Plano-de-Desenvolvimento-de-Software).
