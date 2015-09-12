@@ -12,6 +12,8 @@
 
 [Diagrama de Casos de Uso](diagrama-de-casos-de-uso)
 
+[Modelo Conceitual do Banco de Dados](modelo-banco-1)
+
 #### Casos de Uso
 [UC01 - Cadastrar Curso](UC01---Cadastrar-Curso)
 
