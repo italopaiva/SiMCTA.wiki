@@ -52,7 +52,7 @@ FE1: Curso não encontrado
 
 Ator | Sistema
 -----|----
-| Exibe uma mensagem informando que o curso não foi encontrado.
-| Volta para o passo 2 do fluxo principal. 
+ | 1. Exibe uma mensagem informando que o curso não foi encontrado.
+ | 2. Volta para o passo 2 do fluxo principal.  
 
 #### 5. Requisitos Especiais
