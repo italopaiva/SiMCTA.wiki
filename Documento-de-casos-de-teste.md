@@ -5,12 +5,12 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 05/09/2015|1.0|Criação do documento| Hugo Martins
 
-## **UC01: Cadastrar Curso**
-### **CT001_00:** Cadastrar curso com todos os dados preenchidos corretamente
-####**Descrição:** Este caso de teste tem por objetivo testar se o sistema está cadastrando corretamente um curso quando todos os campos são preenchidos corretamente.
-####**Pré-condições:** Todos os campos preenchidos corretamente.
-####**Pós-condições:** O sistema exibirá uma mensagem indicando que o curso foi cadastrado com sucesso.
-####**Dados requeridos:** Nome do curso, Descrição do curso, Valor do curso e Duração do curso.
+### **UC01: Cadastrar Curso**
+#### **CT001_00:** Cadastrar curso com todos os dados preenchidos corretamente
+**Descrição:** Este caso de teste tem por objetivo testar se o sistema está cadastrando corretamente um curso quando todos os campos são preenchidos corretamente.
+**Pré-condições:** Todos os campos preenchidos corretamente.
+**Pós-condições:** O sistema exibirá uma mensagem indicando que o curso foi cadastrado com sucesso.
+**Dados requeridos:** Nome do curso, Descrição do curso, Valor do curso e Duração do curso.
 
 ###**CT002_00:** Cadastrar curso sem o preenchimento do campo do Nome do curso
 ####**Descrição:** Este cado de teste tem por objetivo testar se o sistema está permitindo o cadastro do curso com o campo do Nome do curso em branco.
