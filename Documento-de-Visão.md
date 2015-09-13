@@ -8,7 +8,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 02/09/2015|1.0|Criação do documento|Edson Gomes, Emilie Morais, Hugo Martins, Ítalo Paiva
-03/09/2015|1.0|Adição do estudo de softwares concorrentes gratuitos| Edson Gomes
+03/09/2015|1.0|Inclusão do estudo de softwares concorrentes gratuitos| Edson Gomes
 
 #### 1. Introdução
 O objetivo deste documento é estabelecer uma visão do SiMCTA que visa solucionar o problema da ineficiência na gestão de matrículas que o Centro de Treitamento Automotivo (CTA) enfrenta atualmente. Com isso, esse documento apresenta as necessidades macro do CTA, características gerais e envolvidos. 
