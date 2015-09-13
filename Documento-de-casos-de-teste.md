@@ -5,7 +5,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 05/09/2015|1.0|Criação do documento| Hugo Martins
 
-* ###[UC01](UC01---Cadastrar-Curso): Cadastrar Curso
+* ###[UC01: Cadastrar Curso](UC01---Cadastrar-Curso)
   * ####**CT001_00:** Cadastrar curso com todos os dados preenchidos corretamente
     **Descrição:** Este caso de teste tem por objetivo testar se o sistema está cadastrando corretamente   um curso quando todos os campos são preenchidos corretamente.
 
@@ -60,8 +60,8 @@ Data|Versão|Descrição|Autor
 
     **Dados requeridos:** Nome do curso, Descrição do curso, Valor do curso e Duração do curso.
 
-* ### [UC02](UC02---Alterar-Curso): Alterar Curso
-   * #### **CT007_00:** Alterar o Nome do curso
+* ### [UC02: Alterar Curso](UC02---Alterar-Curso)
+  * #### **CT007_00:** Alterar o Nome do curso
     **Descrição:** Esse caso de teste tem por objetivo testar se o sistema está permitindo a alteração do nome do curso.
 
     **Pré-condições:** Opção de alterar curso ter sido selecionada.
@@ -70,7 +70,7 @@ Data|Versão|Descrição|Autor
 
     **Dados requeridos:** Nome do curso.
 
-   * #### **CT008_00:** Alterar descrição do curso
+  * #### **CT008_00:** Alterar descrição do curso
     **Descrição:** Esse caso de teste tem por objetivo testar se o sistema está permitindo a alteração da descrição do curso.
 
     **Pré-condições:** Opção de alterar curso ter sido selecionada.
@@ -79,7 +79,7 @@ Data|Versão|Descrição|Autor
 
     **Dados requeridos:** Descrição do curso.
 
-   * #### **CT009_00:** Alterar valor do curso
+  * #### **CT009_00:** Alterar valor do curso
     **Descrição:** Esse caso de teste tem por objetivo testar se o sistema está permitindo a alteração do valor do curso.
 
     **Pré-condições:** Opção de alterar curso ter sido selecionada.
@@ -88,7 +88,7 @@ Data|Versão|Descrição|Autor
 
     **Dados requeridos:** Valor do curso.
 
-   * #### **CT010_00:** Alterar valor do curso com o dado fora do padrão moeda.
+  * #### **CT010_00:** Alterar valor do curso com o dado fora do padrão moeda.
     **Descrição:** Esse caso de teste tem por objetivo testar se o sistema está permitindo a alteração do valor do curso com o dado fora do padrão moeda.
 
     **Pré-condições:** Opção de alterar curso ter sido selecionada.
@@ -97,7 +97,7 @@ Data|Versão|Descrição|Autor
 
     **Dados requeridos:** Valor do curso.
 
-   * #### **CT011_00:** Alterar duração do curso
+  * #### **CT011_00:** Alterar duração do curso
     **Descrição:** Esse caso de teste tem por objetivo testar se o sistema está permitindo a alteração da duração do curso.
 
     **Pré-condições:** Opção de alterar curso ter sido selecionada.
@@ -106,8 +106,8 @@ Data|Versão|Descrição|Autor
 
     **Dados requeridos:** Duração do curso.
 
-* ### [UC03](UC03---Consultar-Curso): Consultar Curso
-   * #### **CT012_00:** Consultar curso
+* ### [UC03: Consultar Curso](UC03---Consultar-Curso)
+  * #### **CT012_00:** Consultar curso
     **Descrição:** Este caso de teste tem por objetivo testar se o sistema está pesquisando corretamente o curso pelo nome.
 
     **Pré-condições:** Campo de consulta preenchido e a opção de consulta selecionada.
@@ -116,7 +116,7 @@ Data|Versão|Descrição|Autor
 
     **Dados requeridos:** Campo de consulta.
 
-   * #### **CT013_00:** Consultar curso com o campo de consulta vazio
+  * #### **CT013_00:** Consultar curso com o campo de consulta vazio
     **Descrição:** Este caso de teste tem por objetivo testar se o sistema está permitindo a consulta de cursos quando o campo de consulta estiver vazio.
 
     **Pré-condições:** Opção de consulta selecionada.
@@ -125,8 +125,8 @@ Data|Versão|Descrição|Autor
 
     **Dados requeridos:** Nenhum.
 
-* ### [UC04](UC04---Alterar-Status-do-Curso): Alterar status do curso
-   * #### **CT014_00:** Excluir curso
+* ### [UC04: Alterar status do curso](UC04---Alterar-Status-do-Curso)
+  * #### **CT014_00:** Excluir curso
     **Descrição:** Este caso de teste tem por objetivo testar se o sistema está desativando o curso do sistema.
 
     **Pré-condições:** Curso desejado ter sido selecionado e a opção de excluir curso ter sido selecionada.
