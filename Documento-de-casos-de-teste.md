@@ -5,7 +5,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 05/09/2015|1.0|Criação do documento| Hugo Martins
 
-### **UC01: Cadastrar Curso**
+### [UC01](UC01---Cadastrar-Curso): Cadastrar Curso
 #### **CT001_00:** Cadastrar curso com todos os dados preenchidos corretamente
 **Descrição:** Este caso de teste tem por objetivo testar se o sistema está cadastrando corretamente um curso quando todos os campos são preenchidos corretamente.
 
@@ -60,7 +60,7 @@ Data|Versão|Descrição|Autor
 
 **Dados requeridos:** Nome do curso, Descrição do curso, Valor do curso e Duração do curso.
 
-###**UC02:** Alterar Curso
+### [UC02](UC02---Alterar-Curso): Alterar Curso
 ####**CT007_00:** Alterar o Nome do curso
 **Descrição:** Esse caso de teste tem por objetivo testar se o sistema está permitindo a alteração do nome do curso.
 
@@ -106,7 +106,7 @@ Data|Versão|Descrição|Autor
 
 **Dados requeridos:** Duração do curso.
 
-###**UC03:** Consultar Curso
+### [UC03](UC03---Consultar-Curso): Consultar Curso
 ####**CT012_00:** Consultar curso
 **Descrição:** Este caso de teste tem por objetivo testar se o sistema está pesquisando corretamente o curso pelo nome.
 
@@ -125,7 +125,7 @@ Data|Versão|Descrição|Autor
 
 **Dados requeridos:** Nenhum.
 
-###**UC04:** Excluir Curso
+### [UC04](UC04---Alterar-Status-do-Curso): Alterar status do curso
 ####**CT014_00:** Excluir curso
 **Descrição:** Este caso de teste tem por objetivo testar se o sistema está desativando o curso do sistema.
 
