@@ -29,7 +29,7 @@ Novo curso registrado.
 ##### 4.1 Fluxo Básico
 Ator | Sistema
 -----|----
-1. Seleciona opção de Cadastrar Curso. |
+1. Seleciona opção que permite o cadastro de um novo curso. |
  | 2. Exibe formulário para preenchimento dos dados do curso. [RN01](Regras-de-negócio#cursos)
 3. Preenche o formulário e solicita o registro dos dados. |
  | 4. Verifica os dados informados. [FE01]
