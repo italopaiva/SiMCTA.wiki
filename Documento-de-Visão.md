@@ -122,7 +122,7 @@ O software SiMCTA auxiliará o CTA Cursos no gestão dos seus alunos, cursos, pr
 
 ##### 4.1 Perspectiva do Produto
 O sistema descrito neste documento implementa apenas o módulo de gestão de matrículas da CTA Cursos, responsável pelas atividades inerentes aos alunos, cursos, turmas, certificados e pagamentos. O módulo de gestão de matrícula é o primeiro módulo a ser desenvolvido para o contexto da CTA Cursos, não havendo ainda nenhum outro sistema para realizar integração.
-Com o sistema SiMCTA, espera-se fornecer um software que implemente o módulo de gestão de matrículas, de forma a auxiliar a empresa a melhorar seus processos de trabalho.
+Dessa forma com o SiMCTA, espera-se fornecer um software para auxiliar a empresa a melhorar seus processos de trabalho.
 
 ##### 4.2 Suposições e Dependências
 Caso algum desses itens especificados abaixo sofrerem alterações ao decorrer do desenvolvimento do projeto, estas mudanças devem ser refletidas no documento de visão para facilitar à todos os envolvidos o desenvolvimento do sistema. Os itens são os seguintes:
