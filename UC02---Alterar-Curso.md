@@ -22,7 +22,7 @@ Objetivo do usuário
 Diretor
 
 #### 2. Pré-Condições
-Diretor autenticado.
+O curso a ser alterado já deve ter sido selecionado e o Diretor deve estar corretamente autenticado.
 
 #### 3. Pós-Condições
 Informações do curso alteradas.
@@ -31,12 +31,17 @@ Informações do curso alteradas.
 ##### 4.1 Fluxo Básico
 Ator | Sistema
 -----|----
-1. Seleciona opção de Alterar Curso. |
- | 2. Exibe lista de cursos cadastrados.
-3. Escolhe o curso a ser alterado. |
- | 4. Exibe formulário já preenchido com os dados do curso escolhido.
-5. Preenche o formulário e solicita a alteração dos dados. [RN04](Regras-de-negócio#cursos) |
- | 4. Verifica os dados informados.
+1. Seleciona opção que permite a alteração dos dados do curso. |
+ | 2. Exibe os dados atuais do curso escolhido.
+3. Preenche os novos dados e solicita a alteração dos dados do curso. [RN03](Regras-de-negócio#cursos) |
+ | 4. Verifica os dados informados. [RN01](Regras-de-negócio#cursos)[FE01]
  | 5. Altera os dados do curso.
  | 6. Informa que o curso foi alterado.
 
+##### 4.2 Fluxos alternativos
+
+Não há fluxos alternativos.
+
+##### 4.3 Fluxos de exceção
+
+**FE01** - No passo 4 do fluxo principal o sistema verifica os dados informados. Caso algum campo não atenda à Regra de Negócio [RN01](Regras-de-negócio#cursos), o sistema exibe uma mensagem informando o erro ocorrido e volta ao passo 2 do fluxo principal.
