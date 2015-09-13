@@ -44,7 +44,7 @@ Os aspectos, presentes nesse documento, definidos para o projeto são:
 O projeto tem como objetivo desenvolver um sistema de matrículas para o Centro de Treinamento Automotivo, que se trata de uma escola de cursos técnicos na área automotiva. 
 
 ##### 2.2               Suposições e Restrições
-Esse projeto possui uma restrição de prazo, pois tem uma data final determinada. 
+* Restrição de prazo: tem uma data final determinada;
 ##### 2.3               Produtos Liberados do Projeto
 Como entregáveis do projeto temos os seguintes artefatos:
 	
