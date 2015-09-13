@@ -45,9 +45,9 @@ O projeto tem como objetivo desenvolver um sistema de matrículas para o Centro 
 
 ##### 2.2               Suposições e Restrições
 * Restrição de prazo: tem uma data final determinada;
+
 ##### 2.3               Produtos Liberados do Projeto
-Como entregáveis do projeto temos os seguintes artefatos:
-	
+Como entregáveis do projeto estão os seguintes artefatos:
 * Documento de Visão;
 * Regras de Negócio;
 * Especificações de caso de uso;
@@ -56,6 +56,7 @@ Como entregáveis do projeto temos os seguintes artefatos:
 * Documento de Arquitetura;
 * Diagrama de Sequência;
 * Diagrama de Classes;
+* Incremento de software;
 
 ##### 2.4               Evolução do Plano de Desenvolvimento de Software
 Esse plano será revisado e refinado, quando necessário, ao final de cada iteração.
