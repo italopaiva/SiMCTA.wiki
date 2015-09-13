@@ -14,7 +14,7 @@ Data|Versão|Descrição|Autor
 Este documento é o repositório de todos os requisitos do sistema SiMCTA não documentados nos casos de uso.
 
 ##### 1.1 Finalidade
-Este documento tem por finalidade compreender e descrever todos os requisitos do sistema SiMCTA não registrados nos casos de uso.
+Este documento tem por finalidade categorizar e representar os requisitos não-funcionais para conhecimento da equipe de desenvolvimento.
 
 ##### 1.2 Escopo
 Esta especificação suplementar engloba os requisitos legais, reguladores e de qualidade (incluindo requisitos de usabilidade, confiabilidade, desempenho e suportabilidade) do sistema a ser construído, além de outros requisitos, como sistemas operacionais e ambientes, requisitos de compatibilidade e restrições de design.
