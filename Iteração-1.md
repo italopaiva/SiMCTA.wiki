@@ -16,6 +16,8 @@
 
 [Modelo Conceitual do Banco de Dados](modelo-banco-1)
 
+[Documento de casos de teste](Documento-de-casos-de-teste#vers%C3%A3o-10)
+
 #### Casos de Uso
 [UC01 - Cadastrar Curso](UC01---Cadastrar-Curso)
 
