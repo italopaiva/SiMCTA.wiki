@@ -33,7 +33,7 @@ Data|Versão|Descrição|Autor
 
     **Dados requeridos:** Nome do curso, Valor do curso e Duração do curso.
 
-   * #### **CT004_00: Cadastrar curso sem o preenchimento do campo do Valor do curso.
+   * ####**CT004_00:** Cadastrar curso sem o preenchimento do campo do Valor do curso.
     **Descrição:** Este caso de teste tem por objetivo testar se o sistema está permitindo o cadastro do curso com o campo do Valor do curso em branco.
 
     **Pré-condições:** Campo do Valor do curso em branco e os demais campos preenchidos corretamente.
