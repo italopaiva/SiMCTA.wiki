@@ -24,7 +24,7 @@ Data|Versão|Descrição|Autor
 
     **Dados requeridos:** Descrição do curso, Valor do curso e Duração do curso
 
-   * ####**CT003_00:** Cadastrar curso sem o preenchimento do campo da Descrição do curso
+   * ####**CT003_00:** Cadastrar curso sem o preenchimento do campo da Descrição do curso.
     **Descrição:** Este caso de teste tem por objetivo testar se o sistema está permitindo o cadastro do curso com o campo da Descrição do curso em branco.
 
     **Pré-condições:** Campo da Descrição do curso em branco e os demais campos preenchidos corretamente.
