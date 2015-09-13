@@ -28,9 +28,9 @@ Será utilizado o GitHub como ferramenta de apoio para a gerência de configura�
 
 #### 3.                 Processo de utilização do repositório
 ##### 3.1               Política de branches       
-Serão mantidas duas branches fixas no repositório, as branches master e approval. A branch master armazenará o código revisado e estável da aplicação, enquanto a branch approval armazenará o código produzido pela equipe que ainda necessita de revisão. Após a aprovação do código da branch approval pela equipe de gerência, a branch master será atualizada com o novo código.
+Serão mantidas duas branches fixas no repositório, as branches master e approval. A branch master armazenará o código revisado e estável da aplicação, enquanto a branch approval armazenará o código produzido pela equipe que ainda necessita de revisão. Após a aprovação do código da branch approval pela dupla de gerência, a branch master será atualizada com o novo código.
 
-Para cada issue a ser resolvida, deve-se criar uma branch, dentro da branch approval, com o número da respectiva issue, seguindo o seguinte padrão: ‘issueXXX’, onde ‘XXX’ corresponde ao número da issue.
+Para cada issue a ser resolvida, deve-se criar uma branch, dentro da branch approval, seguindo o seguinte padrão: ‘issueXXX’, onde ‘XXX’ corresponde ao número da issue.
 
 Após a mesclagem da branch issueXXX com a branch approval, a branch issueXXX deve ser apagada do repositório.
 
@@ -38,6 +38,6 @@ Após a mesclagem da branch issueXXX com a branch approval, a branch issueXXX de
 ##### 3.2.              Padrão de nomenclatura
 * Os commits devem possuir suas mensagens escritas em inglês e seguir o padrão: 
       
-    “Issue #XXX - message[...]”, onde ‘XXX’ é o número da issue, para que assim possa ser possível o hiperlink   entre os commits e as issues no repositório;
+    “Issue #XXX - message[...]”, onde ‘XXX’ é o número da issue, para que assim possa ser possível o hiperlink entre os commits e as issues no repositório;
 
 * As issues serão escritas em português;
