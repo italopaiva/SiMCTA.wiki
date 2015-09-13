@@ -18,7 +18,7 @@ Esse documento descreve todas as regras de negócio referentes ao Centro de Trei
 As regras de negócio aqui descritas tem como finalidade repassar para a equipe que irá implementar o software de modo que suas funcionalidades estejam de acordo com as regras e normas da escola de modo que seja mantida a forma com que a escola organiza seus processos de trabalho.
 ##### 1.2               Escopo
 
-Para este plano foram considerados os aspectos da Visão do projeto.
+Para este plano foram considerados os aspectos da Visão do sistema.
 
 ##### 1.3               Referências
 
@@ -26,7 +26,7 @@ Para este plano foram considerados os aspectos da Visão do projeto.
 
 ##### 1.4               Visão Geral
 
-Este documento apresenta todas as regras de negócio que devem compor o produto.
+Este documento apresenta todas as regras de negócio que devem compor o produto e elas estão divididas em categorias que compõem o sistema.
 
 #### 2.                  Definições
 Nesta seção serão listadas as regras de negócios que devem ser atribuídas ao sistema para o seu correto funcionamento. Cada Regra de negócio está identificada por um código denominado RN e o número da mesma. 
@@ -47,9 +47,3 @@ Nome|Texto|Sim| -
 Descrição|Texto|Sim| - 
 Valor|Número|Sim| Padrão: 0000,00 
 Duração|Número|Sim| Padrão: 00
-
-##### Turmas
-ID| Descrição
------|----------------------------------------------------------------
-RN05|Quando um curso estiver sendo ministrado, o sistema não pode permitir a criação de outra turma do mesmo curso no mesmo turno. Isso só será permitido quando o período dessa turma for finalizada.
-RN06|O código da turma dos cursos devem seguir a nomenclatura que é formada pela abreviação do nome do curso (03 letras), o turno, o mês e o ano da ocorrência do curso (SOM MA MM/AA).
