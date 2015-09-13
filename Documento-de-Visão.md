@@ -44,7 +44,7 @@ Para o projeto foram considerados envolvidos no projeto todos que tem algum tipo
 
 Nome|Descrição|Responsabilidades
 ----|---------|------------------------------------------------------
-Emilie Morais|Membro da equipe de desenvolvimento|Desenvolver o sistema, Assegurar que o sistema será mantido
+Emilie Morais|Membro da equipe de desenvolvimento|Desenvolver o sistema, Assegurar que o sistema será mantido, Representar o cliente 
 Edson Gomes|Membro da equipe de desenvolvimento|Desenvolver o sistema, Assegurar que o sistema será mantido
 Hugo Martins|Membro da equipe de desenvolvimento|Desenvolver o sistema, Assegurar que o sistema será mantido
 Ítalo Paiva|Membro da equipe de desenvolvimento|Desenvolver o sistema, Assegurar que o sistema será mantido
