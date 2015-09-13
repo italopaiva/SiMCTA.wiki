@@ -40,7 +40,3 @@ Ator | Sistema
  | 5. Altera os dados do curso.
  | 6. Informa que o curso foi alterado.
 
-##### 4.2 Fluxos Alternativos
-##### 4.3 Fluxo de Exceção
-
-#### 5. Requisitos Especiais
