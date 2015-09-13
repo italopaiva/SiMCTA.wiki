@@ -16,7 +16,7 @@ Data|Versão|Descrição|Autor
 **Dados requeridos:** Nome do curso, Descrição do curso, Valor do curso e Duração do curso.
 
 ####**CT002_00:** Cadastrar curso sem o preenchimento do campo do Nome do curso
-**Descrição:** Este cado de teste tem por objetivo testar se o sistema está permitindo o cadastro do curso com o campo do Nome do curso em branco.
+**Descrição:** Este cado de teste tem por objetivo testar se o sistema está permitindo o cadastro do curso com o campo do Nome do curso em branco.\n
 **Pré-condições:** Campo do Nome do curso em branco e os demais campos preenchidos corretamente.
 **Pós-condições:** O sistema exibirá uma mensagem indicando que o curso não foi cadastrado com sucesso, pois existe um ou mais campos em branco.
 **Dados requeridos:** Descrição do curso, Valor do curso e Duração do curso
