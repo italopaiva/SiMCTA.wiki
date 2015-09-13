@@ -35,7 +35,7 @@ Nesta seção serão listadas as regras de negócios que devem ser atribuídas a
 
 ID| Descrição
 -----|----------------------------------------------------------------
-RN01|Os cursos devem conter os seguintes atributos: Nome do curso, Descrição do curso, Valor do curso e Duração do curso (vide [Tabela dos campos do curso](Regras-de-negócio#Tabela dos campos do curso:)).
+RN01|Os cursos devem conter os seguintes atributos: Nome do curso, Descrição do curso, Valor do curso e Duração do curso (vide [Tabela dos campos do curso](Regras-de-negócio#Tabela)).
 RN02|Todos os campos são obrigatórios para o cadastro de um curso.
 RN03|O nome do curso não pode ser alterado. 
 
