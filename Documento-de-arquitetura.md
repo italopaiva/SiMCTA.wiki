@@ -24,7 +24,7 @@ Esse documento trata de elementos arquiteturais e leva em consideração as espe
 
 ##### 1.4               Visão Geral
 
-Nesse documento é apresentada a representação da arquitetura, suas metas e restrições, as diferentes visões, como: caso de uso, lógica, de processos, de implantação, de implementação e de dados. Também são apresentadas as relações entre a arquitetura e o desempenho e entre a arquitetura e a qualidade.
+Nesse documento é apresentada a representação da arquitetura, suas metas e restrições, as diferentes visões, como: caso de uso, lógica, de processos, de implantação, de implementação e de dados.
 
 #### 2.                  Representação da Arquitetura
 
