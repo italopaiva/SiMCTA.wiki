@@ -87,11 +87,13 @@ Há uma grande oferta de sistemas de gerenciamento escolar pagos. Geralmente, as
 **Software Unicollege para Gestão Educacional -** “Sistema destinado a instituições de ensino que permite integrar os diversos processos organizacionais, oferecendo rapidez no atendimento ao cliente e facilidade na obtenção de informações para tomada de decisões.” (Datalógica Informática).
 
 Apesar de diferentes, a maioria das soluções de sistemas de gerenciamento escolar têm características semelhantes. Em geral, elas apresentam as seguintes vantagens e desvantagens:
+
 a. Vantagens
 * Grande experiência no domínio escolar.
 * Soluções configuráveis e flexíveis, podendo se adaptar às características da escola, tais como horários, grades curriculares, calendários escolares e cálculo de notas finais.
 * Opções de softwares on-line, acessíveis por meio da internet.
 * Suporte técnico especializado.
+
 b. Desvantagens
 * Soluções muito robustas para o contexto em questão.
 * Alto custo de compra e manutenção.
