@@ -30,7 +30,7 @@ Para este plano foram considerados os seguintes aspectos:
 
 [Agile modeler](http://www.ambysoft.com/unifiedprocess/aup11/html/roles.html)
 
-Consultar Documento de Visão, seção [Glossário](Documento-de-Visão#7-gloss%C3%A1rio).
+Para outras definições: Consultar Documento de Visão, seção [Glossário](Documento-de-Visão#7-gloss%C3%A1rio).
 
 ##### 1.4               Referências
 [Documento de Visão](https://github.com/italopaiva/SiMCTA/wiki/Documento-de-Vis%C3%A3o)
