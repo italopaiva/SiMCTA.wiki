@@ -50,9 +50,4 @@ Ator | Sistema
 
 FE1: Curso não encontrado
 
-Ator | Sistema
------|----
- | 1. Exibe uma mensagem informando que o curso não foi encontrado.
- | 2. Volta para o passo 2 do fluxo principal.  
-
-#### 5. Requisitos Especiais
+O sistema exibe uma mensagem informando que o curso não foi encontrado e volta para o passo 2 do fluxo principal.  
