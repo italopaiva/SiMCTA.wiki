@@ -6,7 +6,7 @@ Data|Versão|Descrição|Autor
 05/09/2015|1.0|Criação do documento| Hugo Martins
 
 ###[UC01](UC01---Cadastrar-Curso): Cadastrar Curso
-####* **CT001_00:** Cadastrar curso com todos os dados preenchidos corretamente
+####**CT001_00:** Cadastrar curso com todos os dados preenchidos corretamente
 **Descrição:** Este caso de teste tem por objetivo testar se o sistema está cadastrando corretamente um curso quando todos os campos são preenchidos corretamente.
 
 **Pré-condições:** Todos os campos preenchidos corretamente.
