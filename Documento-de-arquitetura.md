@@ -31,7 +31,7 @@ Nesse documento é apresentada a representação da arquitetura, suas metas e re
 
 Para o SiMCTA a arquitetura proposta é a de quatro camadas, sendo: _Model, View, Controller_ e _DAO_. 
 
-A camada _Model_ é responsável por estabelecer o modelo que representa a classe, dessa forma, contém seus atributos, ela se comunica diretamente apenas com a camada _Controller_.
+A camada _Model_ é responsável por estabelecer o modelo que representa a classe, dessa forma, contém seus atributos. Ela se comunica diretamente apenas com a camada _Controller_.
 
 A camada _Controller_ é responsável por processar as informações provenientes da _View_, ou seja, solicitadas pelo usuário, utilizando ou alterando dados da _Model_. Essa camada também estabelece comunicação com o banco de dados por intermédio da camada _DAO_.
 
