@@ -24,7 +24,7 @@ Para este plano foram considerados os seguintes aspectos:
 Esse documento apresenta a ferramenta utilizada como repositório e seu processo de utilização.
 
 #### 2.                 Ferramentas
-Será utilizado o GitHub como ferramenta de apoio para a gerência de configuração do projeto, como controle de armazenamento e de versão.
+Será utilizado o [GitHub](https://github.com/) como ferramenta de apoio para a gerência de configuração do projeto, como controle de armazenamento e de versão.
 
 #### 3.                 Processo de utilização do repositório
 ##### 3.1               Política de branches       
