@@ -31,7 +31,7 @@ Não há.
 ##### 4.1 Fluxo Básico
 Ator | Sistema
 -----|----
-1. Seleciona opção de Consultar Curso. | 
+1. Seleciona opção que permite a consulta de um curso. | 
  | 2. Exibe lista de cursos cadastrados. [FA1]
 3. Digita o nome do curso a ser consultado. [FE1]|
 |4. Apresenta o curso consultado. 
