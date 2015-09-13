@@ -66,10 +66,8 @@ Esse plano será revisado e refinado, quando necessário, ao final de cada itera
 A equipe de trabalho do projeto é estruturada de modo a permitir que todos do grupo trabalhem igualmente. Assim foi definido que a cada iteração terá uma dupla de gerentes que ficará responsável por planejar, acompanhar e verificar a iteração. Essa estrutura pode ser vista na imagem seguinte.
 
 ![estrutura](http://i.imgur.com/oiQw1th.png)
-##### 3.2               Interfaces Externas
-O projeto possui uma interface de comunicação externa com a interessada no projeto Milene Serrado, que é responsável por monitorar e acompanhar o projeto, dessa forma A aprovação do projeto é realizada por ela.
 
-##### 3.3               Papéis e Responsabilidades
+##### 3.2               Papéis e Responsabilidades
 Pessoa|Papéis no AUP
 ------------ | -------------|
 Emilie Morais|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e Testador
