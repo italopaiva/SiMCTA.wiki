@@ -11,11 +11,11 @@ Data|Versão|Descrição|Autor
 
 #### 1.                  Introdução
 
-Esse documento descreve todas as regras de negócio referentes ao Centro de Treinamento Automotivo (CTA). Essas regras de negócio devem ser levadas em consideração no momento de implementação do software para não ferir as regras e normas da escola de modo que seja mantida a forma com que a escola organiza seus processos de trabalho.
+Esse documento descreve todas as regras de negócio referentes ao Centro de Treinamento Automotivo (CTA). 
 
 ##### 1.1               Finalidade
 
-
+As regras de negócio aqui descritas tem como finalidade repassar para a equipe que irá implementar o software de modo que suas funcionalidades estejam de acordo com as regras e normas da escola de modo que seja mantida a forma com que a escola organiza seus processos de trabalho.
 ##### 1.2               Escopo
 
 Para este plano foram considerados os aspectos da Visão do projeto.
