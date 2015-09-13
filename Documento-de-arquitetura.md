@@ -58,7 +58,7 @@ UC04| Alterar Status Curso
 
 
 ##### 4.1               Realizações de Casos de Uso
-**[Esta seção ilustra o funcionamento do software, apresentando algumas realizações (ou cenários) de casos de uso selecionadas e explica como os diversos elementos do modelo de design contribuem para a respectiva funcionalidade.]**
+Os [diagramas de sequência](Diagramas-de-sequência-para-a-iteração-1) dos casos de uso permitem a visualização do comportamento da comunicação entre as camadas.
 
 #### 5.                  Visão Lógica
 
@@ -80,7 +80,6 @@ Foram elaborados dois diagramas de classes, apenas para as camadas _Model_ e _DA
 ###### 8.2.2 _DAO_
 
 ![Imgur](http://i.imgur.com/HymU0r7.png)
-
 
 
 
