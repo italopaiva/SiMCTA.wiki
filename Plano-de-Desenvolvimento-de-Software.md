@@ -21,11 +21,11 @@ A finalidade deste documento é definir o projeto em alguns aspectos comuns em p
 Para este plano foram considerados os seguintes aspectos:
 * Processo de desenvolvimento utilizado: Processo Unificado Ágil (AUP);
 * Definições gerais de projeto;
-* Visão. 
+* Visão do Sistema. 
 
 
 ##### 1.3               Definições, Acrônimos e Abreviações
-[AUP - _Agile Unified Process](http://www.ambysoft.com/unifiedprocess/agileUP.html)
+[AUP - Agile Unified Process](http://www.ambysoft.com/unifiedprocess/agileUP.html)
 
 Consultar Documento de Visão, seção [Glossário](Documento-de-Visão#7-gloss%C3%A1rio).
 
