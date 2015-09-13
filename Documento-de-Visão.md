@@ -77,7 +77,9 @@ Conhecer os cursos existentes|Visualização de informações desatualizadas sob
 
 ##### 3.5 Alternativas e Concorrência
 ###### 3.5.1 Aquisição de um software já existente
-Há uma grande oferta de sistemas de gerenciamento escolar pagos. Geralmente, as empresas que oferecem soluções de software em gerenciamento escolar já atendem a muitas instituições de ensino e detêm grande experiência no domínio escolar. A maioria das soluções pagas já estão construídas e são oferecidas na plataforma web. Elas oferecem várias opções de personalização, e algumas ainda podem ser customizadas de acordo com o cliente. Exemplos:
+Há uma grande oferta de sistemas de gerenciamento escolar pagos. Geralmente, as empresas que oferecem soluções de software em gerenciamento escolar já atendem a muitas instituições de ensino e detêm grande experiência no domínio escolar. 
+
+A maioria das soluções pagas já estão construídas e são oferecidas na plataforma web. Elas oferecem várias opções de personalização, e algumas ainda podem ser customizadas de acordo com o cliente. Exemplos:
 
 
 **iScholar Gestão Escolar -** “sistema integrado de gestão escolar que atende as necessidades de todos os departamentos de uma instituição de ensino. É uma ferramenta poderosa que pode ser utilizada por instituições de grande, médio e pequeno porte, e de vários segmentos, como cursos de idiomas, creches, infantis, pré-escolas, fundamental, médio, pré-vestibulares, profissionalizantes, preparatórias para concursos públicos, entre outras.”
@@ -99,7 +101,10 @@ b. Desvantagens
 * Alto custo de compra e manutenção.
 
 ###### 3.5.2 Implantação de um software gratuito
-A principal solução de gerenciamento escolar gratuita existente é o i-Educar. Porém, sua implementação é voltada para atender às necessidades governamentais, especificamente, às necessidades dos municípios, centralizando as informações educacionais na esfera municipal. Outra solução interessante é o fedena, um sistema de código aberto, desenvolvido em Ruby on Rails para gerenciamento de alunos e professores muito poderoso e repleto de recursos avançados para controle de escolas, universidade e demais entidades de ensino. Ele pode ser baixado e utilizado livremente, sem nenhum tipo de taxa ou pagamento.Há também uma versão comercial que pode ser adquirida, e assim, os desenvolvedores prestam o suporte necessário para novos usuários.
+A principal solução de gerenciamento escolar gratuita existente é o i-Educar. Porém, sua implementação é voltada para atender às necessidades governamentais, especificamente, às necessidades dos municípios, centralizando as informações educacionais na esfera municipal. 
+
+Outra solução interessante é o fedena, um sistema de código aberto, desenvolvido em Ruby on Rails para gerenciamento de alunos e professores muito poderoso e repleto de recursos avançados para controle de escolas, universidade e demais entidades de ensino. Ele pode ser baixado e utilizado livremente, sem nenhum tipo de taxa ou pagamento.Há também uma versão comercial que pode ser adquirida, e assim, os desenvolvedores prestam o suporte necessário para novos usuários.
+
 Os demais softwares gratuitos são pouco conhecidos, têm implementações restritas a um tema específico (ex.: organização de horário de turmas) e suporte ineficiente ou inexistente. Exemplo: FED - Sistema programador de horários para instituições de ensino em geral. Leve e simples, mas com muitas funcionalidades relativas a organização de horários.
 Principais características da maioria dos softwares gratuitos de gerenciamento escolar:
 
