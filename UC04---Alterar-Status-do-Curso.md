@@ -44,7 +44,3 @@ Ator | Sistema
  | 2.2 Pede uma confirmação da ativação do curso.
 2.3 Confirma ativação do curso. |
  | 2.4 Informa a ativação do curso. 
-
-##### 4.3 Fluxo de Exceção
-
-#### 5. Requisitos Especiais
