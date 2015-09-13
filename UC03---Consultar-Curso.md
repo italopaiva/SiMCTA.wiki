@@ -33,7 +33,7 @@ Ator | Sistema
 -----|----
 1. Seleciona opção de Consultar Curso. | 
  | 2. Exibe lista de cursos cadastrados. [FA1]
-3. Digita o nome do curso a ser consultado.| [FE1]
+3. Digita o nome do curso a ser consultado. [FE1]|
 |4. Apresenta o curso consultado. 
  | 5. Exibe os dados do curso escolhido.
 
