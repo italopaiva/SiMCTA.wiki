@@ -22,7 +22,7 @@ Esse documento trata de elementos arquiteturais e leva em consideração as espe
 
 [Diagrama de Classes](Diagrama-de-Classes-1)
 
-##### 1.5               Visão Geral
+##### 1.4               Visão Geral
 
 Nesse documento é apresentada a representação da arquitetura, suas metas e restrições, as diferentes visões, como: caso de uso, lógica, de processos, de implantação, de implementação e de dados. Também são apresentadas as relações entre a arquitetura e o desempenho e entre a arquitetura e a qualidade.
 
