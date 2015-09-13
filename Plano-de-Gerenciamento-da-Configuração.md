@@ -7,7 +7,7 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-03/09/2015|1.0|Criação do documento|Emilie Morais
+03/09/2015|1.0|Criação do documento|Ítalo Paiva e Emilie Morais
 
 #### 1.                  Introdução
 Esse documento apresenta o planejamento do gerenciamento da configuração do projeto SiMCTA.
