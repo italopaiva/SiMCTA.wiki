@@ -24,7 +24,7 @@ Data|Versão|Descrição|Autor
 
     **Dados requeridos:** Descrição do curso, Valor do curso e Duração do curso
 
-   * ####**CT003_00:** Cadastrar curso sem o preenchimento do campo da Descrição do curso.
+  * ####**CT003_00:** Cadastrar curso sem o preenchimento do campo da Descrição do curso.
     **Descrição:** Este caso de teste tem por objetivo testar se o sistema está permitindo o cadastro do curso com o campo da Descrição do curso em branco.
 
     **Pré-condições:** Campo da Descrição do curso em branco e os demais campos preenchidos corretamente.
@@ -33,7 +33,7 @@ Data|Versão|Descrição|Autor
 
     **Dados requeridos:** Nome do curso, Valor do curso e Duração do curso.
 
-   * ####**CT004_00:** Cadastrar curso sem o preenchimento do campo do Valor do curso.
+  * ####**CT004_00:** Cadastrar curso sem o preenchimento do campo do Valor do curso.
     **Descrição:** Este caso de teste tem por objetivo testar se o sistema está permitindo o cadastro do curso com o campo do Valor do curso em branco.
 
     **Pré-condições:** Campo do Valor do curso em branco e os demais campos preenchidos corretamente.
@@ -42,7 +42,7 @@ Data|Versão|Descrição|Autor
 
     **Dados requeridos:** Nome do curso, Descrição do curso e Duração do curso.
 
-   * #### **CT005_00:** Cadastrar curso sem o preenchimento do campo da Duração do curso
+  * #### **CT005_00:** Cadastrar curso sem o preenchimento do campo da Duração do curso
     **Descrição:** Este caso de teste tem por objetivo testar se o sistema está permitindo o cadastro do curso com o campo da Duração do curso em branco.
 
     **Pré-condições:** Campo da Duração do curso em branco e os demais campos preenchidos corretamente.
@@ -51,7 +51,7 @@ Data|Versão|Descrição|Autor
 
     **Dados requeridos:** Nome do curso, Descrição do curso e Valor do curso.
 
-   * #### **CT006_00:** Cadastrar curso com o preenchimento do campo do Valor do curso fora do formato de moeda
+  * #### **CT006_00:** Cadastrar curso com o preenchimento do campo do Valor do curso fora do formato de moeda
     **Descrição:** Este caso de teste tem por objetivo testar se o sistema está permitindo o cadastro do curso aceitando qualquer valor no campo de Valor do curso, fora do padrão moeda.
 
     **Pré-condições:** Todos os campos preenchidos.
