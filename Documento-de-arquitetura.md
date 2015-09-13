@@ -17,9 +17,7 @@ A finalidade do documento de arquitetura é apresentar uma visão acerca da arqu
 ##### 1.2               Escopo
 Esse documento trata de elementos arquiteturais e leva em consideração as especificações do casos de uso e o diagrama de classes.
 	
-##### 1.3               Definições, Acrônimos e Abreviações
-
-##### 1.4               Referências
+##### 1.3               Referências
 [Casos de Uso](Iteração-1#casos-de-uso)
 
 [Diagrama de Classes](Diagrama-de-Classes-1)
