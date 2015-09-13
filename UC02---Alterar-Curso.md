@@ -33,8 +33,8 @@ Ator | Sistema
 -----|----
 1. Seleciona opção que permite a alteração dos dados do curso. |
  | 2. Exibe os dados atuais do curso escolhido.
-3. Preenche os novos dados e solicita a alteração dos dados do curso. [RN03](Regras-de-negócio#cursos) |
- | 4. Verifica os dados informados. [RN01](Regras-de-negócio#cursos)[FE01]
+3. Preenche os novos dados e solicita a alteração dos dados do curso. [[RN03]](Regras-de-negócio#cursos) |
+ | 4. Verifica os dados informados. [[RN01]](Regras-de-negócio#cursos)[FE01]
  | 5. Altera os dados do curso.
  | 6. Informa que o curso foi alterado.
 
