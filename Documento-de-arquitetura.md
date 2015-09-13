@@ -13,7 +13,7 @@ Data|Versão|Descrição|Autor
 #### 1.                  Introdução
 Esse documento apresenta uma visão acerca da arquitetura de software utilizada para o desenvolvimento do SiMCTA.
 ##### 1.1               Finalidade
-A finalidade do documento de arquitetura é estabelecer uma visão acerca da estrutura do SiMCTA.
+A finalidade do documento de arquitetura é apresentar uma visão acerca da arquitetura a ser utilizada de modo a estabelecer um padrão de projeto e possibilitar uma melhor modularização e manutenabilidade para o SiMCTA.
 ##### 1.2               Escopo
 Esse documento trata de elementos arquiteturais e leva em consideração as especificações do casos de uso e o diagrama de classes.
 	
