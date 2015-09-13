@@ -3,3 +3,9 @@
 ### [UC01 - Cadastrar Curso](UC01---Cadastrar-Curso)
 
 ![diagrama-sequencia-uc1](http://i.imgur.com/QxhRhu2.png)
+
+### [UC03 - Consultar Curso](UC03---Consultar-Curso)
+
+![diagrama-sequencia-uc3fp](http://i.imgur.com/roLnO2a.png)
+
+![diagrama-sequencia-uc3fa](http://i.imgur.com/Zf6m46w.png)
