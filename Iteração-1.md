@@ -29,6 +29,6 @@
 
 #### Fim da iteração
 
-Mudanças solicitadas
----------------------
+|Mudanças solicitadas|
+|---------------------|
 Aumentar o tamanho da tela;
