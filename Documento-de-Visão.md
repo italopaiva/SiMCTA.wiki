@@ -15,9 +15,14 @@ O objetivo deste documento é estabelecer uma visão do SiMCTA que visa solucion
 
 #### 2. Referências
 
-Datalógica Informática. Software Unicollege. 2015. 
+Datalógica Informática. Software Unicollege.   2015. 
+Disponível em: <http://datalogica.net/html/gestao_educational.htm> Acessado em 03 de setembro de 2015.
 
-Disponível em: <http://datalogica.net/html/gestao_educational.htm>
+iScholar - Gestão Escolar. Infinitech Soluções Web. 2015.
+Disponível em: <http://www.ischolar.com.br/sistema> Acessado em 05 e 13 de setembro de 2015.
+
+Mannesoft PRIME Gestão Escolar. 2015
+Disponível em: <http://www.mannesoft.com.br/?/educacional/> Acessado em 06 e 13 de setembro de 2015.
 
 #### 3. Posicionamento
 ##### 3.1 Descrição do Problema
@@ -87,7 +92,7 @@ A maioria das soluções pagas já estão construídas e são oferecidas na plat
 
 **iScholar Gestão Escolar -** segundo o site da ferramenta, ela é um sistema integrado de gestão escolar que atende as necessidades de todos os departamentos de uma instituição de ensino. Eles afirmam que a ferramenta pode ser utilizada por instituições de grande, médio e pequeno porte, e de vários segmentos, como cursos de idiomas, creches, infantis, pré-escolas, fundamental, médio, pré-vestibulares, profissionalizantes, preparatórias para concursos públicos, entre outras. 
 
-**Mannesoft PRIME Gestão Escolar -** um sistema de gestão, desenvolvido especialmente para a área educacional. Um ERP Educacional para você, gestor de instituições de ensino, que precisa suprir suas necessidades.
+**Mannesoft PRIME Gestão Escolar -** um sistema de gestão, desenvolvido especialmente para a área educacional. Um ERP Educacional para gestores de instituições de ensino, que precisam suprir suas necessidades. É um sistema totalmente WEB que oferece suporte à gestão integrada de redes de ensino e oferece aplicativos para smartphones e tablets. (Mannesoft PRIME Gestão Escolar. 2015)
 
 **Software Unicollege para Gestão Educacional -** “Sistema destinado a instituições de ensino que permite integrar os diversos processos organizacionais, oferecendo rapidez no atendimento ao cliente e facilidade na obtenção de informações para tomada de decisões.” (Datalógica Informática).
 
