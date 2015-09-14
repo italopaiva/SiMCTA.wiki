@@ -129,7 +129,7 @@ Data|Versão|Descrição|Autor
   * #### **CT014_00:** Excluir curso
     **Descrição:** Este caso de teste tem por objetivo testar se o sistema está desativando o curso do sistema.
 
-    **Pré-condições:** Curso desejado ter sido selecionado e a opção de excluir curso ter sido selecionada.
+    **Pré-condições:** Curso desejado ter sido selecionado e a opção de desativar o curso ter sido selecionada.
 
     **Pós-condições:** O sistema deve desativar o curso selecionado do sistema.
 
