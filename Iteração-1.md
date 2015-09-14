@@ -26,3 +26,7 @@
 [UC03 - Consultar Curso](UC03---Consultar-Curso)
 
 [UC04 - Alterar Status do Curso](UC04---Alterar-Status-do-Curso)
+
+#### Fim da iteração
+
+[Mudanças solicitadas](Mudanças-solicidatas-Iteração-1)
