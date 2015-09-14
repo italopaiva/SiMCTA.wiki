@@ -29,4 +29,5 @@
 
 #### Fim da iteração
 
-[Mudanças solicitadas](Mudanças-solicitadas-Iteração-1)
+##### Mudanças solicitadas:
+* Aumentar o tamanho da tela;
