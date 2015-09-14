@@ -4,7 +4,7 @@
 
 ![diagrama-sequencia-uc1](http://i.imgur.com/QxhRhu2.png)
 
-### [UC02 - Alterar Curso](UC01---Alterar-Curso)
+### [UC02 - Alterar Curso](UC02---Alterar-Curso)
 
 ![diagrama-sequencia-uc2](http://i.imgur.com/XYjKKlO.png)
 
