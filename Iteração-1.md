@@ -33,3 +33,4 @@
 |ID|Mudança|
 |-------|--------------|
 |01|Aumentar o tamanho da tela|
+|02|Deixar a consulta mais intuitiva|
