@@ -90,7 +90,7 @@ Há uma grande oferta de sistemas de gerenciamento escolar pagos. Geralmente, as
 A maioria das soluções pagas já estão construídas e são oferecidas na plataforma web. Elas oferecem várias opções de personalização, e algumas ainda podem ser customizadas de acordo com o cliente. Exemplos:
 
 
-**iScholar Gestão Escolar -** segundo o site da ferramenta, ela é um sistema integrado de gestão escolar que atende as necessidades de todos os departamentos de uma instituição de ensino. Eles afirmam que a ferramenta pode ser utilizada por instituições de grande, médio e pequeno porte, e de vários segmentos, como cursos de idiomas, creches, infantis, pré-escolas, fundamental, médio, pré-vestibulares, profissionalizantes, preparatórias para concursos públicos, entre outras. 
+**iScholar Gestão Escolar -** segundo o site da ferramenta, ela é um sistema integrado de gestão escolar que atende as necessidades de todos os departamentos de uma instituição de ensino. Eles afirmam que a ferramenta pode ser utilizada por instituições de grande, médio e pequeno porte, e de vários segmentos, como cursos de idiomas, creches, infantis, pré-escolas, fundamental, médio, pré-vestibulares, profissionalizantes, preparatórias para concursos públicos, entre outras. (iScholar - Gestão Escolar. 2015)
 
 **Mannesoft PRIME Gestão Escolar -** um sistema de gestão, desenvolvido especialmente para a área educacional. Um ERP Educacional para gestores de instituições de ensino, que precisam suprir suas necessidades. É um sistema totalmente WEB que oferece suporte à gestão integrada de redes de ensino e oferece aplicativos para smartphones e tablets. (Mannesoft PRIME Gestão Escolar. 2015)
 
