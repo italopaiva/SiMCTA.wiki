@@ -49,6 +49,6 @@ Serão utilizados todos os recursos alocados para o projeto, definidos no  [Plan
 [UC04 - Alterar Status do Curso](UC04---Alterar-Status-do-Curso)
 
 #### 5.                  Critérios de Avaliação
-Serão realizados testes unitários criados a partir dos [Casos de Teste](Casos-de-Teste-Iteração-1).
+Serão realizados testes unitários criados a partir dos [Casos de Teste](Documento-de-casos-de-teste#vers%C3%A3o-10).
 Será verificada a cobertura de teste, que deve estar com no mínimo 80%.
 Também serão realizados testes funcionais pelo cliente para validação do incremento.
