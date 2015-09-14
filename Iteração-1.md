@@ -31,4 +31,4 @@
 
 |Mudanças solicitadas|
 |---------------------|
-Aumentar o tamanho da tela;
+|Aumentar o tamanho da tela|
