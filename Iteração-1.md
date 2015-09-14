@@ -12,7 +12,7 @@
 
 [Diagrama de Casos de Uso](diagrama-de-casos-de-uso)
 
-[Diagramas de sequência](Diagramas-de-sequência-para-a-iteração-1)
+[Diagramas de Sequência](Diagramas-de-sequência-para-a-iteração-1)
 
 [Modelo Conceitual do Banco de Dados](modelo-banco-1)
 
