@@ -8,6 +8,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 08/09/2015| 1.0 | Modelagem inicial do caso de uso | Edson Gomes e Hugo Martins
+12/09/2015| 1.1 | Reestruturação dos fluxos | Ítalo Paiva
 
 #### 1. Caso de Uso: UC02 - Alterar Curso
 
