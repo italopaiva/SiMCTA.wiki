@@ -4,6 +4,10 @@
 
 ![diagrama-sequencia-uc1](http://i.imgur.com/QxhRhu2.png)
 
+### [UC02 - Alterar Curso](UC01---Alterar-Curso)
+
+![diagrama-sequencia-uc2](http://i.imgur.com/XYjKKlO.png)
+
 ### [UC03 - Consultar Curso](UC03---Consultar-Curso)
 
 ![diagrama-sequencia-uc3fp](http://i.imgur.com/roLnO2a.png)
