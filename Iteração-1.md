@@ -29,4 +29,4 @@
 
 #### Fim da iteração
 
-[Mudanças solicitadas](Mudanças-solicidatas-Iteração-1)
+[Mudanças solicitadas](Mudanças-solicitadas-Iteração-1)
