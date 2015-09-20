@@ -12,7 +12,7 @@ Data|Versão|Descrição|Autor
 #### 1. Caso de Uso: UC01 - Cadastrar Pacote
 
 ##### 1.1 Breve Descrição
-Este caso de uso permite ao Diretor cadastrar um pacote de cursos para oferecer cursos em conjunto com desconto.
+Este caso de uso permite ao Diretor cadastrar um pacote de cursos para oferecer um conjunto de cursos com desconto.
 
 ##### 1.2 Escopo
 Sistema SiMCTA
