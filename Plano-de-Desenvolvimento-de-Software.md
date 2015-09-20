@@ -104,7 +104,7 @@ Release|Características|Data
 Iteração|Casos de Uso|Objetivos
 -------|---------------|------------------------------------------------------------------------------------------
 1|UC01 UC02 UC03 UC04|Produzir os artefatos da fase de Concepção e iniciar alguns artefatos da fase de Elaboração e Produzir incremento de software
-2|UC05 UC06 UC07 UC08 UC09 |Refinar os artefatos da fase de Concepção e produzir artefatos da fase de Elaboração, Produzir incremento de software e Integrar incremento de software
+2|UC05 UC06 UC07 UC08 |Refinar os artefatos da fase de Concepção e produzir artefatos da fase de Elaboração, Produzir incremento de software e Integrar incremento de software
 
 
 ##### 4.2.4          Programação do Projeto
