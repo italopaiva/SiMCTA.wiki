@@ -19,4 +19,4 @@
 
 [UC08 - Excluir Pacote](UC08---Excluir-Pacote)
 
-[UC09 - Incluir Curso](UC09---Incluir-Curso-ao-Pacote)
+[UC09 - Incluir Curso ao Pacote](UC09---Incluir-Curso-ao-Pacote)
