@@ -1,5 +1,7 @@
 ## 1ª Iteração
 
+####Gerentes da iteração: [Emilie Morais](https://github.com/Emiliemorais) e [Italo Paiva](https://github.com/italopaiva).
+
 ###Data de início: 31/08/2015
 ###Data de fim: 13/09/2015
 
