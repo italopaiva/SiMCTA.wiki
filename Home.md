@@ -24,6 +24,8 @@
 
 >> [1ª Iteração](Iteração-1)
 
+>> [2ª Iteração](Iteração-2)
+
 
 ### Equipe do projeto:
 
