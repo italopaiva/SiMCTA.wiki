@@ -52,5 +52,4 @@ Os requisitos estão organizados seguindo a seguinte rastreabilidade:
      * Alterar pacote
      * Consultar pacote
      * Excluir pacote
-     * Incluir curso ao pacote
 
