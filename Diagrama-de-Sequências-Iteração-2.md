@@ -1,4 +1,4 @@
-## Diagramas de Sequência
+# Diagramas de Sequência
 
 ### [UC05 - Cadastrar Pacote](UC05---Cadastrar-Pacote)
 
