@@ -31,10 +31,10 @@ Novo curso registrado.
 Ator | Sistema
 -----|----
 1. Seleciona opção que permite o cadastro de um novo curso. |
- | 2. Exibe os dados para preenchimento para o registro do curso. [RN01](Regras-de-negócio#cursos)
+ | 2. Exibe os dados para preenchimento para o registro do curso. [\[RN01\]](Regras-de-negócio#cursos)
 3. Preenche os dados e solicita o registro do curso. |
  | 4. Verifica os dados informados. [FE01]
- | 5. Registra os dados do curso. [RN02](Regras-de-negócio#cursos)
+ | 5. Registra os dados do curso. [\[RN02\]](Regras-de-negócio#cursos)
  | 6. Informa que o curso foi registrado.
 
 ##### 4.2 Fluxos Alternativos
