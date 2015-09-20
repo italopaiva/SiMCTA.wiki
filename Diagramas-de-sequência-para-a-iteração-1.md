@@ -6,7 +6,7 @@
 
 ### [UC02 - Alterar Curso](UC02---Alterar-Curso)
 
-![diagrama-sequencia-uc2](http://i.imgur.com/XYjKKlO.png)
+![diagrama-sequencia-uc2](http://i.imgur.com/roLnO2a.png)
 
 ### [UC03 - Consultar Curso](UC03---Consultar-Curso)
 
