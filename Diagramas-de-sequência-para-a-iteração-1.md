@@ -10,9 +10,9 @@
 
 ### [UC03 - Consultar Curso](UC03---Consultar-Curso)
 
-![diagrama-sequencia-uc3fp](http://i.imgur.com/roLnO2a.png)
+![diagrama-sequencia-uc3fp](http://i.imgur.com/BXSbME1.png)
 
-![diagrama-sequencia-uc3fa](http://i.imgur.com/Zf6m46w.png)
+![diagrama-sequencia-uc3fa](http://i.imgur.com/pLDMBnj.png)
 
 ### [UC04 - Alterar Status do Curso](UC04---Alterar-Status-do-Curso)
 
