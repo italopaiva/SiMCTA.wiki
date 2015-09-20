@@ -8,6 +8,7 @@
 #### Artefatos Produzidos
 
 [Modelo de Domínio](Modelo-de-Domínio-Iteração-2)
+
 [Diagrama de Classes](Diagrama-de-Classes-Iteração-2)
 
 #### Casos de Uso
