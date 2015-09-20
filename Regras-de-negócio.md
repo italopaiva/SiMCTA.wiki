@@ -50,6 +50,6 @@ Duração|Número|Sim| Padrão: 00
 ##### Pacotes
 ID| Descrição
 -----|----------------------------------------------------------------
-RN04|O formulário dos pacotes devem conter os seguintes campos: Cursos do pacote, Nome do pacote e Valor do pacote(Os formatos de nome e valor são iguais aos formatos de nome e valor dos cursos, vide [Tabela dos campos do curso](Regras-de-negócio#tabela-dos-campos-do-curso)).
+RN04|O formulário dos pacotes deve conter os seguintes campos: Cursos do pacote, Nome do pacote e Valor do pacote(Os formatos de nome e valor são iguais aos formatos de nome e valor dos cursos, vide [Tabela dos campos do curso](Regras-de-negócio#tabela-dos-campos-do-curso)).
 RN05|Todos os campos são obrigatórios para o cadastro de um pacote.
 RN06|Não existe um número limitado de cursos por pacote.
