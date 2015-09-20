@@ -20,5 +20,3 @@
 [UC07 - Consultar Pacote](UC07---Consultar-Pacote)
 
 [UC08 - Excluir Pacote](UC08---Excluir-Pacote)
-
-[UC09 - Incluir Curso ao Pacote](UC09---Incluir-Curso-ao-Pacote)
