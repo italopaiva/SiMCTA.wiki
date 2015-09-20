@@ -12,7 +12,7 @@
 
 ![diagrama-sequencia-uc3fp](http://imgur.com/NfNRKmu.png)
 
-![diagrama-sequencia-uc3fa](http://imgur.com/1WN8b4B.png)
+![diagrama-sequencia-uc3fa](http://i.imgur.com/6iVp4Ao.png)
 
 ### [UC04 - Alterar Status do Curso](UC04---Alterar-Status-do-Curso)
 
