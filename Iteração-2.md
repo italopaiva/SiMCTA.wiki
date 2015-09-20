@@ -11,6 +11,8 @@
 
 [Diagrama de Classes](Diagrama-de-Classes-Iteração-2)
 
+[Diagramas de Sequência](Diagrama-de-Sequências-Iteração-2)
+
 #### Casos de Uso
 
 [UC05 - Cadastrar Pacote](UC05---Cadastrar-Pacote)
