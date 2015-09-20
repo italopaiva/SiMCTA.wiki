@@ -10,3 +10,13 @@
 [Modelo de Domínio](Modelo-de-Domínio-Iteração-2)
 
 #### Casos de Uso
+
+[UC05 - Cadastrar Pacote](UC05---Cadastrar-Pacote)
+
+[UC06 - Alterar Pacote](UC06---Alterar-Pacote)
+
+[UC07 - Consultar Pacote](UC07---Consultar-Pacote)
+
+[UC08 - Excluir Pacote](UC08---Excluir-Pacote)
+
+[UC09 - Incluir Curso](UC09---Incluir-Curso-ao-Pacote)
