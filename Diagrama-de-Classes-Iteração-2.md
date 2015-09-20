@@ -1,1 +1,1 @@
-![classes2](http://i.imgur.com/6Opl9Au.png)
+[classes2](http://i.imgur.com/6Opl9Au.png)
