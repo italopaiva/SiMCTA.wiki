@@ -33,14 +33,14 @@ Não há.
 Ator | Sistema
 -----|----
 1. Seleciona opção que permite a consulta de um curso. | 
- | 2. Exibe lista de cursos cadastrados. [FA1]
-3. Digita o nome do curso a ser consultado. [FE1]|
+ | 2. Exibe lista de cursos cadastrados. [FA01]
+3. Digita o nome do curso a ser consultado. [FE01]|
 |4. Apresenta o curso consultado. 
  | 5. Exibe os dados do curso escolhido.
 
 ##### 4.2 Fluxos Alternativos
 
-FA1: Acessa o curso pela lista
+FA01: Acessa o curso pela lista
 
 Ator | Sistema
 -----|----
@@ -49,6 +49,6 @@ Ator | Sistema
 
 ##### 4.3 Fluxo de Exceção
 
-**FE1**- Curso não encontrado
+**FE01**- Curso não encontrado
 
 O sistema exibe uma mensagem informando que o curso não foi encontrado e volta para o passo 2 do fluxo principal.  
