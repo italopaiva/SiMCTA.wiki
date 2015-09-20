@@ -49,6 +49,6 @@ Ator | Sistema
 
 ##### 4.3 Fluxo de Exceção
 
-FE1: Curso não encontrado
+**FE1**- Curso não encontrado
 
 O sistema exibe uma mensagem informando que o curso não foi encontrado e volta para o passo 2 do fluxo principal.  
