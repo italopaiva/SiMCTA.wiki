@@ -45,7 +45,7 @@ Os requisitos estão organizados seguindo a seguinte rastreabilidade:
      * Cadastrar curso
      * Alterar curso
      * Consultar curso
-     * Excluir curso
+     * Alterar Status do curso
 
   * **Gerenciamento dos pacotes**
      * Cadastrar pacote
