@@ -31,7 +31,7 @@ Ator | Sistema
 -----|----
  1. Seleciona a opção que permite cadastrar um pacote.|
  | 2. Exibe o formulário de cadastro do novo pacote.
- 3. Insere os dados requeridos e confirma o cadastro.| [RN04](Regras-de-negócio#pacotes) [RN05](Regras-de-negócio#pacotes) [RN06](Regras-de-negócio#pacotes)
+ 3. Insere os dados requeridos e confirma o cadastro. [RN04](Regras-de-negócio#pacotes) [RN05](Regras-de-negócio#pacotes) [RN06](Regras-de-negócio#pacotes)|
  |4. Valida os dados inseridos. [FE01]
  |5. Registra o novo curso.  
  |6. Informa o registro do novo curso.
