@@ -20,6 +20,8 @@
 
 >> [Documento de Arquitetura](Documento-de-arquitetura)
 
+>> [Diagrama de Atores](Diagrama-de-Atores)
+
 >**Iterações**
 
 >> [1ª Iteração](Iteração-1)
