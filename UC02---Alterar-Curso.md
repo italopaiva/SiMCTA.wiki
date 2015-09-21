@@ -33,11 +33,11 @@ Informações do curso alteradas.
 Ator | Sistema
 -----|----
 1. Seleciona opção que permite a alteração dos dados do curso. |
- | 2. Exibe os dados atuais do curso escolhido.
-3. Preenche os novos dados e solicita a alteração dos dados do curso. [ [RN03] ](Regras-de-negócio#cursos) |
- | 4. Verifica os dados informados. [ [RN01] ](Regras-de-negócio#cursos)[FE01]
- | 5. Altera os dados do curso.
- | 6. Informa que o curso foi alterado.
+ | 2. Exibe os dados atuais do pacote escolhido.
+3. Preenche os novos dados e solicita a alteração dos dados do pacote. [ [RN04] ](Regras-de-negócio#pacotes) |
+ | 4. Verifica os dados informados. [ [RN04] [RN05] ](Regras-de-negócio#pacotes)[FE01]
+ | 5. Altera os dados do pacote.
+ | 6. Informa que o pacote foi alterado.
 
 ##### 4.2 Fluxos alternativos
 
@@ -45,4 +45,4 @@ Não há fluxos alternativos.
 
 ##### 4.3 Fluxos de exceção
 
-**FE01** - No passo 4 do fluxo principal o sistema verifica os dados informados. Caso algum campo não atenda à Regra de Negócio [RN01](Regras-de-negócio#cursos), o sistema exibe uma mensagem informando o erro ocorrido e volta ao passo 2 do fluxo principal.
+**FE01** - No passo 4 do fluxo principal o sistema verifica os dados informados. Caso algum campo não atenda à Regra de Negócio [RN04](Regras-de-negócio#pacotes), o sistema exibe uma mensagem informando o erro ocorrido e volta ao passo 2 do fluxo principal.
