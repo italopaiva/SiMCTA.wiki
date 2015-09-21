@@ -15,6 +15,8 @@
 
 [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso-iteração-2)
 
+[Casos de teste](Documento-de-Casos-de-teste-iteração-2)
+
 #### Casos de Uso
 
 [UC05 - Cadastrar Pacote](UC05---Cadastrar-Pacote)
