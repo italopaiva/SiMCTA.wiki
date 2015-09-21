@@ -44,4 +44,4 @@ Não há fluxos alternativos.
 
 ##### 4.3 Fluxo de Exceção
 
-  ######FE01###### - No passo 4 do fluxo principal o sistema verifica os dados informados. Caso algum campo não atenda à Regra de Negócio [RN04 e RN05](Regras-de-negócio#pacotes), o sistema exibe uma mensagem informando o erro ocorrido e volta ao passo 2 do fluxo principal.
+  #####FE01##### - No passo 4 do fluxo principal o sistema verifica os dados informados. Caso algum campo não atenda à Regra de Negócio [RN04 e RN05](Regras-de-negócio#pacotes), o sistema exibe uma mensagem informando o erro ocorrido e volta ao passo 2 do fluxo principal.
