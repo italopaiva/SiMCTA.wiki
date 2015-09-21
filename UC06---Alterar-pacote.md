@@ -7,7 +7,7 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-| 1.0 | |  
+21/09/15| 1.0 | Criação do documento | Ítalo Paiva
 
 #### 1. Caso de Uso: UC06 - Alterar Pacote
 
