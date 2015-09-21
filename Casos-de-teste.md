@@ -108,7 +108,7 @@ Data|Versão|Descrição|Autor
     **Dados requeridos:** Nenhum.
 
 * ### [UC08: Excluir pacote](UC08---Excluir-Pacote)
-  * #### **CT026_00:** Excluir curso
+  * #### **CT026_00:** Excluir pacote
     **Descrição:** Este caso de teste tem por objetivo testar se o sistema está excluindo o pacote do sistema.
 
     **Pré-condições:** Pacote desejado ter sido selecionado e a opção de excluir o pacote ter sido selecionada.
