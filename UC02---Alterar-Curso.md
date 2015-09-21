@@ -20,7 +20,7 @@ Sistema SiMCTA
 ##### 1.3 Nível
 Objetivo do usuário
 ##### 1.4 Ator Principal
-Diretor
+Diretor.
 
 #### 2. Pré-Condições
 O curso a ser alterado já deve ter sido selecionado e o Diretor deve estar corretamente autenticado.
