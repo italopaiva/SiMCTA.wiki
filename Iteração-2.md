@@ -13,6 +13,8 @@
 
 [Diagramas de Sequência](Diagrama-de-Sequências-Iteração-2)
 
+[Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso-iteração-2)
+
 #### Casos de Uso
 
 [UC05 - Cadastrar Pacote](UC05---Cadastrar-Pacote)
