@@ -34,7 +34,7 @@ Ator | Sistema
  | 2. Exibe os campos para cadastro do novo pacote.
  3. Insere os dados requeridos e confirma o cadastro. [\[RN04\]](Regras-de-negócio#pacotes) [\[RN05\]](Regras-de-negócio#pacotes) [\[RN06\]](Regras-de-negócio#pacotes)|
  |4. Valida os dados inseridos. [\[FE01\]](UC05---Cadastrar-Pacote#43-fluxo-de-exce%C3%A7%C3%A3o)
- |5. Registra o novo pacote [\[RN07\]].  
+ |5. Registra o novo pacote [\[RN07\]](Regras-de-negócio#pacotes).  
  |6. Informa o registro do novo pacote.
 
 ##### 4.2 Fluxos Alternativos
