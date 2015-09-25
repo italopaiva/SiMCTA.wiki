@@ -8,6 +8,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 20/09/2015| 1.0 |Criação da especificação |Emilie Morais  
+24/09/2015| 1.1 |Ajuste dos dados do pacote|Emilie Morais
 
 #### 1. Caso de Uso: UC01 - Cadastrar Pacote
 
