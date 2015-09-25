@@ -53,3 +53,5 @@ ID| Descrição
 RN04|O formulário dos pacotes deve conter os seguintes campos: Cursos do pacote, Nome do pacote e Valor do pacote(Os formatos de nome e valor são iguais aos formatos de nome e valor dos cursos, vide [Tabela dos campos do curso](Regras-de-negócio#tabela-dos-campos-do-curso)).
 RN05|Todos os campos são obrigatórios para o cadastro de um pacote.
 RN06|Não existe um número limitado de cursos por pacote.
+RN07|O registro do pacote deve conter os dados preenchidos pelo usuário e a duração do pacote calculada a partir dos cursos que o compõem.
+RN08|Não é permitido alterar a duração do pacote.
