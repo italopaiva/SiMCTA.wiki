@@ -15,9 +15,10 @@
 
 >> [Documento de Arquitetura](Documento-de-arquitetura)
 
+>> [Folha de estilos](Folha-de-estilos)
+
 >**Iterações**
 
 >> [1ª Iteração](Iteração-1)
 
 >> [2ª Iteração](Iteração-2)
-
