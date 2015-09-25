@@ -17,6 +17,8 @@
 
 [Casos de teste](Documento-de-Casos-de-teste-iteração-2)
 
+[Modelos do banco de dados](Modelos-do-banco-de-dados-2ª-iteração)
+
 #### Casos de Uso
 
 [UC05 - Cadastrar Pacote](UC05---Cadastrar-Pacote)
