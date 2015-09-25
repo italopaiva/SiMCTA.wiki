@@ -1,1 +1,1 @@
-![Diagrama de Classes Iteração 2](http://i.imgur.com/5oQwBSc.png)
+![Diagrama de Classes Iteração 2](http://i.imgur.com/FwNeFvA.png)
