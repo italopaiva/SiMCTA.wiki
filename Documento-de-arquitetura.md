@@ -47,14 +47,18 @@ O sistema deve ser implementado utilizando a linguagem Java e o banco de dados M
 
 #### 4.                  Visão de Casos de Uso
 Os casos de uso selecionados para a definição da arquitetura foram os casos de uso alocados para a 
-[1ª iteração](Iteração-1) do projeto.
+[1ª iteração](Iteração-1) e [2ª iteração](Iteração-2) do projeto.
 
 ID|Caso de Uso
 ---|---------------------
 UC01| Cadastrar Curso
 UC02| Alterar Curso
 UC03| Consultar Curso
-UC04| Alterar Status Curso
+UC04| Alterar Status do Curso
+UC05| Cadastrar pacote
+UC06| Alterar pacote
+UC07| Consultar pacote
+UC08| Alterar Status do Pacote
 
 
 ##### 4.1               Realizações de Casos de Uso
@@ -80,7 +84,6 @@ Foram elaborados dois diagramas de classes, apenas para as camadas _Model_ e _DA
 ###### 8.2.2 _DAO_
 
 ![Imgur](http://i.imgur.com/HymU0r7.png)
-
 
 
 
