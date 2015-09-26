@@ -7,7 +7,7 @@
 
 #### Artefatos Produzidos
 
-[PLano de Iteração](Plano-de-Iteração-2)
+[Plano de Iteração](Plano-de-Iteração-2)
 
 [Modelo de Domínio](Modelo-de-Domínio-Iteração-2)
 
