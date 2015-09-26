@@ -29,4 +29,4 @@
 
 [UC07 - Consultar Pacote](UC07---Consultar-Pacote)
 
-[UC08 - Excluir Pacote](UC08---Excluir-Pacote)
+[UC08 - Alterar Status do Pacote](UC08---Alterar-Status-do-Pacote)
