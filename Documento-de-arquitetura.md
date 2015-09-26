@@ -83,8 +83,7 @@ Foram elaborados dois diagramas de classes, apenas para as camadas _Model_ e _DA
 
 ###### 8.2.2 _DAO_
 
-![Imgur](http://i.imgur.com/HymU0r7.png)
-
+![Imgur](http://i.imgur.com/QO3Orx2.png)
 
 
 
