@@ -1,4 +1,4 @@
-# **Especificação de caso de Uso - Excluir Pacote**
+# **Especificação de caso de Uso - Alterar Status do Pacote**
 
 ##  ***SiMCTA***
    
