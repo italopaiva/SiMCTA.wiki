@@ -81,7 +81,7 @@ Necessidade|Problema|Prioridade|Solução Atual|Soluções Propostas
 -----------|--------|----------|-------------|------------------
 Acompanhar o aluno nos cursos|Ineficiência no acompanhamento das turmas que o aluno cursou, das notas obtidas, da frequência nas aulas e dos pagamentos efetuados|Alta|Ficha de matrícula do aluno em documento Word, planilhas de frequência organizadas em pastas das turmas|Sistema que mantenha o registro dos alunos, das turmas que ele cursou, dos pagamentos a serem efetuados, das suas notas e sua frequência nas aulas
 Controlar as turmas|Dificuldade no acompanhamento das informações sobre turmas|Alta|Turmas organizadas em pastas no computador, que são criadas manualmente|Sistema que mantenha as turmas relacionadas aos seus respectivos cursos e suas informações
-Conhecer os cursos existentes|Visualização de informações desatualizadas sobre os cursos|Média|Documentos que possuem todos os dados sobre os cursos em diferentes versões|Sistema que o usuário tenha acesso aos dados sobre os cursos na sua versão mais atual
+Gerenciar os cursos existentes|Visualização de informações desatualizadas sobre os cursos|Média|Documentos que possuem todos os dados sobre os cursos em diferentes versões|Sistema que o usuário tenha acesso aos dados sobre os cursos na sua versão mais atual
 
 ##### 4.5 Alternativas e Concorrência
 ###### 4.5.1 Aquisição de um software já existente
