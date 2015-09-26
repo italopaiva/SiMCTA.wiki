@@ -7,6 +7,8 @@
 
 #### Artefatos Produzidos
 
+[PLano de Iteração](Plano-de-Iteração-2)
+
 [Modelo de Domínio](Modelo-de-Domínio-Iteração-2)
 
 [Diagrama de Classes](Diagrama-de-Classes-Iteração-2)
