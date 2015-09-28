@@ -92,7 +92,7 @@ O projeto está dividido em iterações e cada iteração é divida em quatro fa
 
 ##### 4.2.1          Plano de Fase
 Iteração|Casos de Uso|Objetivos|Data de início|Data de Fim
--------|---------------|------------------------------------------------------------------------------------------|---------
+-------|---------------|------------------------------------------------------------------------------------------|---------|----------
 1|UC01 UC02 UC03 UC04|Produzir os artefatos da fase de Concepção e iniciar alguns artefatos da fase de Elaboração e Produzir incremento de software| 31/08|13/09
 2|UC05 UC06 UC07 UC08 |Refinar os artefatos da fase de Concepção e produzir artefatos da fase de Elaboração, Produzir incremento de software e Integrar incremento de software| 14/09 |27/09
 2|UC05 UC06 UC07 UC08 |Refinar os artefatos da fase de Concepção e Elaboração, Produzir incremento de software e Integrar incremento de software| 28/09 | 11/10
