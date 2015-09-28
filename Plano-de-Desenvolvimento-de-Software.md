@@ -91,20 +91,19 @@ Data final:| 23/11
 O projeto está dividido em iterações e cada iteração é divida em quatro fases de acordo com o processo utilizado. As fases são: Concepção, Elaboração, Construção e Transição. Também foram determinadas Releases  e alguns marcos de verificação por parte de uma das interessadas no projeto.
 
 ##### 4.2.1          Plano de Fase
-![Imgur](http://i.imgur.com/lHp1ljV.png?1)
+Iteração|Casos de Uso|Objetivos|Data de início|Data de Fim
+-------|---------------|------------------------------------------------------------------------------------------
+1|UC01 UC02 UC03 UC04|Produzir os artefatos da fase de Concepção e iniciar alguns artefatos da fase de Elaboração e Produzir incremento de software| 31/08|13/09
+2|UC05 UC06 UC07 UC08 |Refinar os artefatos da fase de Concepção e produzir artefatos da fase de Elaboração, Produzir incremento de software e Integrar incremento de software| 14/09 |27/09
+2|UC05 UC06 UC07 UC08 |Refinar os artefatos da fase de Concepção e Elaboração, Produzir incremento de software e Integrar incremento de software| 28/09 | 11/10
+
+
 ##### 4.2.2     Releases     
 
 Release|Características|Data
 -------|---------------|----
 1|Gerenciamento dos cursos, Gerenciamento dos pacotes,Gerenciamento dos alunos|26/10
 2|Alocação dos professores, Situação acadêmica do aluno, Gerenciamento das turmas|23/11
-
-##### 4.2.3          Objetivos das Iterações
-
-Iteração|Casos de Uso|Objetivos
--------|---------------|------------------------------------------------------------------------------------------
-1|UC01 UC02 UC03 UC04|Produzir os artefatos da fase de Concepção e iniciar alguns artefatos da fase de Elaboração e Produzir incremento de software
-2|UC05 UC06 UC07 UC08 |Refinar os artefatos da fase de Concepção e produzir artefatos da fase de Elaboração, Produzir incremento de software e Integrar incremento de software
 
 
 ##### 4.2.4          Programação do Projeto
