@@ -48,7 +48,14 @@ Serão utilizados todos os recursos alocados para o projeto, definidos no  [Plan
 
 [UC12 - Excluir aluno](UC12---Excluir-Aluno)
 
-#### 5.                  Critérios de Avaliação
+#### 5. Débitos da iteração passada
+
+* Finalizar o caso de uso UC06 - Alterar pacote;
+* Finalizar o caso de uso UC08 - Alterar Status do pacote;
+* Implementar caso de uso UC07 - Consultar pacote;
+* Débito de teste do UC04 - Alterar Status do Curso;
+
+#### 6.                  Critérios de Avaliação
 Serão realizados testes unitários criados a partir dos [Casos de Teste](Documento-de-Casos-de-teste-iteração-3).
 Será verificada a cobertura de teste, que deve estar com no mínimo 80%.
 Também serão realizados testes funcionais pelo cliente para validação do incremento.
