@@ -1,7 +1,7 @@
 #SiMCTA
 ##Plano de Iteração
  
-### Versão <1.0>
+### Versão 1.0
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
