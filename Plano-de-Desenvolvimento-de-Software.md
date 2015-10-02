@@ -10,6 +10,7 @@ Data|Versão|Descrição|Autor
 03/09/2015|1.0|Criação do documento|Emilie Morais
 04/09/2015|1.0|Adição da organização da equipe|Emilie Morais
 05/09/2015|1.0|Adição do cronograma das iterações 1 e 2 e da seção de Ambiente| Emilie Morais e Ítalo Paiva
+01/10/2015|2.0|Adição da ferramenta de análise estática de código no controle de qualidade| Emilie Morais
 
 #### 1.                  Introdução
 Esse documento apresenta uma visão geral acerca do projeto de desenvolvimento do SiMCTA.
@@ -141,7 +142,9 @@ O controle do desenvolvimento também será realizado através da gerência de c
 
 **Controle de Qualidade:**
 
-O controle de qualidade do código será feito através da cobertura de código, considerando um nível mínimo aceitável de 80%. Também serão realizados testes funcionais pelo cliente para validação de cada incremento.
+A qualidade do código será controlada por meio de análise estática de código, com a coleta das seguintes métricas:
+
+O controle de qualidade do código também será feito através da cobertura de código, considerando um nível mínimo aceitável de 80%. Também serão realizados testes funcionais pelo cliente para validação de cada incremento.
 
 *OBS.:* No final de uma iteração, caso seja detectado um nível de cobertura de código abaixo do nível mínimo definido e caso não seja possível alcançar o nível mínimo na iteração corrente, os respectivos testes poderão ser acrescentados no planejamento da iteração seguinte como débito técnico de teste, devidamente endereçados.
 
@@ -165,3 +168,4 @@ A Gerência de configuração do projeto pode ser vista no [Plano de Gerenciamen
 * Cobertura de código: Eclemma
 * Banco de Dados: MySQL 5.5.44
    * MySQL Connector 5.1.18
+* Análise estática:
