@@ -46,7 +46,7 @@ Serão utilizados todos os recursos alocados para o projeto, definidos no  [Plan
 
 [UC11 - Consultar aluno](UC11---Consultar-Aluno)
 
-[UC12 - Excluir aluno](UC12---Excluir-Aluno)
+[UC12 - Registrar pagamento](UC12---Registrar-pagamento)
 
 #### 5. Débitos da iteração passada
 
