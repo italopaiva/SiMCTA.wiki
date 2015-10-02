@@ -48,7 +48,9 @@ Serão utilizados todos os recursos alocados para o projeto, definidos no  [Plan
 
 [UC08 - Alterar Status do Pacote](UC08---Alterar-Status-do-Pacote)
 
-#### 5.                  Critérios de Avaliação
+#### 5.                  Débitos da iteração passada
+Débito de teste do UC04 - Alterar Status do Curso;
+#### 6.                  Critérios de Avaliação
 Serão realizados testes unitários criados a partir dos [Casos de Teste](Documento-de-Casos-de-teste-iteração-2).
 Será verificada a cobertura de teste, que deve estar com no mínimo 80%.
 Também serão realizados testes funcionais pelo cliente para validação do incremento.
