@@ -22,12 +22,45 @@ Este Glossário influencia nos seguintes artefatos:
 
 ##### 1.3               Referências
 Para este Glossário foram utilizados os seguintes artefatos:
-* Requisitos
+* Requisitos e rastreabilidade
 
 ##### 1.4               Visão Geral
-[Esta subseção descreve o que o restante do Glossário contém e explica como o documento está organizado.]
+O documento está organizado em subseções, onde cada subseção é um termo. Para cada termo é dada a definição e outras informações, a depender do termo.
 
 #### 2.                  Definições
-[Os termos definidos aqui são a essência do documento. Eles poderão ser definidos na ordem desejada, mas geralmente a ordem alfabética propicia maior acessibilidade.]
 
-##### 2.1               <aTerm>
+##### 2.1  Curso
+
+	**Definição:** Termo referente a um curso técnico oferecido pela escola.
+
+**Exemplo:** Curso de Instalação de Som Automotivo, Curso de Personalização de Som Automotivo, Curso de Alarme, Vidro e Trava Elétrica e Curso de Aplicação de Películas.
+##### 2.2 Pacote
+
+	**Definição:** Termo referente a um conjunto de cursos que podem ser comprados juntos.
+
+**Informação adicional:** Esse conjunto de cursos possui um desconto no valor total.
+
+**Exemplo:** Pacote de instalação de acessórios é constituído pelos cursos de Instalação de Som Automotivo, Personalização de Som Automotivo, Alarme, Vidro e Trava Elétrica e Aplicação de Películas.
+
+##### 2.3 Turma
+
+	**Definição:** Termo referente a uma
+	**Informação adicional:** As turmas 
+
+##### 2.4 Certificado
+
+	**Definição:** Termo referente a uma declaração de conclusão do curso por um aluno.
+##### 2.5 Lista de chamada
+
+	**Definição:** Termo referente a uma lista com os alunos de uma turma para registro da presença em aula.
+**Informação adicional:** Esse termo é pertencente ao domínio, pois o sistema deve gerar a lista de chamada das turmas.
+**Exemplo de lista de chamada:** 
+##### 2.6 Notas
+
+	**Definição:** Termo referente a valores atribuídos ao aluno que refletem o seu desempenho no curso.
+**Informação adicional:** Esse termo é pertencente ao domínio, pois o sistema deve registrar as notas dos alunos.
+##### 2.7 Faltas
+
+	**Definição:** Termo que representa a quantidade de dias em que o aluno esteve ausente nas aulas.
+**Informação adicional:** Esse termo é pertencente ao domínio, pois o sistema deve registrar a quantidade de faltas dos alunos.
+
