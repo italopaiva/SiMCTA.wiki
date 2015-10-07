@@ -1,5 +1,7 @@
 ## Requisitos levantados para a aplicação
 
+### Versão 2.0
+
 Os requisitos estão organizados seguindo a seguinte rastreabilidade:
 
 * *Necessidades*
@@ -13,7 +15,6 @@ Os requisitos estão organizados seguindo a seguinte rastreabilidade:
      * Cadastrar aluno
      * Alterar aluno
      * Consultar aluno
-     * Excluir aluno
      * Matricular aluno à turma
      * Registrar pagamento
 
@@ -29,14 +30,12 @@ Os requisitos estão organizados seguindo a seguinte rastreabilidade:
      * Cadastrar turma
      * Alterar turma
      * Consultar turma
-     * Excluir turma
      * Gerar lista de chamada
 
   * **Alocação dos professores**
      * Cadastrar professor
      * Alterar professor
      * Consultar professor
-     * Excluir professor
      * Associar professor à turma
 
 3. *Gerenciar os cursos existentes*
@@ -51,5 +50,5 @@ Os requisitos estão organizados seguindo a seguinte rastreabilidade:
      * Cadastrar pacote
      * Alterar pacote
      * Consultar pacote
-     * Excluir pacote
+     * Alterar Status do pacote
 
