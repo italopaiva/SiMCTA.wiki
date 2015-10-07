@@ -55,6 +55,10 @@ O documento está organizado em subseções, onde cada subseção é um termo. P
 
 **Informação adicional:** Esse termo é pertencente ao domínio, pois o sistema deve gerar a lista de chamada das turmas.
 **Exemplo de lista de chamada:** 
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+07/10/2015|1.0|Criação do documento|Emilie Morais
+
 ##### 2.6 Notas
 
 **Definição:** Termo referente a valores atribuídos ao aluno que refletem o seu desempenho no curso.
@@ -65,4 +69,3 @@ O documento está organizado em subseções, onde cada subseção é um termo. P
 **Definição:** Termo que representa a quantidade de dias em que o aluno esteve ausente nas aulas.
 
 **Informação adicional:** Esse termo é pertencente ao domínio, pois o sistema deve registrar a quantidade de faltas dos alunos.
-
