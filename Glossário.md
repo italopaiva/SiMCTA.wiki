@@ -31,12 +31,12 @@ O documento está organizado em subseções, onde cada subseção é um termo. P
 
 ##### 2.1  Curso
 
-	**Definição:** Termo referente a um curso técnico oferecido pela escola.
+**Definição:** Termo referente a um curso técnico oferecido pela escola.
 
 **Exemplo:** Curso de Instalação de Som Automotivo, Curso de Personalização de Som Automotivo, Curso de Alarme, Vidro e Trava Elétrica e Curso de Aplicação de Películas.
 ##### 2.2 Pacote
 
-	**Definição:** Termo referente a um conjunto de cursos que podem ser comprados juntos.
+**Definição:** Termo referente a um conjunto de cursos que podem ser comprados juntos.
 
 **Informação adicional:** Esse conjunto de cursos possui um desconto no valor total.
 
@@ -44,23 +44,25 @@ O documento está organizado em subseções, onde cada subseção é um termo. P
 
 ##### 2.3 Turma
 
-	**Definição:** Termo referente a uma
-	**Informação adicional:** As turmas 
+**Definição:** Termo referente a ocorrência de um curso em um determinado período, em um determinado turno, com um conjunto único de alunos.
 
 ##### 2.4 Certificado
 
-	**Definição:** Termo referente a uma declaração de conclusão do curso por um aluno.
+**Definição:** Termo referente a uma declaração de conclusão do curso por um aluno.
 ##### 2.5 Lista de chamada
 
-	**Definição:** Termo referente a uma lista com os alunos de uma turma para registro da presença em aula.
+**Definição:** Termo referente a uma lista com os alunos de uma turma para registro da presença em aula.
+
 **Informação adicional:** Esse termo é pertencente ao domínio, pois o sistema deve gerar a lista de chamada das turmas.
 **Exemplo de lista de chamada:** 
 ##### 2.6 Notas
 
-	**Definição:** Termo referente a valores atribuídos ao aluno que refletem o seu desempenho no curso.
+**Definição:** Termo referente a valores atribuídos ao aluno que refletem o seu desempenho no curso.
+
 **Informação adicional:** Esse termo é pertencente ao domínio, pois o sistema deve registrar as notas dos alunos.
 ##### 2.7 Faltas
 
-	**Definição:** Termo que representa a quantidade de dias em que o aluno esteve ausente nas aulas.
+**Definição:** Termo que representa a quantidade de dias em que o aluno esteve ausente nas aulas.
+
 **Informação adicional:** Esse termo é pertencente ao domínio, pois o sistema deve registrar a quantidade de faltas dos alunos.
 
