@@ -14,6 +14,8 @@
 
 [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso-iteração-3)
 
+[Diagramas de Sequências](Diagramas-de-Sequencias-iteração-3)
+
 #### Casos de Uso
 [UC09 - Matricular aluno](UC09---Matricular-Aluno)
 
