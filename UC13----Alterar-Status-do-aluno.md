@@ -28,7 +28,7 @@ Aluno ativado ou desativado.
 ##### 4.1 Fluxo Básico
 Ator | Sistema
 -----|----
- | 1. Executa o comportamento do caso de uso [Consultar Aluno](UC13---Consultar-aluno) [FA01]
+ | 1. Executa o comportamento do caso de uso [Consultar Aluno](UC11---Consultar-aluno) [FA01]
 2. Seleciona a opção que permite desativar o aluno. |
  | 4. Pede uma confirmação da desativação do aluno.
 6. Confirma desativação do aluno. |
