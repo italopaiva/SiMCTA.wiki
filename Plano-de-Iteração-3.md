@@ -40,7 +40,7 @@ O plano está organizado nos seguintes aspectos:
 Serão utilizados todos os recursos alocados para o projeto, definidos no  [Plano de Desenvolvimento de Software](https://github.com/italopaiva/SiMCTA/wiki/Plano-de-Desenvolvimento-de-Software).
 
 #### 4.                  Casos de Uso
-[UC09 - Cadastrar aluno](UC09---Cadastrar-Aluno)
+[UC09 - Matricular aluno](UC09---Matricular-Aluno)
 
 [UC10 - Alterar aluno](UC10---Alterar-Aluno)
 
