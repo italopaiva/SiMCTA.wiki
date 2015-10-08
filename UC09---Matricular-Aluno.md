@@ -32,7 +32,7 @@ Ator | Sistema
  1. Seleciona a opção que permite matricular um aluno| 
  | 2. Apresenta os campos necessários para matricular um novo aluno. [[RN09][RN10]](Regras-de-negócio#alunos)
  3. Informa os dados requeridos e confirma a matrícula do aluno [[RN09][RN10][RN11]](Regras-de-negócio#alunos)|
- | 4. Valida os dados informados. [RN09](Regras-de-negócio#regras-para-os-campos-do-aluno)[FE01]
+ | 4. Valida os dados informados. [\[RN09\]](Regras-de-negócio#regras-para-os-campos-do-aluno)[\[FE01\]](UC09---Matricular-Aluno#42-fluxo-de-exce%C3%A7%C3%A3o)
  | 5. Registra a matrícula do novo aluno. [\[RN12\]](Regras-de-negócio#alunos)
  | 6. Informa que o aluno foi matriculado com sucesso.
  
