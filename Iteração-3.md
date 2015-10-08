@@ -12,3 +12,4 @@
 
 [Modelos de banco de dados](Modelos-do-banco-de-dados-3ª-iteração)
 
+[Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso-iteração-3)
