@@ -40,7 +40,7 @@ Ator | Sistema
 
 ##### 4.2 Fluxos Alternativos
 
-FA01: Acessa o curso pela lista
+**FA01-** Acessa o curso pela lista
 
 2a. Ator digita o nome do curso a ser consultado. [FE01]
 
