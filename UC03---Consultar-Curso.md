@@ -9,6 +9,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 08/09/2015| 1.0 | Modelagem inicial do caso de uso | Edson Gomes e Hugo Martins
 10/09/2015| 1.1 | Adição do fluxo alternativo | Emilie Morais
+07/09/2015|1.2| Ajuste no fluxo básica para corresponder a mudança solicitada|Emilie Morais
 
 #### 1. Caso de Uso: UC03 - Consultar Curso
 
