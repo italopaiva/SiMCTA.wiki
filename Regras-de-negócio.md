@@ -8,6 +8,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 04/09/2015|1.0|Criação do documento|Hugo Martins
+07/10/2015|1.3|Adição das regras de negócio de alunos|Ítalo Paiva
 
 #### 1.                  Introdução
 
@@ -35,11 +36,11 @@ Nesta seção serão listadas as regras de negócios que devem ser atribuídas a
 
 ID| Descrição
 -----|----------------------------------------------------------------
-RN01|Os cursos devem conter os seguintes atributos: Nome do curso, Descrição do curso, Valor do curso e Duração do curso (vide [Tabela dos campos do curso](Regras-de-negócio#tabela-dos-campos-do-curso)).
+RN01|Os cursos devem conter os seguintes atributos: Nome do curso, Descrição do curso, Valor do curso e Duração do curso (vide [Regras para os campos do Curso](Regras-de-negócio#regras-para-os-campos-do-curso)).
 RN02|Todos os campos são obrigatórios para o cadastro de um curso.
 RN03|O nome do curso não pode ser alterado. 
 
-##### Tabela dos campos do curso:
+##### Regras para os campos do Curso:
 Campo| Formato| Obrigatoriedade| Valor
 -----------|----------------|-----------------|-----------------------
 Nome|Texto|Sim| - 
@@ -50,8 +51,34 @@ Duração|Número|Sim| Padrão: 00
 ##### Pacotes
 ID| Descrição
 -----|----------------------------------------------------------------
-RN04|O formulário dos pacotes deve conter os seguintes campos: Cursos do pacote, Nome do pacote e Valor do pacote(Os formatos de nome e valor são iguais aos formatos de nome e valor dos cursos, vide [Tabela dos campos do curso](Regras-de-negócio#tabela-dos-campos-do-curso)).
+RN04|O formulário dos pacotes deve conter os seguintes campos: Cursos do pacote, Nome do pacote e Valor do pacote(Os formatos de nome e valor são iguais aos formatos de nome e valor dos cursos, vide [Tabela dos campos do curso](Regras-de-negócio#regras-para-os-campos-do-curso)).
 RN05|Todos os campos são obrigatórios para o cadastro de um pacote.
 RN06|Não existe um número limitado de cursos por pacote.
 RN07|O registro do pacote deve conter os dados preenchidos pelo usuário e a duração do pacote calculada a partir dos cursos que o compõem.
 RN08|Não é permitido alterar a duração do pacote.
+
+
+##### Alunos
+ID| Descrição
+-----|----------------------------------------------------------------
+RN09| Para o cadastro de um aluno devem ser informados os seguintes dados: nome do aluno, CPF do aluno, RG do aluno (número do RG, órgão emissor, unidade federativa (UF)), data de nascimento do aluno, endereço do aluno (logradouro, número, complemento, cidade, cep), dois números de telefone (um obrigatório e o outro opcional), nome do mãe do aluno, nome do pai do aluno e e-mail do aluno (vide [Regras para os campos do Aluno](Regras-de-negócio#regras-para-os-campos-do-aluno)).
+
+##### Regras para os campos do Aluno:
+Campo| Formato| Obrigatoriedade| Valor 
+-----------|----------------|-----------------|---------------------- 
+Nome|Texto|Sim| - 
+CPF|Número|Sim| Padrão: 000.000.000-00 (com validação dos dígitos) 
+Número do RG|Número|Sim| - 
+Órgão emissor do RG|Texto|Sim| - 
+Unidade federativa do RG | Texto | Sim | Padrão: AA
+Data de nascimento| Data | Sim | Padrão: dd/mm/aaaa
+Logradouro| Texto | Sim | -
+Número do endereço| Número | Sim | Padrão: 0000
+Complemento| Texto | Não | -
+Cidade | Texto | Sim | -
+CEP | Número | Sim | Padrão: 00000-000
+Telefone 1 | Número | Sim | Padrão: (000)00000-0000
+Telefone 2 | Número | Não | Padrão: (000)00000-0000
+Nome da mãe do aluno | Texto | Sim | -
+Nome do pai do aluno | Texto | Não | -
+E-mail| Texto | Não | Padrão: Formato de email.
