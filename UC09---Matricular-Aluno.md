@@ -29,9 +29,13 @@ O aluno deve estar cadastrado e vinculado a um curso ou pacote.
 ##### 4.1 Fluxo Básico
 Ator | Sistema
 -----|----
- 1. |
+ 1. Seleciona a opção que permite matricular um aluno| 
+ | 2. Apresenta os campos necessários para matricular um novo aluno. [[RN09][RN10]](Regras-de-negócio#alunos)
+ 3. Informa os dados requeridos e confirma a matrícula do aluno [[RN09][RN10][RN11]](Regras-de-negócio#alunos)|
+ | 4. Valida os dados informados. [RN09](Regras-de-negócio#regras-para-os-campos-do-aluno)[FE01]
+ | 5. Registra a matrícula do novo aluno. [\[RN12\]](Regras-de-negócio#alunos)
+ | 6. Informa que o aluno foi matriculado com sucesso.
+ 
+##### 4.2 Fluxo de Exceção
 
-##### 4.2 Fluxos Alternativos
-
-
-##### 4.3 Fluxo de Exceção
+**FE01**: No passo 4 do fluxo principal o sistema verifica os dados informados. Caso algum campo não atenda às Regras de Negócio [RN09 e RN10](Regras-de-negócio#alunos), o sistema exibe uma mensagem informando o erro ocorrido e volta ao passo 2 do fluxo principal.
