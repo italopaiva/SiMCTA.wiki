@@ -17,7 +17,7 @@ A finalidade desse plano é definir os principais aspectos considerados no plane
 O projeto SiMCTA está fazendo uso do Processo Unificado Ágil (AUP), para isso o desenvolvimento do projeto está dividido em iterações e o escopo desse documento é a definição da iteração de número 3.
 
 ##### 1.3               Definições, Acrônimos e Abreviações
-Consultar Documento de Visão, seção [Glossário](Documento-de-Visão#7-gloss%C3%A1rio).
+Consultar [Glossário](Glossário).
 
 ##### 1.4               Referências
 Esse plano de iteração utilizou como referência os seguintes documentos:
@@ -47,6 +47,8 @@ Serão utilizados todos os recursos alocados para o projeto, definidos no  [Plan
 [UC11 - Consultar aluno](UC11---Consultar-Aluno)
 
 [UC12 - Registrar pagamento](UC12---Registrar-pagamento)
+
+[UC13 - Alterar Status do aluno](UC13--- Alterar-Status-do-aluno)
 
 #### 5. Débitos da iteração passada
 
