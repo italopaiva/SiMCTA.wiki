@@ -46,7 +46,7 @@ Ator | Sistema
 
 2b. Sistema apresenta lista filtrada de acordo com o nome digitado
 
-2c. Volta para o passo 5 do fluxo básico.
+2c. Volta para o passo 3 do fluxo básico.
 
 ##### 4.3 Fluxo de Exceção
 
