@@ -26,6 +26,6 @@
 
 ![diagrama-sequencia-uc06](http://i.imgur.com/7cpyNYd.png)
 
-### [UC11 - Consultar Aluno](https://github.com/italopaiva/SiMCTA/wiki/UC11--Consultar-Aluno)
+### [UC11 - Consultar Aluno](https://github.com/italopaiva/SiMCTA/wiki/UC11---Consultar-Aluno)
 
 ![diagrama-sequencia-uc11](http://i.imgur.com/N3e7dEf.png)
