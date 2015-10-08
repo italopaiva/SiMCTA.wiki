@@ -12,7 +12,7 @@ Data|Versão|Descrição|Autor
 #### 1. Caso de Uso: UC09 - Cadastrar Aluno
 
 ##### 1.1 Breve Descrição
-Este caso de uso permite ao Funcionário cadastrar um aluno para .
+Este caso de uso permite ao Funcionário cadastrar um aluno para que possa matriculá-lo em um curso.
 
 ##### 1.2 Escopo
 Sistema SiMCTA
