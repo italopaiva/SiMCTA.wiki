@@ -23,7 +23,7 @@ Funcionário.
 #### 2. Pré-Condições
 Não há pré-condições.
 #### 3. Pós-Condições
-O aluno deve estar cadastrado, vinculado a um curso ou pacote e o pagamento informado deve estar registrado.
+O aluno deve estar cadastrado, vinculado aos cursos e/ou pacotes solicitados e o pagamento informado deve estar registrado (vide [Contrato de Operação CO01](Contrato-de-Operações#co01)).
 
 #### 4. Fluxo de Eventos
 ##### 4.1 Fluxo Básico
