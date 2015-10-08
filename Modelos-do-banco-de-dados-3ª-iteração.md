@@ -1,7 +1,7 @@
 ### Modelo conceitual
 
-![DER-3ªiteração]()
+![DER-3ªiteração](http://imgur.com/oEEiWBa.png)
 
 ### Modelo lógico
 
-![DE-3ªiteração]()
+![DE-3ªiteração](http://imgur.com/BwosY13.png)
