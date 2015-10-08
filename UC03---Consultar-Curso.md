@@ -35,18 +35,16 @@ Ator | Sistema
 -----|----
 1. Seleciona opção que permite a consulta de um curso. | 
  | 2. Exibe lista de cursos cadastrados. [FA01]
-3. Digita o nome do curso a ser consultado. [FE01]|
-|4. Apresenta o curso consultado. 
- | 5. Exibe os dados do curso escolhido.
+3. Escolhe o curso a ser consultado através da lista. |
+ | 4. Exibe os dados do curso escolhido.
 
 ##### 4.2 Fluxos Alternativos
 
 FA01: Acessa o curso pela lista
 
-Ator | Sistema
------|----
-1. Escolhe o curso a ser consultado pela lista. |
- | 2. Exibe os dados do curso escolhido.
+2a. Ator digita o nome do curso a ser consultado. [FE01]
+2b. Sistema apresenta lista filtrada de acordo com o nome digitado
+2c. Volta para o passo 5 do fluxo básico.
 
 ##### 4.3 Fluxo de Exceção
 
