@@ -33,7 +33,7 @@ Ator | Sistema
 -----|----
 1. Seleciona opção que permite a consulta de um aluno. | 
 2. Digita o nome do aluno a ser consultado. [FE01]|
-|3. Exibe lista de alunos com o nome digitado.
+ | 3. Exibe lista de alunos com o nome digitado.
 4. Escolhe o aluno a ser visto através da lista. |
  | 5. Exibe os dados do aluno escolhido.
 
