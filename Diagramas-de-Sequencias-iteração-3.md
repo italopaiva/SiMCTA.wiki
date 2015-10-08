@@ -22,7 +22,7 @@
 
 ![diagrama-sequencia-uc05](http://i.imgur.com/syHRDmO.png)
 
-### [UC06 - Alterar pacote](https://github.com/italopaiva/SiMCTA/wiki/UC06--Alterar-Pacote)
+### [UC06 - Alterar pacote](https://github.com/italopaiva/SiMCTA/wiki/UC06---Alterar-Pacote)
 
 ![diagrama-sequencia-uc06](http://i.imgur.com/7cpyNYd.png)
 
