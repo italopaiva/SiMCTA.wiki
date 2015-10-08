@@ -1,4 +1,4 @@
-# **Especificação de caso de Uso - Cadastrar Aluno**
+# **Especificação de caso de Uso - Matricular Aluno**
 
 ##  ***SiMCTA***
    
@@ -9,7 +9,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 07/10/2015| 1.0 |Criação da especificação | Ítalo Paiva
 
-#### 1. Caso de Uso: UC09 - Cadastrar Aluno
+#### 1. Caso de Uso: UC09 - Matricular Aluno
 
 ##### 1.1 Breve Descrição
 Este caso de uso permite ao Funcionário cadastrar um aluno para que possa matriculá-lo em um curso.
