@@ -156,12 +156,3 @@ O software SiMCTA conta com as seguintes funcionalidades:
 
 6. Gerenciamento dos pacotes - Esta funcionalidade informatiza a criação dos pacotes de cursos oferecidos pela organização.
 
-#### 7. Glossário
-Nessa seção estão definidos termos pertencentes ao domínio do projeto.
-##### 7.1 Pacote
-
-**Definição:** Termo referente à um conjunto de cursos que podem ser comprados juntos.
-
-**Informação adicional:** Esse conjunto de cursos possui um desconto no valor total.
-
-**Exemplo:** Pacote de instalação de acessórios é constituído pelos cursos de Instalação de Som Automotivo, Personalização de Som Automotivo, Alarme, Vidro e Trava Elétrica e Aplicação de Películas.
