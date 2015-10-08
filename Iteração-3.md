@@ -9,4 +9,5 @@
 #### Artefatos Produzidos
 
 [Plano de Iteração](Plano-de-Iteração-3)
+[Modelos de banco de dados](Modelos-do-banco-de-dados-3ª-iteração)
 
