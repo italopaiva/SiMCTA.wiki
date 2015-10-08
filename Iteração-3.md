@@ -13,3 +13,15 @@
 [Modelos de banco de dados](Modelos-do-banco-de-dados-3ª-iteração)
 
 [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso-iteração-3)
+
+#### Casos de Uso
+[UC09 - Matricular aluno](UC09---Matricular-Aluno)
+
+[UC10 - Alterar aluno](UC10---Alterar-Aluno)
+
+[UC11 - Consultar aluno](UC11---Consultar-Aluno)
+
+[UC12 - Registrar pagamento](UC12---Registrar-pagamento)
+
+[UC13 - Alterar Status do aluno](UC13--- Alterar-Status-do-aluno)
+
