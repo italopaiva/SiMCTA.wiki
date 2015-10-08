@@ -14,6 +14,7 @@
 * Uma instância *enrollment* de Enrollment (Matrícula) é criada.
 * O aluno *student* é vinculado à matrícula *enrollment*.
 * Uma instância *payment* de Payment (Pagamento) é criada e vinculada à matrícula *enrollment*.
+* O aluno *student* é salvo.
 * O pagamento *payment* é salvo.
 * A matrícula *enrollment* é salva.
-* O aluno *student* é salvo.
+
