@@ -54,10 +54,9 @@ O documento está organizado em subseções, onde cada subseção é um termo. P
 **Definição:** Termo referente a uma lista com os alunos de uma turma para registro da presença em aula.
 
 **Informação adicional:** Esse termo é pertencente ao domínio, pois o sistema deve gerar a lista de chamada das turmas.
+
 **Exemplo de lista de chamada:** 
-Data|Versão|Descrição|Autor
------|------|---------|-------
-07/10/2015|1.0|Criação do documento|Emilie Morais
+![lista](http://i.imgur.com/w7GFDTr.png)
 
 ##### 2.6 Notas
 
