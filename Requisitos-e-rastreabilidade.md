@@ -12,12 +12,12 @@ Os requisitos estão organizados seguindo a seguinte rastreabilidade:
 1. *Acompanhar os alunos nos cursos*
 
   * **Gerenciamento dos alunos**
-     * Cadastrar aluno
+     * Matricular aluno
      * Alterar aluno
      * Consultar aluno
      * Alterar Status do aluno
      * Matricular aluno na turma
-     * Registrar pagamento
+     * Matricular aluno em novo curso
 
   * **Situação acadêmica do aluno**
      * Registrar notas
