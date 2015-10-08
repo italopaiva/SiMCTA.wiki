@@ -8,6 +8,7 @@
 
 >> [Documento de Visão](https://github.com/italopaiva/SiMCTA/wiki/Documento-de-Vis%C3%A3o)
 
+>> [Glossário](Glossário)
 
 >> [Requisitos e rastreabilidade](https://github.com/italopaiva/SiMCTA/wiki/Requisitos-e-rastreabilidade)
 
