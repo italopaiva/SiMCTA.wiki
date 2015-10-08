@@ -15,7 +15,8 @@ Os requisitos estão organizados seguindo a seguinte rastreabilidade:
      * Cadastrar aluno
      * Alterar aluno
      * Consultar aluno
-     * Matricular aluno à turma
+     * Alterar Status do aluno
+     * Matricular aluno na turma
      * Registrar pagamento
 
   * **Situação acadêmica do aluno**
