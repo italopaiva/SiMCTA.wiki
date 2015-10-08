@@ -1,0 +1,31 @@
+# Diagramas de sequência
+
+### [UC01 - Cadastrar Curso](UC01---Cadastrar-Curso)
+
+![diagrama-sequencia-uc1](http://i.imgur.com/QxhRhu2.png)
+
+### [UC02 - Alterar Curso](UC02---Alterar-Curso)
+
+![diagrama-sequencia-uc2](http://i.imgur.com/XYjKKlO.png)
+
+### [UC03 - Consultar Curso](UC03---Consultar-Curso)
+
+![diagrama-sequencia-uc3fp](http://imgur.com/NfNRKmu.png)
+
+![diagrama-sequencia-uc3fa](http://i.imgur.com/6iVp4Ao.png)
+
+### [UC04 - Alterar Status do Curso](UC04---Alterar-Status-do-Curso)
+
+![diagrama-sequencia-uc4](http://i.imgur.com/Geyj5NV.png?1)
+
+### [UC05 - Cadastrar Pacote](UC05---Cadastrar-Pacote)
+
+![diagrama-sequencia-uc05](http://i.imgur.com/syHRDmO.png)
+
+### [UC06 - Alterar pacote](https://github.com/italopaiva/SiMCTA/wiki/UC06--Alterar-Pacote)
+
+![diagrama-sequencia-uc06](http://i.imgur.com/7cpyNYd.png)
+
+### [UC11 - Consultar Aluno](https://github.com/italopaiva/SiMCTA/wiki/UC11--Consultar-Aluno)
+
+![diagrama-sequencia-uc11](http://i.imgur.com/N3e7dEf.png)
