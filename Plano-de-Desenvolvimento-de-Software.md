@@ -31,7 +31,7 @@ Para este plano foram considerados os seguintes aspectos:
 
 [Agile modeler](http://www.ambysoft.com/unifiedprocess/aup11/html/roles.html): Papel do AUP responsável por elaborar modelos.
 
-Para outras definições: Consultar Documento de Visão, seção [Glossário](Documento-de-Visão#7-gloss%C3%A1rio).
+Para outras definições: Consultar [Glossário](Glossário).
 
 ##### 1.4               Referências
 [Documento de Visão](https://github.com/italopaiva/SiMCTA/wiki/Documento-de-Vis%C3%A3o)
@@ -96,7 +96,7 @@ Iteração|Casos de Uso|Objetivos|Data de início|Data de Fim
 -------|---------------|------------------------------------------------------------------------------------------|---------|----------
 1|UC01 UC02 UC03 UC04|Produzir os artefatos da fase de Concepção e iniciar alguns artefatos da fase de Elaboração e Produzir incremento de software| 31/08|13/09
 2|UC05 UC06 UC07 UC08 |Refinar os artefatos da fase de Concepção e produzir artefatos da fase de Elaboração, Produzir incremento de software e Integrar incremento de software| 14/09 |27/09
-2|UC09 UC10 UC11 UC12 |Refinar os artefatos da fase de Concepção e Elaboração, Produzir incremento de software e Integrar incremento de software| 28/09 | 11/10
+2|UC09 UC10 UC11 UC12 UC13|Refinar os artefatos da fase de Concepção e Elaboração, Produzir incremento de software e Integrar incremento de software| 28/09 | 11/10
 
 
 ##### 4.2.2     Releases     
