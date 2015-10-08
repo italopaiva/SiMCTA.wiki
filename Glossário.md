@@ -68,3 +68,13 @@ O documento está organizado em subseções, onde cada subseção é um termo. P
 **Definição:** Termo que representa a quantidade de dias em que o aluno esteve ausente nas aulas.
 
 **Informação adicional:** Esse termo é pertencente ao domínio, pois o sistema deve registrar a quantidade de faltas dos alunos.
+
+##### 2.7 Tipo de pagamento
+**Definição:** Termo que está relacionado ao parcelamento do pagamento.
+
+**Exemplo:** À vista ou parcelado.
+
+##### 2.8 Forma de pagamento
+**Definição:** Termo que está relacionado ao meio utilizado para efetuação do pagamento.
+
+**Exemplo:** Dinheiro, Cartão ou Cheque.
