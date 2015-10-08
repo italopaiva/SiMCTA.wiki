@@ -18,6 +18,8 @@
 
 [Diagramas de Sequências](Diagramas-de-Sequencias-iteração-3)
 
+[Contrato de Operações](Contrato-de-Operações)
+
 #### Casos de Uso
 [UC09 - Matricular aluno](UC09---Matricular-Aluno)
 
