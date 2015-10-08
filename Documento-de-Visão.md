@@ -9,6 +9,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 02/09/2015|1.0|Criação do documento|Edson Gomes, Emilie Morais, Hugo Martins, Ítalo Paiva
 03/09/2015|1.0|Inclusão do estudo de softwares concorrentes gratuitos| Edson Gomes
+07/10/2015|1.0|Refinamento do documento| Hugo Martins
 
 #### 1. Introdução
 O objetivo deste documento é estabelecer uma visão do SiMCTA que visa solucionar o problema da ineficiência na gestão de matrículas que o Centro de Treitamento Automotivo (CTA) enfrenta atualmente. Com isso, esse documento apresenta as necessidades macro do CTA, características gerais e envolvidos. 
@@ -151,7 +152,7 @@ O software SiMCTA conta com as seguintes funcionalidades:
 
 4. Alocação dos professores - Esta funcionalidade permite o gerenciamento dos professores da organização.
 
-5. Gerenciamento dos cursos - Esta funcionalidade permite que sejam realizadas atividades de cadastro, alteração, consulta e exclusão de um curso.
+5. Gerenciamento dos cursos - Esta funcionalidade permite que sejam realizadas atividades de cadastro, alteração, consulta e desativação de um curso.
 
 6. Gerenciamento dos pacotes - Esta funcionalidade informatiza a criação dos pacotes de cursos oferecidos pela organização.
 
