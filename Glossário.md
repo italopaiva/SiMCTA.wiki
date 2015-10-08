@@ -62,7 +62,7 @@ O documento está organizado em subseções, onde cada subseção é um termo. P
 
 **Definição:** Termo referente a valores atribuídos ao aluno que refletem o seu desempenho no curso.
 
-**Informação adicional:** Esse termo é pertencente ao domínio, pois o sistema deve registrar as notas dos alunos.
+**Informação adicional:** Esse termo é pertencente ao domínio, pois o sistema deve registrar as notas dos alunos que variam de 0 a 10.
 ##### 2.7 Faltas
 
 **Definição:** Termo que representa a quantidade de dias em que o aluno esteve ausente nas aulas.
