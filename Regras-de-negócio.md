@@ -62,6 +62,8 @@ RN08|Não é permitido alterar a duração do pacote.
 ID| Descrição
 -----|----------------------------------------------------------------
 RN09| Para o cadastro de um aluno devem ser informados os seguintes dados: nome do aluno, CPF do aluno, RG do aluno (número do RG, órgão emissor, unidade federativa (UF)), data de nascimento do aluno, endereço do aluno (logradouro, número, complemento, cidade, cep), dois números de telefone (um obrigatório e o outro opcional), nome do mãe do aluno, nome do pai do aluno e e-mail do aluno (vide [Regras para os campos do Aluno](Regras-de-negócio#regras-para-os-campos-do-aluno)).
+RN10| Se o aluno for menor de 18 anos, deve-se armazenar o CPF da mãe ou responsável legal pelo aluno.
+RN11| A data da matrícula do aluno no curso deve ser registrada.
 
 ##### Regras para os campos do Aluno:
 Campo| Formato| Obrigatoriedade| Valor 
