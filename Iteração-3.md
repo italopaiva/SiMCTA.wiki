@@ -31,3 +31,5 @@
 
 [UC13 - Alterar Status do aluno](UC13--- Alterar-Status-do-aluno)
 
+[UC14 - Matricular aluno em novo curso](UC14---Matricular-aluno-em-novo-curso)
+
