@@ -27,7 +27,7 @@
 
 [UC11 - Consultar aluno](UC11---Consultar-Aluno)
 
-[UC12 - Alterar Status do aluno](UC13--- Alterar-Status-do-aluno)
+[UC12 - Alterar Status do aluno](UC12--- Alterar-Status-do-aluno)
 
 [UC13 - Matricular aluno em novo curso](UC13---Matricular-aluno-em-novo-curso)
 
