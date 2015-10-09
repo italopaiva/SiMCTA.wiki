@@ -26,7 +26,7 @@
 
 >> [Diagramas de sequência de sistema](Diagramas-de-sequência-de-sistema)
 
->>[Contratos de Operações](Contrato-de-Operações)
+>> [Contratos de Operações](Contrato-de-Operações)
 
 >> [Folha de estilos](Folha-de-estilos)
 
