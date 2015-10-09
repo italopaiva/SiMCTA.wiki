@@ -26,6 +26,8 @@
 
 ![diagrama-sequencia-uc06](http://i.imgur.com/7cpyNYd.png)
 
+### [UC07 - Alterar Status do Curso](UC04---Consultar-Pacote)
+
 ### [UC08 - Alterar status do pacote](https://github.com/italopaiva/SiMCTA/wiki/UC08---Alterar-Status-do-Pacote)
 
 ![diagrama-sequencia-uc08](http://imgur.com/vlKNTRm.png)
