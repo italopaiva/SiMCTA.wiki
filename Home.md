@@ -24,6 +24,8 @@
 
 >> [Diagrama de Atores](Diagrama-de-Atores)
 
+>> [Diagramas de sequência de sistema](Diagramas-de-sequência-de-sistema)
+
 >> [Folha de estilos](Folha-de-estilos)
 
 >**Iterações**
