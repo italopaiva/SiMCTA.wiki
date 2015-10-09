@@ -28,6 +28,8 @@
 
 ### [UC07 - Consultar Pacote](UC07---Consultar-Pacote)
 
+![diagrama-sequencia-uc07](http://i.imgur.com/kjZGkgf.png)
+
 ### [UC08 - Alterar status do pacote](https://github.com/italopaiva/SiMCTA/wiki/UC08---Alterar-Status-do-Pacote)
 
 ![diagrama-sequencia-uc08](http://imgur.com/vlKNTRm.png)
