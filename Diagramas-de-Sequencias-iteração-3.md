@@ -26,9 +26,17 @@
 
 ![diagrama-sequencia-uc06](http://i.imgur.com/7cpyNYd.png)
 
+### [UC08 - Alterar status do pacote](https://github.com/italopaiva/SiMCTA/wiki/UC08---Alterar-Status-do-Pacote)
+
+![diagrama-sequencia-uc08](http://imgur.com/vlKNTRm.png)
+
 ### [UC09 - Matricular Aluno](https://github.com/italopaiva/SiMCTA/wiki/UC09---Matricular-Aluno)
 
 ![diagrama-sequencia-uc09](http://i.imgur.com/5D7wISb.png)
+
+### [UC10 - Alterar Aluno](https://github.com/italopaiva/SiMCTA/wiki/UC10---Alterar-Aluno)
+
+![diagrama-sequencia-uc10](http://imgur.com/Gtr8S3n.png)
 
 ### [UC11 - Consultar Aluno](https://github.com/italopaiva/SiMCTA/wiki/UC11---Consultar-Aluno)
 
