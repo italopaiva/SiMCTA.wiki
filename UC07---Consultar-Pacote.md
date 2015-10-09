@@ -26,10 +26,10 @@ Não há.
 #### 4. Fluxo de Eventos
 ##### 4.1 Fluxo Básico
 Ator | Sistema
------|----
+----|----
  1. Seleciona opção que permite consultar um pacote ou listar os pacotes.|
  | 2. Exibe lista de pacotes cadastrados.
- 3. Escolhe opção que permite visualizar os dados do pacote.|
+ 3. Escolhe opção que permite visualizar os dados de um pacote.|
  | 4. Exibe os dados do pacote.
 
 ##### 4.2 Fluxos Alternativos
