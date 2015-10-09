@@ -34,6 +34,15 @@ Ator | Sistema
 
 ##### 4.2 Fluxos Alternativos
 
-Não há fluxos alternativos.
+**FA01 – Pesquisar Curso**
+Ator | Sistema
+----|----
+1.1 Insere um nome ou parte do nome do(s) pacotes(s) que deseja consultar e seleciona a opção que permite pesquisar.|
+ | 1.2 Pesquisa o nome do pacote e exibe uma lista com o(s) pacote(s) encontrado(s). [FE01]
+1.3 Escolhe opção que permite visualizar os dados do pacote.|
+ | 4. Exibe os dados do pacote.
 
 ##### 4.3 Fluxo de Exceção
+**FA01 – Pesquisa Não encontrou resultados**
+1.2.1 – Sistema não encontra resultados para a pesquisa e exibe mensagem informando que não foram encontrados resultados para a pesquisa.
+1.2.2 – Sistema apaga a tabela de resultados.
