@@ -9,8 +9,8 @@
 
 **Pós-condições:** 
 * Uma instância *student* de Student (Aluno) é criada com seus dados básicos. [\[RN09\]](Regras-de-negócio#alunos)
+* Uma instância *service* de Service (Serviço) é criada.
 * Instâncias *package* de Package (Pacote) e/ou *course* de Course (Curso) são criadas com os pacote(s) e/ou curso(s) solicitados pelo aluno.
-* Uma instância *service* de Service (Serviço).
 * Uma instância *serviceItem* de ServiceItem é criada para cada pacote e/ou curso solicitados.
 * Os itens de serviço *serviceItem* são vinculados ao serviço *service*.
 * O aluno *student* é vinculado ao serviço *service*.
