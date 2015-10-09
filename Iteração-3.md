@@ -14,6 +14,8 @@
 
 [Modelos de banco de dados](Modelos-do-banco-de-dados-3ª-iteração)
 
+[Diagrama de Classe](Diagrama-de-Classe-Iteração-3)
+
 [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso-iteração-3)
 
 [Diagramas de Sequências](Diagramas-de-Sequencias-iteração-3)
