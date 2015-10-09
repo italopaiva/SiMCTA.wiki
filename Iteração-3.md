@@ -20,6 +20,8 @@
 
 [Diagramas de Sequências](Diagramas-de-Sequencias-iteração-3)
 
+[Casos de teste](Casos-de-teste-da-3ª-iteração)
+
 [Contrato de Operações](Contrato-de-Operações)
 
 #### Casos de Uso
