@@ -16,5 +16,5 @@
 * O aluno *student* é vinculado ao serviço *service*.
 * Uma instância *payment* de Payment (Pagamento) é criada e vinculada ao serviço *service*.
 * O aluno *student* é salvo.
-* O serviço *service* é salvo.
 * O pagamento *payment* é salvo.
+* O serviço *service* é salvo.
