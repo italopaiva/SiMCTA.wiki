@@ -32,11 +32,12 @@ Não há.
 Ator | Sistema
 -----|----
 1. Seleciona opção que permite matricular aluno em um novo curso. | 
-2. Escolhe o(s) curso(s) e confirma a matrícula.[FE01]|
- | 3. Exibe mensagem confirmando a matrícula.
+| 2. Sistema exibe os cursos disponíveis para matrícula.
+3. Escolhe o(s) curso(s) e confirma a matrícula.[FE01]|
+ | 4. Exibe mensagem confirmando a matrícula.
 
 ##### 4.2 Fluxo de Exceção
 
 **FE01**- Matrícula não realizada
 
-O sistema exibe uma mensagem informando que a matrícula não pode ser efetuada em razão de algum erro  
+O sistema exibe uma mensagem informando que a matrícula não pode ser efetuada em razão de algum erro. 
