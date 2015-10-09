@@ -26,6 +26,10 @@
 
 ![diagrama-sequencia-uc06](http://i.imgur.com/7cpyNYd.png)
 
+### [UC09 - Matricular Aluno](https://github.com/italopaiva/SiMCTA/wiki/UC09---Matricular-Aluno)
+
+![diagrama-sequencia-uc09](http://i.imgur.com/5D7wISb.png)
+
 ### [UC11 - Consultar Aluno](https://github.com/italopaiva/SiMCTA/wiki/UC11---Consultar-Aluno)
 
 ![diagrama-sequencia-uc11](http://i.imgur.com/N3e7dEf.png)
