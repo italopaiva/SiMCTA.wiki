@@ -31,9 +31,9 @@ Não há.
 ##### 4.1 Fluxo Básico
 Ator | Sistema
 -----|----
-1. Seleciona opção que permite matricular aluno em um novo curso. | 
+ 1. Seleciona opção que permite matricular aluno em um novo curso.| 
 | 2. Sistema exibe os cursos disponíveis para matrícula.
-3. Escolhe o(s) curso(s) e confirma a matrícula.[FE01]|
+ 3. Escolhe o(s) curso(s) e confirma a matrícula.[FE01] |
  | 4. Exibe mensagem confirmando a matrícula.
 
 ##### 4.2 Fluxo de Exceção
