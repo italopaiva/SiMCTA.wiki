@@ -34,7 +34,5 @@
 
 ![diagrama-sequencia-uc08](http://imgur.com/vlKNTRm.png)
 
-### [UC10 - Alterar Aluno](https://github.com/italopaiva/SiMCTA/wiki/UC10---Alterar-Aluno)
 
-![diagrama-sequencia-uc10](http://imgur.com/Gtr8S3n.png)
 
