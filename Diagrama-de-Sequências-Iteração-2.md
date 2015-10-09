@@ -25,3 +25,8 @@
 ### [UC06 - Alterar pacote](https://github.com/italopaiva/SiMCTA/wiki/UC06--Alterar-Pacote)
 
 ![diagrama-sequencia-uc06](http://i.imgur.com/7cpyNYd.png)
+
+### [UC08 - Alterar status do pacote](https://github.com/italopaiva/SiMCTA/wiki/UC08---Alterar-Status-do-Pacote)
+
+![diagrama-sequencia-uc08](http://imgur.com/vlKNTRm.png)
+
