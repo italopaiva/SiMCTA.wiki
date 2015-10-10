@@ -81,8 +81,8 @@ Número do endereço| Número | Sim | Padrão: 0000
 Complemento| Texto | Não | -
 Cidade | Texto | Sim | -
 CEP | Número | Sim | Padrão: 00000-000
-Telefone 1 | Número | Sim | Padrão: (000)00000-0000
-Telefone 2 | Número | Não | Padrão: (000)00000-0000
+Telefone 1 | Número | Sim | Padrão: (000)0000-0000
+Telefone 2 | Número | Não | Padrão: (000)0000-0000
 Nome da mãe do aluno | Texto | Sim | -
 Nome do pai do aluno | Texto | Não | -
 E-mail| Texto | Não | Padrão: Formato de email.
