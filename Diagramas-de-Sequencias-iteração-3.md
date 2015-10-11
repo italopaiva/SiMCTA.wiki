@@ -40,4 +40,8 @@
 
 ### [UC11 - Consultar Aluno](https://github.com/italopaiva/SiMCTA/wiki/UC11---Consultar-Aluno)
 
-![diagrama-sequencia-uc11](http://i.imgur.com/N3e7dEf.png)
+![diagrama-sequencia-uc11](http://i.imgur.com/9yz09Uv.png)
+
+### [UC11 - Alterar Status do Aluno](https://github.com/italopaiva/SiMCTA/wiki/UC12---Alterar-Status-do-Aluno)
+
+![diagrama-sequencia-uc12](http://i.imgur.com/kiPRfeh.png)
