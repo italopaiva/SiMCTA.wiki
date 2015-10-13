@@ -32,7 +32,7 @@
 
 ### [UC09 - Matricular Aluno](https://github.com/italopaiva/SiMCTA/wiki/UC09---Matricular-Aluno)
 
-![diagrama-sequencia-uc09](http://i.imgur.com/5D7wISb.png)
+![diagrama-sequencia-uc09](http://i.imgur.com/KUzRsDE.png)
 
 ### [UC10 - Alterar Aluno](https://github.com/italopaiva/SiMCTA/wiki/UC10---Alterar-Aluno)
 
