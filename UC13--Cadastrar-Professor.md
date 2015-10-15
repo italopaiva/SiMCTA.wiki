@@ -25,5 +25,6 @@ Data|Versão|Descrição|Autor
 #### 4. Fluxo de Eventos
 ##### 4.1 Fluxo Básico
 Ator | Sistema
+-----|--------
  
 ##### 4.2 Fluxo de Exceção
