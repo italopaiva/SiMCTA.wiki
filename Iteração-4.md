@@ -5,7 +5,7 @@
 ###Data de início: 12/10/2015
 ###Data de fim: 25/10/2015
 
-#### Artefatos Produzidos]
+#### Artefatos Produzidos
 
 [Plano de Iteração](Plano-de-iteração-4)
 
