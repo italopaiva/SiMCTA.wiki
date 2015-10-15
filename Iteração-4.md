@@ -9,12 +9,12 @@
 
 #### Casos de Uso
 
-[UC13 - Cadastrar Professor](UC05---Cadastrar-Professor)
+[UC13 - Cadastrar Professor](UC13--Cadastrar-Professor)
 
-[UC14 - Alterar Professor](UC06---Alterar-Professor)
+[UC14 - Alterar Professor](UC14---Alterar-Professor)
 
-[UC15 - Consultar Professor](UC07---Consultar-Professor)
+[UC15 - Consultar Professor](UC15---Consultar-Professor)
 
-[UC16 - Cadastrar Turma](UC08---Cadastrar-Turma)
+[UC16 - Cadastrar Turma](UC16---Cadastrar-Turma)
 
 [UC17 - Associar Professor à Turma](UC17---Associar-Professor-à-Turma)
