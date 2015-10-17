@@ -168,4 +168,4 @@ A Gerência de configuração do projeto pode ser vista no [Plano de Gerenciamen
 * Cobertura de código: Eclemma
 * Banco de Dados: MySQL 5.5.44
    * MySQL Connector 5.1.18
-* Análise estática:
+* Análise estática: Mezuro
