@@ -10,7 +10,7 @@ Data|Versão|Descrição|Autor
 03/09/2015|1.0|Criação do documento|Emilie Morais
 04/09/2015|1.0|Adição da organização da equipe|Emilie Morais
 05/09/2015|1.0|Adição do cronograma das iterações 1 e 2 e da seção de Ambiente| Emilie Morais e Ítalo Paiva
-01/10/2015|2.0|Adição da ferramenta de análise estática de código no controle de qualidade| Emilie Morais
+17/10/2015|2.0|Ajuste no controle de qualidade| Emilie Morais
 
 #### 1.                  Introdução
 Esse documento apresenta uma visão geral acerca do projeto de desenvolvimento do SiMCTA.
@@ -143,6 +143,20 @@ O controle do desenvolvimento também será realizado através da gerência de c
 **Controle de Qualidade:**
 
 A qualidade do código será controlada por meio de análise estática de código, com a coleta das seguintes métricas:
+
+Afferent Connections per Class (Conexões aferentes) - Mede o nível de acoplamento de uma classe através do número de outras classes que a refereciam.
+
+Average Cyclomatic Complexity per Method **(Complexidade ciclomática média por método)** - Mede a quantidade de possíveis caminhos de execução independentes do software.
+
+Average Method Lines of Code **(Média de linhas de código por método)** - Mede a quantidade média de linhas de código dos métodos contidos na aplicação.
+
+Average Number of Parameters per Method **(Média de parâmetros por método)** - Mede a quantidade média de parâmetros utilizados nos métodos da aplicação.
+
+Number of Methods **(Número de métodos)** - Mede a quantidade de métodos existentes na aplicação. Usado para calcular a quantidade média de operações de classe.
+
+Number of Public Attributes **(Número de atributos públicos)** - Mede a quantidade de de atributos públicos nas classes da aplicação.
+
+Structural Complexity **(Complexidade estrutural)** - Mede a complexidade estrutural do software
 
 O controle de qualidade do código também será feito através da cobertura de código, considerando um nível mínimo aceitável de 80%. Também serão realizados testes funcionais pelo cliente para validação de cada incremento.
 
