@@ -6,6 +6,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 15/10/2015|1.0|Criação do documento|Hugo Martins
+17/10/2015|1.1|Ajuste no escopo da iteração|Emilie Morais
 
 #### 1.                  Introdução
 Esse documento descreve o planejamento da Iteração 4 do SiMCTA.
@@ -50,7 +51,7 @@ Serão utilizados todos os recursos alocados para o projeto, definidos no  [Plan
 
 #### 5. Débitos da iteração passada
 
-* Finalizar o caso de uso que ficaram como débito da iteração passada.
+* Finalizar os casos de uso que ficaram como débito da iteração passada.
 
 
 #### 6.                  Critérios de Avaliação
