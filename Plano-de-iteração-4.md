@@ -41,13 +41,13 @@ O plano está organizado nos seguintes aspectos:
 Serão utilizados todos os recursos alocados para o projeto, definidos no  [Plano de Desenvolvimento de Software](https://github.com/italopaiva/SiMCTA/wiki/Plano-de-Desenvolvimento-de-Software).
 
 #### 4.                  Casos de Uso
-[UC13 - Cadastrar Professor](UC13--Cadastrar-Professor)
+[UC14 - Cadastrar Professor](UC14--Cadastrar-Professor)
 
-[UC14 - Alterar Professor](UC14---Alterar-Professor)
+[UC15 - Alterar Professor](UC15---Alterar-Professor)
 
-[UC15 - Consultar Professor](UC15---Consultar-Professor)
+[UC16 - Consultar Professor](UC16---Consultar-Professor)
 
-[UC16 - Alterar Status do Professor](UC16---Alterar-Status-do-Professor)
+[UC17 - Alterar Status do Professor](UC17---Alterar-Status-do-Professor)
 
 #### 5. Débitos da iteração passada
 
