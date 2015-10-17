@@ -37,7 +37,7 @@ Os requisitos estão organizados seguindo a seguinte rastreabilidade:
      * Cadastrar professor
      * Alterar professor
      * Consultar professor
-     * Associar professor à turma
+     * Alterar Status do professor
 
 3. *Gerenciar os cursos existentes*
 
