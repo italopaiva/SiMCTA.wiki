@@ -46,9 +46,7 @@ Serão utilizados todos os recursos alocados para o projeto, definidos no  [Plan
 
 [UC15 - Consultar Professor](UC15---Consultar-Professor)
 
-[UC16 - Cadastrar Turma](UC16---Cadastrar-Turma)
-
-[UC17 - Associar Professor à Turma](UC17---Associar-Professor-à-Turma)
+[UC16 - Alterar Status do Professor](UC16---Alterar-Status-do-Professor)
 
 #### 5. Débitos da iteração passada
 
