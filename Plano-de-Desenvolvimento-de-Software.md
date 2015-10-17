@@ -144,19 +144,19 @@ O controle do desenvolvimento também será realizado através da gerência de c
 
 A qualidade do código será controlada por meio de análise estática de código, com a coleta das seguintes métricas:
 
-Afferent Connections per Class (Conexões aferentes) - Mede o nível de acoplamento de uma classe através do número de outras classes que a refereciam.
+* Afferent Connections per Class (Conexões aferentes) - Mede o nível de acoplamento de uma classe através do número de outras classes que a refereciam.
 
-Average Cyclomatic Complexity per Method **(Complexidade ciclomática média por método)** - Mede a quantidade de possíveis caminhos de execução independentes do software.
+* Average Cyclomatic Complexity per Method **(Complexidade ciclomática média por método)** - Mede a quantidade de possíveis caminhos de execução independentes do software.
 
-Average Method Lines of Code **(Média de linhas de código por método)** - Mede a quantidade média de linhas de código dos métodos contidos na aplicação.
+* Average Method Lines of Code **(Média de linhas de código por método)** - Mede a quantidade média de linhas de código dos métodos contidos na aplicação.
 
-Average Number of Parameters per Method **(Média de parâmetros por método)** - Mede a quantidade média de parâmetros utilizados nos métodos da aplicação.
+* Average Number of Parameters per Method **(Média de parâmetros por método)** - Mede a quantidade média de parâmetros utilizados nos métodos da aplicação.
 
-Number of Methods **(Número de métodos)** - Mede a quantidade de métodos existentes na aplicação. Usado para calcular a quantidade média de operações de classe.
+* Number of Methods **(Número de métodos)** - Mede a quantidade de métodos existentes na aplicação. Usado para calcular a quantidade média de operações de classe.
 
-Number of Public Attributes **(Número de atributos públicos)** - Mede a quantidade de de atributos públicos nas classes da aplicação.
+* Number of Public Attributes **(Número de atributos públicos)** - Mede a quantidade de de atributos públicos nas classes da aplicação.
 
-Structural Complexity **(Complexidade estrutural)** - Mede a complexidade estrutural do software
+* Structural Complexity **(Complexidade estrutural)** - Mede a complexidade estrutural do software
 
 O controle de qualidade do código também será feito através da cobertura de código, considerando um nível mínimo aceitável de 80%. Também serão realizados testes funcionais pelo cliente para validação de cada incremento.
 
