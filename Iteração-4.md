@@ -21,4 +21,4 @@
 
 ~~[UC17 - Associar Professor à Turma](UC17---Associar-Professor-à-Turma)~~
 
-##### Os mesmos da iteração anterior ([3ª Iteração](Iteração---3)).
+##### Os mesmos da iteração anterior ([3ª Iteração](Iteração-3)).
