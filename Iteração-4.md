@@ -11,17 +11,13 @@
 
 #### Casos de Uso
 
-~~[UC13 - Cadastrar Professor](UC13--Cadastrar-Professor)~~
+[UC14 - Cadastrar Professor](UC14--Cadastrar-Professor)
 
-~~[UC14 - Alterar Professor](UC14---Alterar-Professor)~~
+[UC15 - Alterar Professor](UC15---Alterar-Professor)
 
-~~[UC15 - Consultar Professor](UC15---Consultar-Professor)~~
+[UC16 - Consultar Professor](UC16---Consultar-Professor)
 
-~~[UC16 - Cadastrar Turma](UC16---Cadastrar-Turma)~~
-
-~~[UC17 - Associar Professor à Turma](UC17---Associar-Professor-à-Turma)~~
-
-##### Os mesmos da iteração anterior ([3ª Iteração](Iteração-3)):
+##### Mais os débitos da iteração anterior ([3ª Iteração](Iteração-3)):
 
 [UC09 - Matricular aluno](UC09---Matricular-Aluno)
 
