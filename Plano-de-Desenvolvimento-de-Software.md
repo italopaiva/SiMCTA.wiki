@@ -11,6 +11,7 @@ Data|Versão|Descrição|Autor
 04/09/2015|1.0|Adição da organização da equipe|Emilie Morais
 05/09/2015|1.0|Adição do cronograma das iterações 1 e 2 e da seção de Ambiente| Emilie Morais e Ítalo Paiva
 17/10/2015|2.0|Ajuste no controle de qualidade| Emilie Morais
+20/10/2015|2.1|Adição do cronograma da iteração 4 e ajuste na seção Ambiente | Edson Gomes
 
 #### 1.                  Introdução
 Esse documento apresenta uma visão geral acerca do projeto de desenvolvimento do SiMCTA.
@@ -96,14 +97,15 @@ Iteração|Casos de Uso|Objetivos|Data de início|Data de Fim
 -------|---------------|------------------------------------------------------------------------------------------|---------|----------
 1|UC01 UC02 UC03 UC04|Produzir os artefatos da fase de Concepção e iniciar alguns artefatos da fase de Elaboração e Produzir incremento de software| 31/08|13/09
 2|UC05 UC06 UC07 UC08 |Refinar os artefatos da fase de Concepção e produzir artefatos da fase de Elaboração, Produzir incremento de software e Integrar incremento de software| 14/09 |27/09
-2|UC09 UC10 UC11 UC12 UC13|Refinar os artefatos da fase de Concepção e Elaboração, Produzir incremento de software e Integrar incremento de software| 28/09 | 11/10
+3|UC09 UC10 UC11 UC12 UC13|Refinar os artefatos da fase de Concepção e Elaboração, Produzir incremento de software e Integrar incremento de software| 28/09 | 11/10
+4|UC14 UC15 UC16 |Refinar os artefatos da fase de Concepção e Elaboração, Produzir incremento de software e Integrar incremento de software e finalizar a Realease 1| 12/10 | 25/10
 
 
 ##### 4.2.2     Releases     
 
 Release|Características|Data
 -------|---------------|----
-1|Gerenciamento dos cursos, Gerenciamento dos pacotes,Gerenciamento dos alunos|26/10
+1|Gerenciamento dos cursos, Gerenciamento dos pacotes, Gerenciamento dos alunos|26/10
 2|Alocação dos professores, Situação acadêmica do aluno, Gerenciamento das turmas|23/11
 
 
