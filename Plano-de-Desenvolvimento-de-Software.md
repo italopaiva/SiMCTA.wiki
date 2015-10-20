@@ -178,8 +178,10 @@ A Gerência de configuração do projeto pode ser vista no [Plano de Gerenciamen
 
 * Versão do Java: 1.8.0
 * IDE: Eclipse Luna 4.4
-* Teste: JUnit 4
+* Teste: 
+   * JUnit 4
+   * Mockito 1.10.19
 * Cobertura de código: Eclemma
 * Banco de Dados: MySQL 5.5.44
-   * MySQL Connector 5.1.18
+   * MySQL Connector to Java 5.1.18
 * Análise estática: Mezuro
