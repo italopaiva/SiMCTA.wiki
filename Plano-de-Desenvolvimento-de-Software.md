@@ -98,7 +98,7 @@ Iteração|Casos de Uso|Objetivos|Data de início|Data de Fim
 1|UC01 UC02 UC03 UC04|Produzir os artefatos da fase de Concepção e iniciar alguns artefatos da fase de Elaboração e Produzir incremento de software| 31/08|13/09
 2|UC05 UC06 UC07 UC08 |Refinar os artefatos da fase de Concepção e produzir artefatos da fase de Elaboração, Produzir incremento de software e Integrar incremento de software| 14/09 |27/09
 3|UC09 UC10 UC11 UC12 UC13|Refinar os artefatos da fase de Concepção e Elaboração, Produzir incremento de software e Integrar incremento de software| 28/09 | 11/10
-4|UC14 UC15 UC16 |Refinar os artefatos da fase de Concepção e Elaboração, Produzir incremento de software e Integrar incremento de software e finalizar a Realease 1| 12/10 | 25/10
+4|UC14 UC15 UC16 UC17|Refinar os artefatos da fase de Concepção e Elaboração, Produzir incremento de software e Integrar incremento de software e finalizar a Release 1| 12/10 | 25/10
 
 
 ##### 4.2.2     Releases     
