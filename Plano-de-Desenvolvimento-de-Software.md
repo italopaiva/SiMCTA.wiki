@@ -2,7 +2,7 @@
 
 ##  ***SiMCTA***
    
-### **Versão 2.0**
+### **Versão 3.0**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
@@ -157,34 +157,4 @@ A qualidade do código será controlada por meio de análise estática de códig
 
 * Number of Methods **(Número de métodos)** - Mede a quantidade de métodos existentes na aplicação. Usado para calcular a quantidade média de operações de classe.
 
-* Number of Public Attributes **(Número de atributos públicos)** - Mede a quantidade de de atributos públicos nas classes da aplicação.
-
-* Structural Complexity **(Complexidade estrutural)** - Mede a complexidade estrutural do software
-
-O controle de qualidade do código também será feito através da cobertura de código, considerando um nível mínimo aceitável de 80%. Também serão realizados testes funcionais pelo cliente para validação de cada incremento.
-
-*OBS.:* No final de uma iteração, caso seja detectado um nível de cobertura de código abaixo do nível mínimo definido e caso não seja possível alcançar o nível mínimo na iteração corrente, os respectivos testes poderão ser acrescentados no planejamento da iteração seguinte como débito técnico de teste, devidamente endereçados.
-
-**Gerenciamento de Riscos:**
-
-Classificação de probabilidade (Alta, Média, Baixa)|Classificação de impacto (Alto, Médio, Baixo)|Impacto e Descrição do Risco|Estratégia de Diminuição e/ou Plano de Contingência|Ação a ser tomada
--------------|-----------------|----------------|-----------------|-------------------
-Baixa|Alto|Integrante da equipe sair do projeto|Motivar a equipe|Realocar equipe nas tarefas considerando o novo número de integrantes
-Média|Alto|Falha no cumprimento dos prazos de entrega|Deixar um tempo (dias) na iteração de reserva para eventuais atrasos
-Média|Médio|Mudança do escopo ao longo do desenvolvimento do projeto|Deixar um tempo (dias) na iteração de reserva para eventuais mudanças|Procurar revisar o escopo definido a cada iteração realizada para alocar da melhor forma possível o escopo adaptado nas próximas iterações.
-
-**Gerenciamento de Configuração:**
-
-A Gerência de configuração do projeto pode ser vista no [Plano de Gerenciamento da Configuração](Plano-de-Gerenciamento-da-Configuração).
-
-**Ambiente:**
-
-* Versão do Java: 1.8.0
-* IDE: Eclipse Luna 4.4
-* Teste: 
-   * JUnit 4
-   * Mockito 1.10.19
-* Cobertura de código: Eclemma
-* Banco de Dados: MySQL 5.5.44
-   * MySQL Connector to Java 5.1.18
-* Análise estática: Mezuro
+* Number of Public Attributes **(Número de atributos públicos)** - Mede a quantidade de de atributos públicos
