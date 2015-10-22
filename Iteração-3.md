@@ -35,3 +35,12 @@
 
 [UC13 - Matricular aluno em novo curso](UC13---Matricular-aluno-em-novo-curso)
 
+###### Débitos
+|ID|Débito|
+|-------|--------------|
+|01|UC08|
+|02|UC09|
+|03|UC10|
+|04|UC11|
+|05|UC12|
+|06|UC13|
