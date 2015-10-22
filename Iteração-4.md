@@ -9,6 +9,8 @@
 
 [Plano de Iteração](Plano-de-iteração-4)
 
+[Modelos de banco de dados](Modelos-do-banco-de-dados-4ª-iteração)
+
 #### Casos de Uso
 
 [UC14 - Cadastrar Professor](UC14--Cadastrar-Professor)
