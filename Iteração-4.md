@@ -17,6 +17,8 @@
 
 [UC16 - Consultar Professor](UC16---Consultar-Professor)
 
+[UC17 - Alterar Status do Professor](UC17---Alterar-Status-do-Professor)
+
 ##### Mais os débitos da iteração anterior ([3ª Iteração](Iteração-3)):
 
 [UC09 - Matricular aluno](UC09---Matricular-Aluno)
