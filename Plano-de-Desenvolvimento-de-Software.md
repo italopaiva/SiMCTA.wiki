@@ -12,6 +12,7 @@ Data|Versão|Descrição|Autor
 05/09/2015|1.0|Adição do cronograma das iterações 1 e 2 e da seção de Ambiente| Emilie Morais e Ítalo Paiva
 17/10/2015|2.0|Ajuste no controle de qualidade| Emilie Morais
 20/10/2015|2.1|Adição do cronograma da iteração 4 e ajuste na seção Ambiente | Edson Gomes
+22/10/2015|3.0|Realocação das características nas Release|Emilie Morais
 
 #### 1.                  Introdução
 Esse documento apresenta uma visão geral acerca do projeto de desenvolvimento do SiMCTA.
@@ -105,8 +106,8 @@ Iteração|Casos de Uso|Objetivos|Data de início|Data de Fim
 
 Release|Características|Data
 -------|---------------|----
-1|Gerenciamento dos cursos, Gerenciamento dos pacotes, Gerenciamento dos alunos|26/10
-2|Alocação dos professores, Situação acadêmica do aluno, Gerenciamento das turmas|23/11
+1|Gerenciamento dos cursos, Gerenciamento dos pacotes, Gerenciamento dos alunos, Alocação dos professores|26/10
+2| Situação acadêmica do aluno, Gerenciamento das turmas|23/11
 
 
 ##### 4.2.4          Programação do Projeto
