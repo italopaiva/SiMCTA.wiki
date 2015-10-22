@@ -2,7 +2,7 @@
 
 ##  ***SiMCTA***
    
-### **Versão 1.0**
+### **Versão 1.1**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
