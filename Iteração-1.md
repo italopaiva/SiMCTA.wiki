@@ -36,3 +36,9 @@
 |-------|--------------|
 |01|Aumentar o tamanho da tela|
 |02|Deixar a consulta do curso mais intuitiva|
+
+###### Débitos
+|ID|Débito|
+|-------|--------------|
+|01|Teste do UC02|
+
