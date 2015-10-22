@@ -11,6 +11,8 @@
 
 [Modelos de banco de dados](Modelos-do-banco-de-dados-4ª-iteração)
 
+[Diagrama de Classe](Diagrama-de-Classe-Iteração-4)
+
 #### Casos de Uso
 
 [UC14 - Cadastrar Professor](UC14--Cadastrar-Professor)
