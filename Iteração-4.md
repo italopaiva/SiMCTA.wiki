@@ -13,6 +13,8 @@
 
 [Diagrama de Classe](Diagrama-de-Classe-Iteração-4)
 
+[Diagramas de Sequência](Diagrama-de-Sequencia-Iteração-4)
+
 #### Casos de Uso
 
 [UC14 - Cadastrar Professor](UC14--Cadastrar-Professor)
