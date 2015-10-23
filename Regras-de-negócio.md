@@ -62,7 +62,7 @@ RN08|Não é permitido alterar a duração do pacote.
 ##### Alunos
 ID| Descrição
 -----|----------------------------------------------------------------
-RN09| Para a matrícula de um aluno devem ser informados os seguintes dados: nome do aluno, CPF do aluno, RG do aluno (número do RG, órgão emissor, unidade federativa (UF)), data de nascimento do aluno, endereço do aluno (logradouro, número, complemento, cidade, cep), dois números de telefone (um obrigatório e o outro opcional), nome do mãe do aluno, nome do pai do aluno e e-mail do aluno (vide [Regras para os campos do Aluno](Regras-de-negócio#regras-para-os-campos-do-aluno)).
+RN09| Para a matrícula de um aluno devem ser informados os seguintes dados: nome do aluno, CPF do aluno, RG do aluno (número do RG, órgão emissor, unidade federativa (UF)), data de nascimento do aluno, endereço do aluno (logradouro, número, complemento, cidade, cep), dois números de telefone (um obrigatório e o outro opcional), nome do mãe do aluno, nome do pai do aluno e e-mail do aluno (vide [Regras para os campos do Aluno](Regras-de-negócio#regras-para-os-campos-do-aluno-e-professor)).
 RN10| No ato de matrícula do aluno já devem ser informados os cursos ou pacotes que serão contratados por aquele aluno, não podendo haver alunos que não estejam vinculados a um curso ou pacote.
 RN11| Se o aluno for menor de 18 anos, deve-se armazenar o CPF da mãe ou responsável legal pelo aluno.
 RN12| A data da matrícula do aluno no curso deve ser registrada.
@@ -71,11 +71,7 @@ RN13| O CPF e o RG (número do RG, órgão emissor e UF) do aluno não podem ser
 ##### Professores
 ID| Descrição
 -----|----------------------------------------------------------------
-RN14| Para o cadastro de um professor devem ser informados os seguintes dados: nome do professor, CPF do professor, RG do professor (número do RG, órgão emissor, unidade federativa (UF)), data de nascimento do professor, endereço do professor (logradouro, número, complemento, cidade, cep), dois números de telefone (um obrigatório e o outro opcional), nome do mãe do professor, nome do pai do professor, e-mail do professor e qualificação profissional (vide [Regras para os campos do aluno e professor](Regras-de-negócio#regras-para-os-campos-do-aluno)).
-RN10| No ato de matrícula do aluno já devem ser informados os cursos ou pacotes que serão contratados por aquele aluno, não podendo haver alunos que não estejam vinculados a um curso ou pacote.
-RN11| Se o aluno for menor de 18 anos, deve-se armazenar o CPF da mãe ou responsável legal pelo aluno.
-RN12| A data da matrícula do aluno no curso deve ser registrada.
-RN13| O CPF e o RG (número do RG, órgão emissor e UF) do aluno não podem ser alterados.
+RN14| Para o cadastro de um professor devem ser informados os seguintes dados: nome do professor, CPF do professor, RG do professor (número do RG, órgão emissor, unidade federativa (UF)), data de nascimento do professor, endereço do professor (logradouro, número, complemento, cidade, cep), dois números de telefone (um obrigatório e o outro opcional), nome do mãe do professor, nome do pai do professor, e-mail do professor e qualificação profissional (vide [Regras para os campos do aluno e professor](Regras-de-negócio#regras-para-os-campos-do-aluno-e-professor)).
 
 ##### Regras para os campos do Aluno e Professor:
 Campo| Formato| Obrigatoriedade| Valor 
