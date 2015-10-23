@@ -46,7 +46,7 @@
 
 ![diagrama-sequencia-uc12](http://i.imgur.com/GIA4gAP.png)
 
-### [UC14 - Cadastrar Professor](UC14---Cadastrar-Professor)
+### [UC14 - Cadastrar Professor](UC14--Cadastrar-Professor)
 
 ![diagrama-sequencia-uc14](http://imgur.com/kcd8bOz.png)
 
