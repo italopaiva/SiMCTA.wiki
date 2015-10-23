@@ -29,7 +29,7 @@ O professor deve estar cadastrado.
 ##### 4.1 Fluxo Básico
 Ator | Sistema
 -----|----
- 1. Seleciona a opção que permite cadastrar um aluno| 
+ 1. Seleciona a opção que permite cadastrar um professor| 
  | 2. Apresenta os campos necessários para matricular um novo professor. [[RN09][RN10]](Regras-de-negócio#alunos)
  3. Informa os dados requeridos. [[RN09][RN10][RN11]](Regras-de-negócio#alunos)|
   | 4. Valida os dados informados. [\[RN09\]](Regras-de-negócio#regras-para-os-campos-do-aluno)[\[FE01\]](UC09---Matricular-Aluno#42-fluxo-de-exce%C3%A7%C3%A3o)
