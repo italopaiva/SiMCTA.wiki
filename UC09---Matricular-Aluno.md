@@ -31,11 +31,11 @@ Ator | Sistema
 -----|----
  1. Seleciona a opção que permite matricular um aluno| 
  | 2. Apresenta os campos necessários para matricular um novo aluno. [[RN09][RN10]](Regras-de-negócio#alunos)
- 3. Informa os dados requeridos. [[RN09][RN10][RN11]](Regras-de-negócio#alunos)|
+ 3. Informa os dados requeridos. [[RN09][RN10]](Regras-de-negócio#alunos)|
  | 4. Neste passo o sistema executa o comportamento do caso de uso [UC12 - Registrar pagamento](https://github.com/italopaiva/SiMCTA/wiki/UC12---Registrar-pagamento).
  5. Confirma a matrícula do aluno|
  | 6. Valida os dados informados. [\[RN09\]](Regras-de-negócio#regras-para-os-campos-do-aluno)[\[FE01\]](UC09---Matricular-Aluno#42-fluxo-de-exce%C3%A7%C3%A3o)
- | 7. Registra a matrícula do novo aluno. [\[RN12\]](Regras-de-negócio#alunos)
+ | 7. Registra a matrícula do novo aluno. [\[RN11\]](Regras-de-negócio#alunos)
  | 8. Informa que o aluno foi matriculado com sucesso.
  
 ##### 4.2 Fluxo de Exceção
