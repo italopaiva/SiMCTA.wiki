@@ -2,13 +2,14 @@
 
 ##  ***SiMCTA***
    
-### **Versão 1.3**
+### **Versão 1.4**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 04/09/2015|1.0|Criação do documento|Hugo Martins
 07/10/2015|1.3|Adição das regras de negócio de alunos|Ítalo Paiva
+22/10/2015|1.4|Adição das regras de negócio de professores|Emilie Morais
 
 #### 1.                  Introdução
 
@@ -67,7 +68,16 @@ RN11| Se o aluno for menor de 18 anos, deve-se armazenar o CPF da mãe ou respon
 RN12| A data da matrícula do aluno no curso deve ser registrada.
 RN13| O CPF e o RG (número do RG, órgão emissor e UF) do aluno não podem ser alterados.
 
-##### Regras para os campos do Aluno:
+##### Professores
+ID| Descrição
+-----|----------------------------------------------------------------
+RN14| Para o cadastro de um professor devem ser informados os seguintes dados: nome do professor, CPF do professor, RG do professor (número do RG, órgão emissor, unidade federativa (UF)), data de nascimento do professor, endereço do professor (logradouro, número, complemento, cidade, cep), dois números de telefone (um obrigatório e o outro opcional), nome do mãe do professor, nome do pai do professor, e-mail do professor e qualificação profissional (vide [Regras para os campos do aluno e professor](Regras-de-negócio#regras-para-os-campos-do-aluno)).
+RN10| No ato de matrícula do aluno já devem ser informados os cursos ou pacotes que serão contratados por aquele aluno, não podendo haver alunos que não estejam vinculados a um curso ou pacote.
+RN11| Se o aluno for menor de 18 anos, deve-se armazenar o CPF da mãe ou responsável legal pelo aluno.
+RN12| A data da matrícula do aluno no curso deve ser registrada.
+RN13| O CPF e o RG (número do RG, órgão emissor e UF) do aluno não podem ser alterados.
+
+##### Regras para os campos do Aluno e Professor:
 Campo| Formato| Obrigatoriedade| Valor 
 -----------|----------------|-----------------|---------------------- 
 Nome|Texto|Sim| - 
@@ -83,6 +93,7 @@ Cidade | Texto | Sim | -
 CEP | Número | Sim | Padrão: 00000-000
 Telefone 1 | Número | Sim | Padrão: (000)0000-0000
 Telefone 2 | Número | Não | Padrão: (000)0000-0000
-Nome da mãe do aluno | Texto | Sim | -
-Nome do pai do aluno | Texto | Não | -
+Nome da mãe do aluno/professor | Texto | Sim | -
+Nome do pai do aluno/professor | Texto | Não | -
 E-mail| Texto | Não | Padrão: Formato de email.
+Qualificação (apenas para o professor)| Texto| Sim| -
