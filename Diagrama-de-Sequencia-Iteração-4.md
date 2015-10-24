@@ -54,3 +54,8 @@
 
 ![diagrama-sequencia-uc15](http://imgur.com/dGS8krq.png)
 
+### [UC16 - Consultar Professor](UC16---Consultar-Professor)
+
+![diagrama-sequencia-uc16-fb](http://i.imgur.com/QVihep6.png)
+
+![diagrama-sequencia-uc16-fa](http://i.imgur.com/lnageHC.png)
