@@ -42,7 +42,7 @@ Ator | Sistema
 
 Ator | Sistema
 -----|----
-1. Digita o nome do professor a ser consultado. [\[FE01\]](UC16---Consultar-Professor#42-fluxo-de-exceção)|
+1. Digita o nome do professor a ser consultado. [\[FE01\]](UC16---Consultar-Professor#43-fluxo-de-exce%C3%A7%C3%A3o)|
  | 2. Exibe lista de professores com o nome digitado.
  | 3. Volta para o passo 3 do fluxo básico
 
