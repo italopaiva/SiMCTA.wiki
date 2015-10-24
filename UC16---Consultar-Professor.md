@@ -32,7 +32,7 @@ Não há.
 Ator | Sistema
 -----|----
 1. Seleciona opção que permite a visualização dos professores. |
- | 2. Exibe os professores cadastrados que estão ativos. [\[FA01\]]()
+ | 2. Exibe os professores cadastrados que estão ativos. [\[FA01\]](UC16---Consultar-Professor#42-fluxo-alternativo)
 3. Escolhe o professor a ser visto através da lista. |
  | 4. Exibe os dados do professor escolhido.
 
@@ -42,7 +42,7 @@ Ator | Sistema
 
 Ator | Sistema
 -----|----
-1. Digita o nome do professor a ser consultado. [FE01]|
+1. Digita o nome do professor a ser consultado. [\[FE01\]](UC16---Consultar-Professor#42-fluxo-de-exceção)|
  | 2. Exibe lista de professores com o nome digitado.
  | 3. Volta para o passo 3 do fluxo básico
 
