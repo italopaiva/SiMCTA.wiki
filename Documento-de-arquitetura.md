@@ -72,7 +72,7 @@ através da comunicação com a _Model_ e com a _DAO_ e retorna o resultado para
 
 ##### 5.1               Visão Geral
 Para a arquitetura definida os pacotes devem ser estruturados conforme a imagem abaixo.
-![Imgur](http://i.imgur.com/MH0MAch.png)
+![Imgur](http://i.imgur.com/2Gj4bGs.png)
 
 #### 8.                  Visão de Implementação
 
