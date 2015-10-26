@@ -9,6 +9,6 @@
 ![Diagrama-de-Model-Iteração-4](http://i.imgur.com/4ZoZPXg.png)
 
 #### View
-Para essa iteração foi realizada a modelagem das classes da camada de _View_, pois foi vista a necessidade da aplicação do Padrão de Projeto: **_Decorator_** e **__Template Method__**.
+Para essa iteração foi realizada a modelagem das classes da camada de _View_, pois foi vista a necessidade da aplicação do Padrão de Projeto: **_Decorator_** e **__Template__ __Method__**.
 
 ![Diagrama-de-View-Iteração-4](http://i.imgur.com/6NBeU5v.png)
