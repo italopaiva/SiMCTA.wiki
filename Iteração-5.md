@@ -1,23 +1,23 @@
-## 4ª Iteração
+## 5ª Iteração
 
-####Gerentes da iteração: [Edson Gomes](https://github.com/edinhogomes) e [Hugo Martins](https://github.com/hugomartins013).
+####Gerentes da iteração: [Emilie Morais](https://github.com/Emiliemorais) e [Ítalo Paiva](https://github.com/italopaiva).
 
-###Data de início: 12/10/2015
-###Data de fim: 25/10/2015
+###Data de início: 26/10/2015
+###Data de fim: 08/11/2015
 
 #### Artefatos Produzidos
 
-[Plano de Iteração](Plano-de-iteração-4)
+[Plano de Iteração](Plano-de-iteração-5)
 
-[Modelos de banco de dados](Modelos-do-banco-de-dados-4ª-iteração)
+[Modelos de banco de dados](Modelos-do-banco-de-dados-5ª-iteração)
 
-[Modelo de domínio](Modelo-de-domínio-4-iteração)
+[Modelo de domínio](Modelo-de-domínio-5-iteração)
 
-[Diagrama de Classe](Diagrama-de-Classe-Iteração-4)
+[Diagrama de Classe](Diagrama-de-Classe-Iteração-5)
 
-[Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso-iteração-4)
+[Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso-iteração-5)
 
-[Diagramas de Sequência](Diagrama-de-Sequencia-Iteração-4)
+[Diagramas de Sequência](Diagrama-de-Sequencia-Iteração-5)
 
 #### Casos de Uso
 [UC18 - Criar turma](UC18---Criar-turma)
@@ -25,6 +25,6 @@
 [UC20 - Consultar turma](UC20---Consultar-turma)
 ##### Mais os débitos da iteração anterior ([4ª Iteração](Iteração-4)):
 
-[UC11 - Alterar aluno](UC11---Alterar-aluno)
+[UC10 - Alterar aluno](UC10---Alterar-aluno)
 [UC13 - Matricular aluno em novo curso](UC13---Matricular-aluno-em-novo-curso)
 [UC17 - Alterar Status do Professor](UC17---Alterar-Status-do-Professor)
