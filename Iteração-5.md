@@ -21,10 +21,14 @@
 
 #### Casos de Uso
 [UC18 - Criar turma](UC18---Criar-turma)
+
 [UC19 - Alterar turma](UC19---Alterar-turma)
+
 [UC20 - Consultar turma](UC20---Consultar-turma)
 ##### Mais os débitos da iteração anterior ([4ª Iteração](Iteração-4)):
 
 [UC10 - Alterar aluno](UC10---Alterar-aluno)
+
 [UC13 - Matricular aluno em novo curso](UC13---Matricular-aluno-em-novo-curso)
+
 [UC17 - Alterar Status do Professor](UC17---Alterar-Status-do-Professor)
