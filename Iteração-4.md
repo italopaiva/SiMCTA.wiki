@@ -40,3 +40,12 @@
 [UC12 - Alterar Status do aluno](UC12--- Alterar-Status-do-aluno)
 
 [UC13 - Matricular aluno em novo curso](UC13---Matricular-aluno-em-novo-curso)
+
+#### Fim da iteração
+###### Débitos
+|ID|Débito|
+|-------|--------------|
+|01|UC10|
+|02|UC13|
+|03|UC17|
+|04|Finalização da aplicação do padrão Decorator|
