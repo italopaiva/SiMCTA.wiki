@@ -2,7 +2,7 @@
 
 ##  ***SiMCTA***
    
-### **Versão 3.0**
+### **Versão 3.1**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
@@ -13,6 +13,7 @@ Data|Versão|Descrição|Autor
 17/10/2015|2.0|Ajuste no controle de qualidade| Emilie Morais
 20/10/2015|2.1|Adição do cronograma da iteração 4 e ajuste na seção Ambiente | Edson Gomes
 22/10/2015|3.0|Realocação das características nas Release|Emilie Morais
+01/11/2015|3.1|Adição do cronograma da iteração 5|Emilie Morais
 
 #### 1.                  Introdução
 Esse documento apresenta uma visão geral acerca do projeto de desenvolvimento do SiMCTA.
@@ -60,7 +61,7 @@ Como entregáveis do projeto estão os seguintes artefatos:
 * Planos de Iterações;
 * Modelo de Domínio;
 * Documento de Arquitetura;
-* Diagrama de Sequência;
+* Diagramas de Sequência;
 * Diagrama de Classes;
 * Incremento de software;
 
@@ -100,7 +101,7 @@ Iteração|Casos de Uso|Objetivos|Data de início|Data de Fim
 2|UC05 UC06 UC07 UC08 |Refinar os artefatos da fase de Concepção e produzir artefatos da fase de Elaboração, Produzir incremento de software e Integrar incremento de software| 14/09 |27/09
 3|UC09 UC10 UC11 UC12 UC13|Refinar os artefatos da fase de Concepção e Elaboração, Produzir incremento de software e Integrar incremento de software| 28/09 | 11/10
 4|UC14 UC15 UC16 UC17|Refinar os artefatos da fase de Concepção e Elaboração, Produzir incremento de software e Integrar incremento de software e finalizar a Release 1| 12/10 | 25/10
-
+5|UC18 UC19 UC20|Refinar os artefatos da fase de Concepção e Elaboração, Produzir incremento de software, Integrar incremento de software e Preparar para implantação| 26/10 | 08/11
 
 ##### 4.2.2     Releases     
 
