@@ -25,7 +25,7 @@ Os requisitos estão organizados seguindo a seguinte rastreabilidade:
 2. *Controlar as turmas*
 
   * **Gerenciamento das turmas**
-     * Criar turma
+     * Abrir turma
      * Alterar turma
      * Consultar turma
      * Matricular alunos na turma
