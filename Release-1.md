@@ -14,8 +14,8 @@ Evolução dos artefatos:
 
 [Modelos de banco de dados](Modelos-do-banco-de-dados-release-1)
 
-[Modelo de domínio](Modelo-de-domínio-release-1)
+[Modelos de domínio](Modelo-de-domínio-release-1)
 
-[Diagrama de Classe](Diagrama-de-Classe-release-1)
+[Diagramas de Classe](Diagrama-de-Classe-release-1)
 
-[Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso-release-1)
+[Diagramas de Casos de Uso](Diagrama-de-Casos-de-Uso-release-1)
