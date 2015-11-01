@@ -1,6 +1,6 @@
 ## Requisitos levantados para a aplicação
 
-### Versão 2.0
+### Versão 3.0
 
 Os requisitos estão organizados seguindo a seguinte rastreabilidade:
 
@@ -21,18 +21,15 @@ Os requisitos estão organizados seguindo a seguinte rastreabilidade:
   * **Situação acadêmica do aluno**
      * Registrar notas
      * Registrar faltas
-     * Solicitar certificado
-     * Emitir certificado
 
 2. *Controlar as turmas*
 
   * **Gerenciamento das turmas**
-     * Cadastrar turma
+     * Criar turma
      * Alterar turma
      * Consultar turma
      * Matricular alunos na turma
      * Gerar lista de chamada
-
 
   * **Alocação dos professores**
      * Cadastrar professor
