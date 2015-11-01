@@ -34,8 +34,8 @@ Ator | Sistema
  3. Informa os dados requeridos. [\[RN15\]](Regras-de-negócio#turmas)|
   | 4. Valida os dados informados. [\[RN15\] \[RN17\]](Regras-de-negócio#regras-para-os-campos-da-turma)[\[FE01\]](UC18---Abrir-Turma42-fluxo-de-exce%C3%A7%C3%A3o)
   | 5. Gera o código identificador e a data de término e apresenta esses dados. [\[RN16\]\[RN18\]](Regras-de-negócio#turmas)
- | 5. Registra a nova turma. 
- | 6. Informa que a turma foi aberta com sucesso.
+ | 6. Registra a nova turma. 
+ | 7. Informa que a turma foi aberta com sucesso.
  
 ##### 4.2 Fluxo de Exceção
 
