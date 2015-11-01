@@ -23,6 +23,10 @@
 
 >> [Folha de estilos](Folha-de-estilos)
 
+>**Releases**
+
+>> [1ª Release](Release-1)
+
 >**Iterações**
 
 >> [1ª Iteração](Iteração-1)
