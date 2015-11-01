@@ -30,17 +30,12 @@
 
 >> [Folha de estilos](Folha-de-estilos)
 
->**Iterações**
+>**Releases**
 
->> [1ª Iteração](Iteração-1)
+>> [1ª Release](Release-1)
 
->> [2ª Iteração](Iteração-2)
+>> [2ª Release](Release-2)
 
->> [3ª Iteração](Iteração-3)
-
->> [4ª Iteração](Iteração-4)
-
->> [5ª Iteração](Iteração-5)
 ### Equipe do projeto:
 
 Membro|Usuário no git
