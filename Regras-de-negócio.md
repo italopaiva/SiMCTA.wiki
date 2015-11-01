@@ -2,7 +2,7 @@
 
 ##  ***SiMCTA***
    
-### **Versão 1.4**
+### **Versão 1.5**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
@@ -10,6 +10,7 @@ Data|Versão|Descrição|Autor
 04/09/2015|1.0|Criação do documento|Hugo Martins
 07/10/2015|1.3|Adição das regras de negócio de alunos|Ítalo Paiva
 22/10/2015|1.4|Adição das regras de negócio de professores|Emilie Morais
+01/11/2015|1.5|Adição das regras de negócio das turmas|Emilie Morais
 
 #### 1.                  Introdução
 
@@ -93,3 +94,23 @@ Nome da mãe do aluno/professor | Texto | Sim | -
 Nome do pai do aluno/professor | Texto | Não | -
 E-mail| Texto | Não | Padrão: Formato de email.
 Qualificação (apenas para o professor)| Texto| Sim| -
+
+
+
+##### Turmas
+ID| Descrição
+-----|----------------------------------------------------------------
+RN15| Para a criação de uma turma devem ser informados os seguintes dados: nome do curso, nome do professor, turno, data de início (vide [Regras para os campos da turma](Regras-de-negócio#regras-para-os-campos-da-turma)).
+RN16| O código identificador da turma deve ser gerado pelo sistema sendo formado pelo primeiro nome do curso, mais a abreviação do turno e a data de início (dia e mês).(vide [Regras para os campos da turma](Regras-de-negócio#regras-para-os-campos-da-turma).
+RN17| Os turnos possíveis são: Matutino, Vespertino e Noturno.
+RN18| A data de término da turma deve ser gerada automaticamente a partir da data de início e da duração do curso.
+RN19| O código identificador da turma e o nome do curso não podem ser alterados, os demais dados: nome do professor, turno, data de início e data de término podem ser alterados.
+RN20| A consulta dos cursos deve poder ser feita através da pesquisa do código, da pesquisa por data e da pesquisa por curso.
+
+##### Regras para os campos da turma:
+Campo| Formato| Obrigatoriedade| Valor 
+-----------|----------------|-----------------|---------------------- 
+Código identificador|Texto|Sim| Padrão: AAA-AA dd/mm (Ex: INSTALAÇÂO-MA 11/08)
+Turno|Texto|Sim| - 
+Data de início e de término| Data | Sim | Padrão: dd/mm/aaaa
+
