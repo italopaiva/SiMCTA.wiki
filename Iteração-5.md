@@ -20,7 +20,7 @@
 [Diagramas de Sequência](Diagrama-de-Sequencia-Iteração-5)
 
 #### Casos de Uso
-[UC18 - Criar turma](UC18---Criar-turma)
+[UC18 - Abrir turma](UC18---Abrir-turma)
 
 [UC19 - Alterar turma](UC19---Alterar-turma)
 
