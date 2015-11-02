@@ -30,7 +30,6 @@
 [UC04 - Alterar Status do Curso](UC04---Alterar-Status-do-Curso)
 
 #### Fim da iteração
-
 ###### Mudanças solicitadas
 |ID|Mudança|
 |-------|--------------|
