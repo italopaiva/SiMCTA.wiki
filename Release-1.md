@@ -12,12 +12,12 @@ A primeira Release foi composta de 4 iterações:
 
 Evolução dos artefatos:
 
-[Modelos de domínio](Modelo-de-domínio-release-1)
+[Modelos de domínio](Modelos-de-domínio-release-1)
 
-[Diagramas de Classe](Diagrama-de-Classe-release-1)
+[Diagramas de Classe](Diagramas-de-Classe-release-1)
 
 [Modelos de banco de dados](Modelos-do-banco-de-dados-release-1)
 
-[Diagramas de Casos de Uso](Diagrama-de-Casos-de-Uso-release-1)
+[Diagramas de Casos de Uso](Diagramas-de-Casos-de-Uso-release-1)
 
 [Métricas](Evolução-métricas)
