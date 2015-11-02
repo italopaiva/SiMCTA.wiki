@@ -20,4 +20,6 @@ Evolução dos artefatos:
 
 [Diagramas de Casos de Uso](Diagramas-de-Casos-de-Uso-release-1)
 
+[Diagramas de Sequência](Diagrama-de-Sequencia-Iteração-4)
+
 [Métricas](Evolução-métricas)
