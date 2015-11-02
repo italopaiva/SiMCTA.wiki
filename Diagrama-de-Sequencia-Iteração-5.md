@@ -60,6 +60,10 @@
 
 ![diagrama-sequencia-uc16-fa](http://i.imgur.com/lnageHC.png)
 
+### [UC17 - Alterar Status do Professor](UC17---Alterar-Status-do-Professor)
+
+![diagrama-sequencia-uc17](http://i.imgur.com/mZibZvQ.png)
+
 ### [UC18 - Abrir turma](UC18---Abrir-turma)
 
 ![diagrama-sequencia-uc18](http://i.imgur.com/WU2PqKD.png)
