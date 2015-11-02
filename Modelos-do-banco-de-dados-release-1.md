@@ -12,4 +12,4 @@
 ##4ª Iteração
 ![DER-4ªiteração](http://i.imgur.com/F3GfQ2r.jpg)
 
-**Observações:** Para visualização dos modelos lógicos acessar as iterações. ()
+**Observações:** Para visualização dos modelos lógicos acessar as iterações. ([1ª](Iteração-1),[2ª](Iteração-2),[3ª](Iteração-3),[4ª](Iteração-4)).
