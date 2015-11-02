@@ -19,3 +19,5 @@ Evolução dos artefatos:
 [Diagramas de Classe](Diagrama-de-Classe-release-1)
 
 [Diagramas de Casos de Uso](Diagrama-de-Casos-de-Uso-release-1)
+
+[Métricas](Evolução-métricas)
