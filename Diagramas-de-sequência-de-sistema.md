@@ -15,3 +15,7 @@
 ### Professor
 
 ![teacher](http://imgur.com/rQG0cxP.png)
+
+### Turma
+
+![class](http://imgur.com/V4CM2SJ.png)
