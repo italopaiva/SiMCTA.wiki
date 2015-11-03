@@ -11,6 +11,8 @@
 
 [Modelos de banco de dados](Modelos-do-banco-de-dados-5ª-iteração)
 
+[Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso-iteração-5)
+
 [Modelo de domínio](Modelo-de-domínio-5-iteração)
 
 [Diagrama de Classe](Diagrama-de-Classe-Iteração-5)
