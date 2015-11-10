@@ -34,3 +34,14 @@
 [UC13 - Matricular aluno em novo curso](UC13---Matricular-aluno-em-novo-curso)
 
 [UC17 - Alterar Status do Professor](UC17---Alterar-Status-do-Professor)
+
+
+#### Fim da iteração
+###### Débitos
+|ID|Débito|
+|-------|--------------|
+|01|UC18|
+|02|UC20|
+|03|UC10|
+|04|UC13|
+|05|Finalização da aplicação do padrão Decorator|
