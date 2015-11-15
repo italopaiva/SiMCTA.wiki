@@ -7,6 +7,7 @@
 
 #### Artefatos Produzidos
 
+[Plano de Iteração](Plano-de-iteração-6)
 
 #### Finalizar casos de uso em débito
 [UC18 - Abrir turma](UC18---Abrir-turma)
