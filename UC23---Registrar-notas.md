@@ -1,4 +1,4 @@
-# **Especificação de Caso de Uso - Registrar notas
+# **Especificação de Caso de Uso - Registrar notas**
 ##  ***SiMCTA***
 
 ### **Versão 1.0**
