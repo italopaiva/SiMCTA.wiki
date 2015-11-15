@@ -9,6 +9,15 @@
 
 [Plano de Iteração](Plano-de-iteração-6)
 
+#### Casos de Uso
+[UC21 - Matricular alunos na turma](UC21---Abrir-turma)
+
+[UC22 - Gerar lista de chamada](UC22---Alterar-turma)
+
+[UC23 - Registrar notas](UC23---Consultar-turma)
+
+[UC24 - Registrar faltas](UC24---Registrar-faltas)
+
 #### Finalizar casos de uso em débito
 [UC18 - Abrir turma](UC18---Abrir-turma)
 
