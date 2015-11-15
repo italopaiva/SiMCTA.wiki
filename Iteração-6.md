@@ -12,9 +12,9 @@
 #### Casos de Uso
 [UC21 - Matricular alunos na turma](UC21---Abrir-turma)
 
-[UC22 - Gerar lista de chamada](UC22---Alterar-turma)
+[UC22 - Gerar lista de chamada](UC22---Gerar-lista-de-chamada)
 
-[UC23 - Registrar notas](UC23---Consultar-turma)
+[UC23 - Registrar notas](UC23---Registrar-notas)
 
 [UC24 - Registrar faltas](UC24---Registrar-faltas)
 
