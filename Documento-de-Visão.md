@@ -19,13 +19,16 @@ O objetivo deste documento é estabelecer uma visão do SiMCTA que visa solucion
 #### 2. Referências
 
 Datalógica Informática. Software Unicollege.   2015. 
-Disponível em: <http://datalogica.net/html/gestao_educational.htm> Acessado em 03 de setembro de 2015.
+Disponível em: <http://datalogica.net/html/gestao_educational.htm>.
+Acesso em 03 de setembro de 2015.
 
 iScholar - Gestão Escolar. Infinitech Soluções Web. 2015.
-Disponível em: <http://www.ischolar.com.br/sistema> Acessado em 05 e 13 de setembro de 2015.
+Disponível em: <http://www.ischolar.com.br/sistema>.
+Acesso em 05 e 13 de setembro de 2015.
 
 Mannesoft PRIME Gestão Escolar. 2015
-Disponível em: <http://www.mannesoft.com.br/?/educacional/> Acessado em 06 e 13 de setembro de 2015.
+Disponível em: <http://www.mannesoft.com.br/?/educacional/>.
+Acesso em 06 e 13 de setembro de 2015.
 
 #### 3. Posicionamento
 ##### 3.1 Descrição do Problema
