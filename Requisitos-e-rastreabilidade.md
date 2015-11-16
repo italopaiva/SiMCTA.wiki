@@ -29,7 +29,6 @@ Os requisitos estão organizados seguindo a seguinte rastreabilidade:
      * Alterar turma
      * Consultar turma
      * Matricular alunos na turma
-     * Gerar lista de chamada
 
   * **Alocação dos professores**
      * Cadastrar professor
