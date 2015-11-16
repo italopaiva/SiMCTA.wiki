@@ -2,7 +2,7 @@
 
 ##  ***SiMCTA***
    
-### **Versão 1.2**
+### **Versão 2.0**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
@@ -11,6 +11,7 @@ Data|Versão|Descrição|Autor
 03/09/2015|1.0|Inclusão do estudo de softwares concorrentes gratuitos| Edson Gomes
 07/10/2015|1.1|Refinamento do documento| Hugo Martins
 01/11/2015|1.2|Ajuste no escopo do sistema| Emilie Morais
+16/11/2015|2.0|Ajustes finais para a Release 2| Emilie Morais
 
 #### 1. Introdução
 O objetivo deste documento é estabelecer uma visão do SiMCTA que visa solucionar o problema da ineficiência na gestão de matrículas que o Centro de Treitamento Automotivo (CTA) enfrenta atualmente. Com isso, esse documento apresenta as necessidades macro do CTA, características gerais e envolvidos. 
@@ -42,7 +43,7 @@ Para|Centro de Treinamento Automotivo
 -----|------------------------------
 Que|Necessita de um acompanhamento sistematizado de seus alunos, cursos, turmas e pagamentos.
 O| SIMCTA
-Que|Vai acompanhar a matricula de seus alunos, registro de seus cursos, abertura de turmas e pagamentos das mensalidades
+Que|Vai acompanhar a matricula de seus alunos, registro de seus cursos, abertura de turmas e a situação acadêmica dos alunos
 Ao contrário de|Software Unicollege para Gestão Educacional
 Nosso produto|Vai ser um software adequado exclusivamente às necessidades do CTA, com uma personalização própria
 
@@ -65,8 +66,8 @@ Na tabela a seguir estão listados os usuários do sistema.
 
 Nome|Descrição|Responsabilidades|Envolvido que representará o usuário
 ----|---------|-----------------|-------------------------------------------------------------------
-Secretário|Usuário direto do sistema|Matricular os alunos,Criar as turmas,Acompanhar a matrícula do aluno,Solicitar certificado|Emilie Morais
-Diretor|Usuário direto do sistema|Matricular os alunos,Criar as turmas,Acompanhar a matrícula do aluno,Solicitar certificado, Atualizar informações sobre os cursos, Criar [pacotes](Documento-de-Visão#71-pacote) de cursos|Emilie Morais
+Secretário|Usuário direto do sistema|Matricular os alunos,Criar as turmas e Acompanhar a matrícula do aluno|Emilie Morais
+Diretor|Usuário direto do sistema|suário direto do sistema|Matricular os alunos,Criar as turmas e Acompanhar a matrícula do aluno, Atualizar informações sobre os cursos, Criar [pacotes](Documento-de-Visão#71-pacote) de cursos|Emilie Morais
 
 ##### 4.3 Ambiente do Usuário
 Nessa subseção estão descritas características do ambiente do usuário, como:
@@ -128,10 +129,10 @@ b. Desvantagens
 * Softwares não customizados.
 
 #### 5. Visão Geral do Produto
-O software SiMCTA auxiliará o CTA Cursos no gestão dos seus alunos, cursos, professores, turmas e pagamentos, permitindo a matrícula informatizada dos alunos nos cursos ou pacotes de cursos, expedição de certificados, criação e gerenciamento das turmas e acompanhamento dos pagamentos realizados.
+O software SiMCTA auxiliará o CTA Cursos no gestão dos seus alunos, cursos, professores e turmas  permitindo a matrícula informatizada dos alunos nos cursos ou pacotes de cursos, criação e gerenciamento das turmas e acompanhamento dos alunos matriculados.
 
 ##### 5.1 Perspectiva do Produto
-O sistema descrito neste documento implementa apenas o módulo de gestão de matrículas da CTA Cursos, responsável pelas atividades inerentes aos alunos, cursos, turmas, certificados e pagamentos. O módulo de gestão de matrícula é o primeiro módulo a ser desenvolvido para o contexto da CTA Cursos, não havendo ainda nenhum outro sistema para realizar integração.
+O sistema descrito neste documento implementa apenas o módulo de gestão de matrículas da CTA Cursos, responsável pelas atividades inerentes aos alunos, cursos, pacotes e turmas. O módulo de gestão de matrícula é o primeiro módulo a ser desenvolvido para o contexto da CTA Cursos, não havendo ainda nenhum outro sistema para realizar integração.
 Dessa forma com o SiMCTA, espera-se fornecer um software para auxiliar a empresa a melhorar seus processos de trabalho.
 
 ##### 5.2 Suposições e Dependências
@@ -149,11 +150,10 @@ O software SiMCTA conta com as seguintes funcionalidades:
 
 2. Situação acadêmica do aluno - Esta funcionalidade diz respeito ao acompanhamento da situação do aluno na escola, no que tange ao registro das notas e faltas.
 
-3. Gerenciamento das turmas - Esta funcionalidade permite a criação e manutenção das turmas de um curso, informatizando também a criação das listas de chamadas das turmas.
+3. Gerenciamento das turmas - Esta funcionalidade permite a criação e manutenção das turmas de um curso.
 
 4. Alocação dos professores - Esta funcionalidade permite o gerenciamento dos professores da organização.
 
 5. Gerenciamento dos cursos - Esta funcionalidade permite que sejam realizadas atividades de cadastro, alteração, consulta e desativação de um curso.
 
 6. Gerenciamento dos pacotes - Esta funcionalidade informatiza a criação dos pacotes de cursos oferecidos pela organização.
-
