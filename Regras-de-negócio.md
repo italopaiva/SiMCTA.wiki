@@ -99,7 +99,7 @@ Qualificação (apenas para o professor)| Texto| Sim| -
 ID| Descrição
 -----|----------------------------------------------------------------
 RN15| Para a criação de uma turma devem ser informados os seguintes dados: nome do curso, nome do professor, turno, data de início (vide [Regras para os campos da turma](Regras-de-negócio#regras-para-os-campos-da-turma)).
-RN16| O código identificador da turma deve ser gerado pelo sistema sendo formado pelo primeiro nome do curso, mais a abreviação do turno e a data de início (dia e mês).(vide [Regras para os campos da turma])(Regras-de-negócio#regras-para-os-campos-da-turma).
+RN16| O código identificador da turma deve ser gerado pelo sistema sendo formado pelo primeiro nome do curso, mais a abreviação do turno e a data de início (dia, mês e ano (2 últimos dígitos)).(vide [Regras para os campos da turma])(Regras-de-negócio#regras-para-os-campos-da-turma).
 RN17| Os turnos possíveis são: Matutino, Vespertino e Noturno.
 RN18| A data de término da turma deve ser gerada automaticamente a partir da data de início e da duração do curso.
 RN19| O código identificador da turma e o nome do curso não podem ser alterados, os demais dados, nome do professor, turno, data de início e data de término, podem ser alterados.
@@ -108,7 +108,7 @@ RN20| A consulta dos cursos deve poder ser feita através da pesquisa do código
 ##### Regras para os campos da turma:
 Campo| Formato| Obrigatoriedade| Valor 
 -----------|----------------|-----------------|---------------------- 
-Código identificador|Texto|Sim| Padrão: AAA-AA dd/mm (Ex: INSTALAÇÂO-MA 11/08)
+Código identificador|Texto|Sim| Padrão: AAA-AA dd/mm/aa (Ex: INSTALAÇÂO-MA 11/08/15)
 Turno|Texto|Sim| - 
 Data de início e de término| Data | Sim | Padrão: dd/mm/aaaa
 
