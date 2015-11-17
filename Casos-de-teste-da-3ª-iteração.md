@@ -246,3 +246,13 @@ Data|Versão|Descrição|Autor
     **Pós-condições:** O sistema deve desativar o aluno selecionado do sistema.
 
     **Dados requeridos:** Nenhum.
+
+* ### [UC13: Matricular Aluno em NOvo Curso](UC13---Matricular-aluno-em-novo-curso)
+  * #### **CT053_00:** Matricular Aluno.
+    **Descrição:** Este caso de teste tem por objetivo testar se o sistema está matriculando o aluno no novo curso.
+
+    **Pré-condições:** Os cursos desejados devem ter sido selecionados.
+
+    **Pós-condições:** O sistema deve matricular o aluno aos cursos selecionados.
+
+    **Dados requeridos:** Nenhum.
