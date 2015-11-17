@@ -136,7 +136,7 @@ Data|Versão|Descrição|Autor
     **Dados requeridos:** Nome do aluno.
 
   * #### **CT041_00:** Alterar data de nascimento do aluno.
-    **Descrição:** Esse caso de teste tem por objetivo testar se o sistema está permitindo a alteração do CPF do aluno.
+    **Descrição:** Esse caso de teste tem por objetivo testar se o sistema está permitindo a alteração da data de nascimento do aluno.
 
     **Pré-condições:** Opção de alterar aluno ter sido selecionada.
 
@@ -145,7 +145,7 @@ Data|Versão|Descrição|Autor
     **Dados requeridos:** Data de nascimento do aluno.
 
   * #### **CT042_00:** Alterar telefone do aluno.
-    **Descrição:** Esse caso de teste tem por objetivo testar se o sistema está permitindo a alteração do RG do aluno.
+    **Descrição:** Esse caso de teste tem por objetivo testar se o sistema está permitindo a alteração do telefone do aluno.
 
     **Pré-condições:** Opção de alterar aluno ter sido selecionada.
 
