@@ -154,7 +154,7 @@ Data|Versão|Descrição|Autor
     **Dados requeridos:** telefone do aluno.
 
   * #### **CT045_00:** Alterar logradouro.
-    **Descrição:** Esse caso de teste tem por objetivo testar se o sistema está permitindo a alteração do RG do aluno.
+    **Descrição:** Esse caso de teste tem por objetivo testar se o sistema está permitindo a alteração do logradouro do aluno.
 
     **Pré-condições:** Opção de alterar aluno ter sido selecionada.
 
@@ -165,7 +165,7 @@ Data|Versão|Descrição|Autor
 
 
   * #### **CT046_00:** Alterar número do logradouro do aluno.
-    **Descrição:** Esse caso de teste tem por objetivo testar se o sistema está permitindo a alteração do RG do aluno.
+    **Descrição:** Esse caso de teste tem por objetivo testar se o sistema está permitindo a alteração do número do logradouro do aluno.
 
     **Pré-condições:** Opção de alterar aluno ter sido selecionada.
 
@@ -174,7 +174,7 @@ Data|Versão|Descrição|Autor
     **Dados requeridos:** número do logradouro do aluno.
 
   * #### **CT047_00:** Alterar cidade do aluno.
-    **Descrição:** Esse caso de teste tem por objetivo testar se o sistema está permitindo a alteração do RG do aluno.
+    **Descrição:** Esse caso de teste tem por objetivo testar se o sistema está permitindo a alteração da cidade do aluno.
 
     **Pré-condições:** Opção de alterar aluno ter sido selecionada.
 
@@ -183,7 +183,7 @@ Data|Versão|Descrição|Autor
     **Dados requeridos:** cidade do aluno.
 
   * #### **CT048_00:** Alterar cep.
-    **Descrição:** Esse caso de teste tem por objetivo testar se o sistema está permitindo a alteração do RG do aluno.
+    **Descrição:** Esse caso de teste tem por objetivo testar se o sistema está permitindo a alteração do cep do aluno.
 
     **Pré-condições:** Opção de alterar aluno ter sido selecionada.
 
@@ -192,7 +192,7 @@ Data|Versão|Descrição|Autor
     **Dados requeridos:** cep.
 
   * #### **CT048_00:** Alterar nome do pai do aluno.
-    **Descrição:** Esse caso de teste tem por objetivo testar se o sistema está permitindo a alteração do RG do aluno.
+    **Descrição:** Esse caso de teste tem por objetivo testar se o sistema está permitindo a alteração do nome do pai do aluno.
 
     **Pré-condições:** Opção de alterar aluno ter sido selecionada.
 
@@ -201,7 +201,7 @@ Data|Versão|Descrição|Autor
     **Dados requeridos:** nome do pai do aluno.
 
   * #### **CT048_00:** Alterar nome da mãe do aluno.
-    **Descrição:** Esse caso de teste tem por objetivo testar se o sistema está permitindo a alteração do RG do aluno.
+    **Descrição:** Esse caso de teste tem por objetivo testar se o sistema está permitindo a alteração do nome da mãe do aluno.
 
     **Pré-condições:** Opção de alterar aluno ter sido selecionada.
 
