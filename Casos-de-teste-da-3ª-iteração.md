@@ -247,7 +247,7 @@ Data|Versão|Descrição|Autor
 
     **Dados requeridos:** Nenhum.
 
-* ### [UC13: Matricular Aluno em NOvo Curso](UC13---Matricular-aluno-em-novo-curso)
+* ### [UC13: Matricular Aluno em Novo Curso](UC13---Matricular-aluno-em-novo-curso)
   * #### **CT053_00:** Matricular Aluno.
     **Descrição:** Este caso de teste tem por objetivo testar se o sistema está matriculando o aluno no novo curso.
 
