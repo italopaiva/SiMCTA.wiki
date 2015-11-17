@@ -236,7 +236,7 @@ Data|Versão|Descrição|Autor
     **Dados requeridos:** Nenhum
 
 
-* ###[UC17: Alterar Status do Professor(UC17---Alterar-Status-do-Professor)
+* ###[UC17: Alterar Status do Professor](UC17---Alterar-Status-do-Professor)
   * #### **CT079_00:** Ativar professor.
     **Descrição:** Este caso de teste tem por objetivo testar se o sistema está ativando o professor no sistema.
 
