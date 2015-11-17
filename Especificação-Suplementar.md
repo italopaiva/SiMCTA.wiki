@@ -2,13 +2,15 @@
 
 ##  ***SiMCTA***
    
-### **Versão 1.0**
+### **Versão 1.2**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 05/09/2015|1.0|Criação do documento|Edson Gomes
-09/09/2015|1.0|Ajuste de alguns requisitos|Emilie Morais
+09/09/2015|1.1|Ajuste de alguns requisitos|Emilie Morais
+17/11/2015|1.2|Ajustes finais| Emilie Morais
+
 
 #### 1. Introdução
 Este documento é o repositório de todos os requisitos do sistema SiMCTA não documentados nos casos de uso.
@@ -63,13 +65,10 @@ Para funcionalidades que só podem ser acessadas pelo Diretor o sistema deve pro
 Os requisitos de usabilidade foram inspirados pelos princípios fundamentais de usabilidade desenvolvidos por Nielsen (ROGERS et al., 2013, apud NIELSEN, 2001, p. 48) e seus colegas.
 
 ##### 3.1              Fatores Humanos
-O usuário será capaz de ver, confortavelmente, o que está escrito nas telas do sistema em qualquer monitor de vídeo compatível com o sistema operacional Windows (desktop ou laptop), a uma distância de 40 a 55 cm entre o usuário e a tela. 
-
-O sistema será de fácil utilização, auto-explicativo e intuitivo para que um usuário comum esteja apto a usá-lo em no máximo duas semanas, e um usuário com conhecimentos avançados, em no máximo uma semana.
-
 O sistema utilizará a linguagem habitual da empresa CTA, dispondo de palavras, frases e conceitos familiares ao usuário, em vez de termos, exclusivamente, orientados ao sistema.
+
 ##### 3.2              Controle, Consistência e Padronização
-O sistema manterá o usuário informado das ações que está realizando, fornecendo um retorno adequado, dentro de no máximo 3 segundos.
+O sistema manterá o usuário informado das ações que está realizando, fornecendo um retorno adequado, dentro de no máximo 5 segundos.
 
 O sistema permitirá que o usuário saia de lugares inesperados utilizando saídas claramente identificadas.
 
@@ -81,6 +80,7 @@ O sistema manterá um padrão de palavras, mensagens e ações, para evitar que 
 O sistema estará disponível durante todo o horário de atendimento ao público, por pelo menos 11h, de 8h às 12h, de 13h às 18h e de 19h às 21h.
 	
 Em casos extremos, na ocorrência de falha crítica que inviabilize a utilização do sistema, ele deverá estar estar apto para uso em no máximo 1 dia.
+
 ##### 4.2             Recuperabilidade:
 O sistema manterá os dados inseridos no preenchimento de formulários salvos em uma memória cache para que caso ocorra um erro, os dados digitados possam ser recuperados.
 
