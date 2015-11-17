@@ -9,6 +9,18 @@
 
 [Plano de Iteração](Plano-de-iteração-6)
 
+[Modelos de banco de dados](Modelos-do-banco-de-dados-6ª-iteração)
+
+[Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso-iteração-6)
+
+[Modelo de domínio](Modelo-de-domínio-6-iteração)
+
+[Diagrama de Classe](Diagrama-de-Classe-Iteração-6)
+
+[Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso-iteração-6)
+
+[Diagramas de Sequência](Diagrama-de-Sequencia-Iteração-6)
+
 #### Casos de Uso
 [UC21 - Matricular alunos na turma](UC21---Abrir-turma)
 
