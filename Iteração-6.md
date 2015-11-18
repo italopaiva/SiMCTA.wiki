@@ -13,6 +13,8 @@
 
 [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso-iteração-6)
 
+[Casos de teste](Casos-de-teste-da-6ª-iteração)
+
 [Modelo de domínio](Modelo-de-domínio-6-iteração)
 
 [Diagrama de Classe](Diagrama-de-Classe-Iteração-6)
