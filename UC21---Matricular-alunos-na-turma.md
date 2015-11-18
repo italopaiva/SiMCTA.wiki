@@ -13,10 +13,14 @@ Data|Versão|Descrição|Autor
 
 ##### 1.1 Breve Descrição
 
+Este caso de uso permite ao Funcionário matricular alunos em uma turma para indicar em qual turma de um determinado curso o aluno está cursando.
+
 ##### 1.2 Escopo
 Sistema SiMCTA
+
 ##### 1.3 Nível
 Objetivo do usuário
+
 ##### 1.4 Ator Principal
 Funcionário: representa o Secretário e o Diretor. 
 
