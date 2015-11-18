@@ -104,6 +104,7 @@ RN17| Os turnos possíveis são: Matutino, Vespertino e Noturno.
 RN18| A data de término da turma deve ser gerada automaticamente a partir da data de início e da duração do curso.
 RN19| O código identificador da turma e o nome do curso não podem ser alterados, os demais dados, nome do professor, turno, data de início e data de término, podem ser alterados.
 RN20| A consulta dos cursos deve poder ser feita através da pesquisa do código, da pesquisa por data e da pesquisa por curso.
+RN21| Somente os alunos matriculados em um curso podem ser matriculados nas turmas daquele curso.
 
 ##### Regras para os campos da turma:
 Campo| Formato| Obrigatoriedade| Valor 
