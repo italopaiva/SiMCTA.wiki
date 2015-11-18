@@ -22,7 +22,7 @@
 [Diagramas de Sequência](Diagrama-de-Sequencia-Iteração-6)
 
 #### Casos de Uso
-[UC21 - Matricular alunos na turma](UC21---Abrir-turma)
+[UC21 - Matricular alunos na turma](UC21---Matricular-alunos-na-turma)
 
 [UC22 - Registrar notas](UC22---Registrar-notas)
 
