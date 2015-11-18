@@ -17,6 +17,8 @@
 
 [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso-iteração-4)
 
+[Casos de Teste](Casos-de-teste-da-4ª-iteração)
+
 [Diagramas de Sequência](Diagrama-de-Sequencia-Iteração-4)
 
 #### Casos de Uso
