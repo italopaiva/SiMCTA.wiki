@@ -100,7 +100,7 @@ Data|Versão|Descrição|Autor
 
     **Dados requeridos:** Campo de consulta.
 
-  * #### **CT078_00:** Consultar curso com o campo de consulta vazio
+  * #### **CT091_00:** Consultar curso com o campo de consulta vazio
     **Descrição:** Este caso de teste tem por objetivo testar se o sistema está permitindo a consulta de cursos quando o campo de consulta estiver vazio.
 
     **Pré-condições:** Opção de consulta selecionada.
