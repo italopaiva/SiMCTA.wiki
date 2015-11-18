@@ -29,12 +29,13 @@ Os novos dados da turma devem estar salvos.
 ##### 4.1 Fluxo Básico
 Ator | Sistema
 -----|----
- 1. Seleciona a opção que permite alterar uma turma| 
- | 2. Apresenta os campos da turma com os valores atuais. [\[RN15\]](Regras-de-negócio#turmas)
- 3. Altera os dados desejados. [\[RN15\] \[RN19\]](Regras-de-negócio#turmas)|
-  | 4. Valida os dados informados. [\[RN15\] \[RN17\]](Regras-de-negócio#regras-para-os-campos-da-turma)[\[FE01\]](UC19---Alterar-turma#42-fluxo-de-exce%C3%A7%C3%A3o)
- | 5. Registra os novos dados da turma. 
- | 6. Informa que os dados da turma foram alterados com sucesso.
+ | 1. Executa o comportamento do UC20 - Consultar turma.
+ 2. Seleciona a opção que permite alterar uma turma| 
+ | 3. Apresenta os campos da turma com os valores atuais. [\[RN15\]](Regras-de-negócio#turmas)
+ 4. Altera os dados desejados. [\[RN15\] \[RN19\]](Regras-de-negócio#turmas)|
+  | 5. Valida os dados informados. [\[RN15\] \[RN17\]](Regras-de-negócio#regras-para-os-campos-da-turma)[\[FE01\]](UC19---Alterar-turma#42-fluxo-de-exce%C3%A7%C3%A3o)
+ | 6. Registra os novos dados da turma. 
+ | 7. Informa que os dados da turma foram alterados com sucesso.
  
 ##### 4.2 Fluxo de Exceção
 
