@@ -15,7 +15,7 @@ Data|Versão|Descrição|Autor
 
     **Dados requeridos:** nome do professor, CPF do professor, RG do professor (número do RG, órgão emissor, unidade federativa (UF)), data de nascimento do professor, endereço do professor (logradouro, número, cidade, cep), ao menos um número de telefone, nome do mãe do professor e qualificação profissional.
 
-  * ####**CT055_00:** Cadastrar professor sem o preenchimento do campo no nome do professor.
+  * ####**CT055_00:** Cadastrar professor sem o preenchimento do campo do nome do professor.
     **Descrição:** Este caso de teste tem por objetivo testar se o sistema está permitindo o cadastro do professor com o campo do nome do professor em branco.
 
     **Pré-condições:** Campo do nome do professor em branco e os demais campos preenchidos corretamente.
