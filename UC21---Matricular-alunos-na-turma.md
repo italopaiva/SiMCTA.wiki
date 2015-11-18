@@ -1,4 +1,4 @@
-# **Especificação de Caso de Uso - Abrir turma**
+# **Especificação de Caso de Uso - Matricular alunos na turma**
 
 ##  ***SiMCTA***
 
@@ -7,9 +7,9 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-15/11/2015| 1.0 | Especificação do caso de uso | 
+15/11/2015| 1.0 | Especificação do caso de uso | Ítalo Paiva
 
-#### 1. Caso de Uso: UC21 - Abrir turma
+#### 1. Caso de Uso: UC21 - Matricular alunos na turma
 
 ##### 1.1 Breve Descrição
 
