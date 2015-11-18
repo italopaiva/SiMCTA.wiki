@@ -7,7 +7,7 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-15/11/2015| 1.0 | Especificação do caso de uso | Ítalo Paiva
+18/11/2015| 1.0 | Especificação do caso de uso | Ítalo Paiva
 
 #### 1. Caso de Uso: UC21 - Matricular alunos na turma
 
