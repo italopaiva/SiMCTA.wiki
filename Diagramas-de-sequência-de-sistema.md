@@ -19,3 +19,9 @@
 ### Turma
 
 ![class](http://imgur.com/V4CM2SJ.png)
+
+![class](http://imgur.com/Im9LucU.png)
+
+### Certificado
+
+![certificate](http://imgur.com/pD8j9Gp.png)
