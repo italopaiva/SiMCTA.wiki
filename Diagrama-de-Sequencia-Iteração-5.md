@@ -67,3 +67,7 @@
 ### [UC18 - Abrir turma](UC18---Abrir-turma)
 
 ![diagrama-sequencia-uc18](http://i.imgur.com/WU2PqKD.png)
+
+### [UC19 - Alterar turma](UC19---Alterar-turma)
+
+![diagrama-sequencia-uc19](http://i.imgur.com/XDoP4NN.png)
