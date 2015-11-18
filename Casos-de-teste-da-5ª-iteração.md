@@ -63,7 +63,7 @@ Data|Versão|Descrição|Autor
 
     **Dados requeridos:** Nome do curso.
 
-   * #### **CT087_00:** Alterar nome do professor que vai ministrar o curso.
+  * #### **CT087_00:** Alterar nome do professor que vai ministrar o curso.
     **Descrição:** Esse caso de teste tem por objetivo testar se o sistema está permitindo a alteração do nome do professor que vai ministrar o curso.
 
     **Pré-condições:** Opção de alterar curso ter sido selecionada.
@@ -72,7 +72,7 @@ Data|Versão|Descrição|Autor
 
     **Dados requeridos:** Nome do professor.
 
-   * #### **CT088_00:** Alterar turno do curso.
+  * #### **CT088_00:** Alterar turno do curso.
     **Descrição:** Esse caso de teste tem por objetivo testar se o sistema está permitindo a alteração do turno do curso.
 
     **Pré-condições:** Opção de alterar curso ter sido selecionada.
@@ -81,7 +81,7 @@ Data|Versão|Descrição|Autor
 
     **Dados requeridos:** Turno.
 
-   * #### **CT089_00:** Alterar data de início do curso.
+  * #### **CT089_00:** Alterar data de início do curso.
     **Descrição:** Esse caso de teste tem por objetivo testar se o sistema está permitindo a alteração da data de início do curso.
 
     **Pré-condições:** Opção de alterar curso ter sido selecionada.
