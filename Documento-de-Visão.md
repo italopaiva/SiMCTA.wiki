@@ -151,12 +151,10 @@ O software SiMCTA conta com as seguintes funcionalidades:
 
 1. Gerenciamento dos alunos - Esta funcionalidade permite que sejam realizadas atividades de cadastramento de alunos da escola, matrícula dos alunos nos cursos, pacotes e respectivas turmas, bem como acompanhar o registro dos pagamentos realizados.
 
-2. Situação acadêmica do aluno - Esta funcionalidade diz respeito ao acompanhamento da situação do aluno na escola, no que tange ao registro das notas e faltas.
+2. Gerenciamento das turmas - Esta funcionalidade permite a criação e manutenção das turmas de um curso.
 
-3. Gerenciamento das turmas - Esta funcionalidade permite a criação e manutenção das turmas de um curso.
+3. Alocação dos professores - Esta funcionalidade permite o gerenciamento dos professores da organização.
 
-4. Alocação dos professores - Esta funcionalidade permite o gerenciamento dos professores da organização.
+4. Gerenciamento dos cursos - Esta funcionalidade permite que sejam realizadas atividades de cadastro, alteração, consulta e desativação de um curso.
 
-5. Gerenciamento dos cursos - Esta funcionalidade permite que sejam realizadas atividades de cadastro, alteração, consulta e desativação de um curso.
-
-6. Gerenciamento dos pacotes - Esta funcionalidade informatiza a criação dos pacotes de cursos oferecidos pela organização.
+5. Gerenciamento dos pacotes - Esta funcionalidade informatiza a criação dos pacotes de cursos oferecidos pela organização.
