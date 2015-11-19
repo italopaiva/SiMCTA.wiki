@@ -106,10 +106,24 @@ RN19| O código identificador da turma e o nome do curso não podem ser alterado
 RN20| A consulta dos cursos deve poder ser feita através da pesquisa do código, da pesquisa por data e da pesquisa por curso.
 RN21| Somente os alunos matriculados em um curso podem ser matriculados nas turmas daquele curso.
 
+### Situação acadêmica do aluno
+RN22| Os campos de situação acadêmica são: número de faltas, nota, situação.
+RN23| O número de faltas não pode ultrapassar o número de dias de duração da turma.
+RN24| As notas devem ser registradas no formato descrito nas (vide [Regras para os campos da situação acadêmica](Regras-de-negócio#regras-para-os-campos-da-turma)).
+RN25| A situação pode ser APROVADO ou REPROVADO devendo ser registrada automaticamente a partir das faltas e da nota. As faltas devem ser inferior a 25% do total de dias de duração e a nota deve ser maior ou igual a 5.
+   
+
 ##### Regras para os campos da turma:
 Campo| Formato| Obrigatoriedade| Valor 
 -----------|----------------|-----------------|---------------------- 
 Código identificador|Texto|Sim| Padrão: AAA-AA dd/mm/aa (Ex: INSTALAÇÂO-MA 11/08/15)
 Turno|Texto|Sim| - 
 Data de início e de término| Data | Sim | Padrão: dd/mm/aaaa
+
+##### Regras para os campos da situação acadêmica:
+Campo| Formato| Obrigatoriedade| Valor 
+-----------|----------------|-----------------|---------------------- 
+Número de faltas|Número|Sim| Padrão: 00
+Nota|Número|Sim| Padrão 00,0 
+Situação| Texto | Sim | Padrão: AAAAAA (Ex: APROVADO)
 
