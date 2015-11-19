@@ -40,9 +40,11 @@ Ator | Sistema
  | 2. Apresenta os dados da turma.
 3. Seleciona a opção que permite fechar a turma. | 
  | 4. Apresenta os alunos ativos daquela turma.
-5. Registra as notas e faltas de cada aluno. |
-6. Confirma o fechamento da turma. | 
- | 7. Informa que a turma foi fechada com sucesso.
+5. Preenche os dados de situação acadêmica. [\[RN22\]\[RN23\]\[RN24\]\[RN25\]](Regras-de-negócio#situa%C3%A7%C3%A3o-acad%C3%AAmica-do-aluno)|
+| 6. Valida os dados dos alunos.[\[RN22\]\[RN23\]\[RN24\]\[RN25\]](Regras-de-negócio#situa%C3%A7%C3%A3o-acad%C3%AAmica-do-aluno)
+| 7. Gera a situação dos alunos. [\[RN26\]](Regras-de-negócio#situa%C3%A7%C3%A3o-acad%C3%AAmica-do-aluno)
+8. Confirma o fechamento da turma. | 
+ | 9. Informa que a turma foi fechada com sucesso.
 
 ##### 4.2 Fluxo de Exceção
 
