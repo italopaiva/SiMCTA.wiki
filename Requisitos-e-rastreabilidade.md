@@ -18,10 +18,6 @@ Os requisitos estão organizados seguindo a seguinte rastreabilidade:
      * Alterar Status do aluno
      * Matricular aluno em novo curso
 
-  * **Situação acadêmica do aluno**
-     * Registrar notas
-     * Registrar faltas
-
 2. *Controlar as turmas*
 
   * **Gerenciamento das turmas**
@@ -29,6 +25,7 @@ Os requisitos estão organizados seguindo a seguinte rastreabilidade:
      * Alterar turma
      * Consultar turma
      * Matricular alunos na turma
+     * Fechar turma
 
   * **Alocação dos professores**
      * Cadastrar professor
