@@ -13,7 +13,7 @@ Data|Versão|Descrição|Autor
 
 ##### 1.1 Breve Descrição
 
-Este caso de uso permite ao Funcionário fechar uma turma para indicar que a turma foi encerrada e para registrar as notas e faltas dos alunos.
+Este caso de uso permite ao Funcionário fechar uma turma para indicar que a turma foi encerrada e para registrar a situação acadêmica dos alunos da turma.
 
 ##### 1.2 Escopo
 Sistema SiMCTA
@@ -41,7 +41,7 @@ Ator | Sistema
 3. Seleciona a opção que permite fechar a turma. | 
  | 4. Apresenta os alunos ativos daquela turma.
 5. Preenche os dados de situação acadêmica. [\[RN22\]\[RN23\]\[RN24\]\[RN25\]](Regras-de-negócio#situa%C3%A7%C3%A3o-acad%C3%AAmica-do-aluno)|
-| 6. Valida os dados dos alunos.[\[RN22\]\[RN23\]\[RN24\]\[RN25\]](Regras-de-negócio#situa%C3%A7%C3%A3o-acad%C3%AAmica-do-aluno)
+| 6. Valida os dados dos alunos.[\[RN22\]\[RN23\]\[RN24\]\[RN25\]](Regras-de-negócio#situa%C3%A7%C3%A3o-acad%C3%AAmica-do-aluno) [\[FE01\]](UC22---Fechar-turma#42-fluxo-de-exce%C3%A7%C3%A3o)
 | 7. Gera a situação dos alunos. [\[RN26\]](Regras-de-negócio#situa%C3%A7%C3%A3o-acad%C3%AAmica-do-aluno)
 8. Confirma o fechamento da turma. | 
  | 9. Informa que a turma foi fechada com sucesso.
