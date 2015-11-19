@@ -2,7 +2,7 @@
 
 ##  ***SiMCTA***
    
-### **Versão 1.5**
+### **Versão 1.6**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
@@ -11,6 +11,7 @@ Data|Versão|Descrição|Autor
 07/10/2015|1.3|Adição das regras de negócio de alunos|Ítalo Paiva
 22/10/2015|1.4|Adição das regras de negócio de professores|Emilie Morais
 01/11/2015|1.5|Adição das regras de negócio das turmas|Emilie Morais
+19/11/2015|1.6|Adição das regras de negócio para a situação acadêmica|Emilie Morais
 
 #### 1.                  Introdução
 
