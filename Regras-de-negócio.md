@@ -107,7 +107,7 @@ RN19| O código identificador da turma e o nome do curso não podem ser alterado
 RN20| A consulta dos cursos deve poder ser feita através da pesquisa do código, da pesquisa por data e da pesquisa por curso.
 RN21| Somente os alunos matriculados em um curso podem ser matriculados nas turmas daquele curso.
 
-### Situação acadêmica do aluno
+##### Situação acadêmica do aluno
 ID| Descrição
 -----|----------------------------------------------------------------
 RN22| Os campos de situação acadêmica são: número de faltas, nota, situação.
