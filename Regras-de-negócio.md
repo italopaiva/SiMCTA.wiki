@@ -112,7 +112,8 @@ ID| Descrição
 RN22| Os campos de situação acadêmica são: número de faltas, nota, situação.
 RN23| O número de faltas não pode ultrapassar o número de dias de duração da turma.
 RN24| As notas devem ser registradas no formato descrito nas (vide [Regras para os campos da situação acadêmica](Regras-de-negócio#regras-para-os-campos-da-situa%C3%A7%C3%A3o-acad%C3%AAmicaa)).
-RN25| A situação pode ser APROVADO ou REPROVADO devendo ser registrada automaticamente a partir das faltas e da nota. As faltas devem ser inferior a 25% do total de dias de duração e a nota deve ser maior ou igual a 5.
+RN25| A situação pode ser APROVADO ou REPROVADO devendo ser registrada automaticamente a partir das faltas e da nota.
+RN26| Para a situação ser APROVADO o aluno deve possuir um número de faltas inferior a 25% do total de dias de duração da turma e a nota deve ser maior ou igual a 5.
    
 
 ##### Regras para os campos da turma:
