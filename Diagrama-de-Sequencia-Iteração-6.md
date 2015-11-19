@@ -75,3 +75,7 @@
 ### [UC21 - Matricular alunos na turma](UC21---Matricular-alunos-na-turma)
 
 ![diagrama-sequencia-uc21](http://i.imgur.com/if317y0.png)
+
+### [UC22 - Fechar turma](UC22---Fechar-turma)
+
+![diagrama-sequencia-uc22](http://imgur.com/BevdUdr.png)
