@@ -48,4 +48,4 @@ Ator | Sistema
 
 ##### 4.2 Fluxo de Exceção
 
-**FE01**: No passo 4 do fluxo principal o sistema busca e apresenta os alunos do curso da turma que estão ativos. Caso não houver nenhum aluno ativo para aquele curso, o sistema apresenta uma mensagem informando o ocorrido e volta para o passo 2 do fluxo principal.
+**FE01**: No passo 6 do fluxo principal o sistema valida os dados de acordo com as regras de negócio especificadas no passo, caso os dados apresentem erros o sistema apresenta uma mensagem informando o ocorrido e volta para o passo 5 do fluxo principal.
