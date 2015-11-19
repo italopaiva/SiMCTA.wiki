@@ -107,6 +107,8 @@ RN20| A consulta dos cursos deve poder ser feita através da pesquisa do código
 RN21| Somente os alunos matriculados em um curso podem ser matriculados nas turmas daquele curso.
 
 ### Situação acadêmica do aluno
+ID| Descrição
+-----|----------------------------------------------------------------
 RN22| Os campos de situação acadêmica são: número de faltas, nota, situação.
 RN23| O número de faltas não pode ultrapassar o número de dias de duração da turma.
 RN24| As notas devem ser registradas no formato descrito nas (vide [Regras para os campos da situação acadêmica](Regras-de-negócio#regras-para-os-campos-da-turma)).
@@ -126,4 +128,3 @@ Campo| Formato| Obrigatoriedade| Valor
 Número de faltas|Número|Sim| Padrão: 00
 Nota|Número|Sim| Padrão 00,0 
 Situação| Texto | Sim | Padrão: AAAAAA (Ex: APROVADO)
-
