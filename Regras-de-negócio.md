@@ -115,6 +115,7 @@ RN23| O número de faltas não pode ultrapassar o número de dias de duração d
 RN24| As notas devem ser registradas no formato descrito nas (vide [Regras para os campos da situação acadêmica](Regras-de-negócio#regras-para-os-campos-da-situa%C3%A7%C3%A3o-acad%C3%AAmicaa)).
 RN25| A situação pode ser APROVADO ou REPROVADO devendo ser registrada automaticamente a partir das faltas e da nota.
 RN26| Para a situação ser APROVADO o aluno deve possuir um número de faltas inferior a 25% do total de dias de duração da turma e a nota deve ser maior ou igual a 5.
+RN27| Caso o usuário esteja fechando a turma antes da data de fim informá-lo na confirmação.
    
 
 ##### Regras para os campos da turma:
