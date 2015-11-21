@@ -52,9 +52,9 @@ Os casos de uso relevantes para a arquitetura são:
 
 [UC01-Cadastrar curso](UC01---Cadastrar-curso)
 
-[UC05 Cadastrar pacote](UC05---Cadastrar-pacote)
+[UC05-Cadastrar pacote](UC05---Cadastrar-pacote)
 
-[UC09 Matricular aluno](UC09---Matricular-aluno)
+[UC09-Matricular aluno](UC09---Matricular-aluno)
 
 [UC18-Abrir turma](UC18---Abrir-turma)
 
