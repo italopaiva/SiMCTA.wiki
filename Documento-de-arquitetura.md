@@ -84,11 +84,13 @@ A camada _Model_ contém as classes que representam o domínio da aplicação, c
 
 A camada de _DAO_ contém as classes de comunicação com o banco de dados para a persistência e recuperação dos dados. As classes desta camada podem se comunicar com as classes da camada _Controller_, devolvendo status de operações ou resultados de consultas, e com as classes da camada _Model_ para criar os objetos que serão retornados em consultas.
 
+O pacote _Datatype_ contém classes que representam tipos de dados genéricos que são utilizados pelas outras classes, principalmente na camada _Model_. Pode ser considerado uma camada inferior à _Model_, com classes reutilizáveis.
+
 ##### 5.2               Visão Geral
 
 A imagem abaixo exemplifica as comunicações entre as camadas elucidadas acima.
 
-![diagrama-pacotes](http://i.imgur.com/up5ROxT.png)
+![diagrama-pacotes](http://i.imgur.com/UOho10S.png)
 
 #### 6.                  Visão de Implementação
 
