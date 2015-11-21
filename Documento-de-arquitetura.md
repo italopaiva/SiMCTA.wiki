@@ -12,7 +12,7 @@ Data|Versão|Descrição|Autor
 26/09/2015|1.5|Atualização da definição da arquitetura e diagramas de classes| Ítalo Paiva
 21/11/2015|2.0|Atualização do documento | Ítalo Paiva
 21/11/2015|2.0|Ajustes no textos do documento e na seção de casos de uso| Emilie Morais
-
+21/11/2015|2.0|Atualização da seção da Visão Lógica | Ítalo Paiva
 
 #### 1.                  Introdução
 Esse documento apresenta uma visão acerca da arquitetura de software utilizada para o desenvolvimento do SiMCTA.
@@ -106,8 +106,7 @@ Na visão geral do pacote está representada uma classe genérica criada para o 
 ![Diagrama-model-geral-4-iteracao](http://i.imgur.com/cW9bFPw.png)
 
 ###### Pacote Model - Específico
-Na visão específica do pacote está representado o diagrama de classes do sistema. Nesse diagrama
-vale destacar o uso do padrões de projeto: **_Invenção Pura_**, **_Indirection_**, **_Composite_** e  **_Strategy_**,
+Na visão específica do pacote está representado o diagrama de classes do sistema. Nesta camada foi utilizada uma **__Indireção__** com a **_Invenção Pura_** das classes _Service_ e _ServiceItem_, que não faziam parte do domínio mas foram criadas para aliviar outras classes e facilitar a implementação. Foram utilizados os padrões **_Composite_** para representar a relação Todo-Parte entre Pacote e cursos, e **_Strategy_** para definir as diferentes estratégias para se calcular a duração de um pacote e de um curso.
 
 ![Diagrama-de-Model-Iteração-6](http://imgur.com/A0AVgj2.png)
 
