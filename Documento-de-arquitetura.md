@@ -1,7 +1,8 @@
+
 # **Documento de Arquitetura de Software**
 
 ##  ***SiMCTA***
-   
+
 ### **Versão 2.0**
 
 ### Histórico da Revisão
@@ -18,7 +19,7 @@ Esse documento apresenta uma visão acerca da arquitetura de software utilizada 
 A finalidade do documento de arquitetura é apresentar uma visão acerca da arquitetura a ser utilizada de modo a estabelecer um padrão de projeto e possibilitar uma melhor modularização e manutenabilidade para o SiMCTA.
 ##### 1.2               Escopo
 Esse documento trata de elementos arquiteturais e leva em consideração as especificações do casos de uso e o diagrama de classes.
-	
+
 ##### 1.3               Referências
 [Casos de Uso](Iteração-1#casos-de-uso)
 
@@ -31,14 +32,14 @@ Nesse documento é apresentada a representação da arquitetura, suas metas e re
 #### 2.                  Representação da Arquitetura
 
 
-Para o SiMCTA a arquitetura proposta é a de quatro camadas, sendo: _Model, View, Controller_ e _DAO_. 
+Para o SiMCTA é proposta uma arquitetura de quatro camadas, sendo elas: _Model, View, Controller_ e _DAO_.
 
 A camada _Model_ é responsável por estabelecer o domínio da aplicação na solução proposta, contendo as regras de negócio inerentes ao contexto. Ela se comunica diretamente apenas com as camadas _Controller_ e _DAO_.
 
 A camada _Controller_ é responsável por processar as informações provenientes da _View_, ou seja, solicitadas pelo usuário, controlando o fluxo da aplicação e utilizando ou alterando dados da _Model_. Essa camada também estabelece comunicação com o banco de dados por intermédio da camada _DAO_.
 
 Dessa forma, a camada _DAO_ (Data Access Object) é responsável por comunicar diretamente com o banco de dados. Na imagem abaixo pode ser vista a estrutura de comunicação estabelecida entre as camadas.
- 
+
 ![arquitetura](http://i.imgur.com/hJJkSJH.png)
 
 #### 3.                  Metas e Restrições de Arquitetura
@@ -48,7 +49,7 @@ A arquitetura escolhida permite ao sistema uma maior modularização, facilitand
 O sistema deve ser implementado utilizando a linguagem Java e o banco de dados MySQL.
 
 #### 4.                  Visão de Casos de Uso
-Os casos de uso selecionados para a definição da arquitetura foram os casos de uso alocados para a 
+Os casos de uso selecionados para a definição da arquitetura foram os casos de uso alocados para a
 [1ª iteração](Iteração-1) e [2ª iteração](Iteração-2) do projeto.
 
 ID|Caso de Uso
@@ -68,12 +69,22 @@ Os [diagramas de sequência](Diagramas-de-sequência-para-a-iteração-1) dos ca
 
 #### 5.                  Visão Lógica
 
-O usuário estabelece comunicação com a _View_ na qual requisita algum tipo de ação do sistema, assim a _View_ solicita para a _Controller_ a ação requerida. A _Controller_ processa as informações 
-através da comunicação com a _Model_ e com a _DAO_ e retorna o resultado para a _View_ apresentando para o usuário.
+O usuário estabelece comunicação com a _View_, a qual requisita algum tipo de ação do sistema, assim a _View_ solicita para a _Controller_ a ação requerida. A _Controller_ processa as informações
+através da comunicação com a _Model_ e com a _DAO_, esta que se comunica com o banco de dados, e retorna o resultado para a _View_ apresentando para o usuário.
+
+A camada _View_ deve conter apenas as classes responsáveis pelos componentes gráficos e visuais de interação com o usuário. As classes desta camada só se comunicam com as classes da camada _Controller_, enviando requisições, e com as classes do pacote _Datatype_ para a criação de tipos de dados simples.
+
+A camada _Controller_ contém as classes responsáveis por receber as requisições das classes da _View_ e para se comunicar com as classes das camadas _Model_ e _DAO_. Esta camada pode se comunicar com todas as classes das outras camadas, de modo estabelecer o fluxo da aplicação.
+
+A camada _Model_ contém as classes que representam o domínio da aplicação, contendo as regras de negócio implementadas. As classes desta camada podem se comunicar com as classes da camada _Controller_ e com as classes do pacote _Datatype_ para a criação de tipos de dados que serão incorporados nos modelos.
+
+A camada de _DAO_ contém as classes de comunicação com o banco de dados para a persistência e recuperação dos dados. As classes desta camada podem se comunicar com as classes da camada _Controller_, devolvendo status de operações ou resultados de consultas, e com as classes da camada _Model_ para criar os objetos que serão retornados em consultas.
 
 ##### 5.1               Visão Geral
-Para a arquitetura definida os pacotes devem ser estruturados conforme a imagem abaixo.
-![Imgur](http://i.imgur.com/up5ROxT.png)
+
+A imagem abaixo exemplifica as comunicações entre as camadas elucidadas acima.
+
+![diagrama-pacotes](http://i.imgur.com/up5ROxT.png)
 
 #### 6.                  Visão de Implementação
 
