@@ -89,7 +89,7 @@ Na visão geral do pacote está representada uma classe genérica criada para o 
 
 ###### Pacote Model - Específico
 Na visão específica do pacote está representado o diagrama de classes do sistema. Nesse diagrama
-vale destacar o uso do padrões de projeto: **_Composite_**, **_Invenção Pura_**, **_Strategy_**,
+vale destacar o uso do padrões de projeto: **_Invenção Pura_**, **_Indirection_**, **_Composite_** e  **_Strategy_**,
 
 ![Diagrama-de-Model-Iteração-6](http://imgur.com/A0AVgj2.png)
 
