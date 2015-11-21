@@ -11,7 +11,7 @@ Data|Versão|Descrição|Autor
 06/09/2015|1.0|Criação do documento|Emilie Morais
 26/09/2015|1.5|Atualização da definição da arquitetura e diagramas de classes| Ítalo Paiva
 21/11/2015|2.0|Atualização do documento | Ítalo Paiva
-21/11/2015|2.1|Ajustes no textos do documento e na seção de casos de uso| Emilie Morais
+21/11/2015|2.0|Ajustes no textos do documento e na seção de casos de uso| Emilie Morais
 
 
 #### 1.                  Introdução
@@ -115,7 +115,9 @@ vale destacar o uso do padrões de projeto: **_Invenção Pura_**, **_Indirectio
 
 Na visão do pacote de _DAO_ podem ser vistas as classes pertencentes ao pacote responsáveis pela persistência no banco e as classes responsáveis por realizar a conexão com o banco.
 
-![Imgur](http://i.imgur.com/QO3Orx2.png)
+Nesta camada foi utilizada **Invenção Pura** da classe abstrata _DAO_ para definir métodos comuns às classes de persistência de cada entidade, uma **Indireção** junto com o padrão criacional **Singleton** com a criação da classe _FactoryConnection_ para intermediar a conexão com o banco de dados.
+
+![classes-dao](http://i.imgur.com/61C5Kl9.png)
 
 ###### 6.3 _View_
 
