@@ -88,10 +88,14 @@ Na visão geral do pacote está representada uma classe genérica criada para o 
 ![Diagrama-model-geral-4-iteracao](http://i.imgur.com/cW9bFPw.png)
 
 ###### Pacote Model - Específico
-Na visão específica do pacote está representado o diagrama de classes do sistema.
+Na visão específica do pacote está representado o diagrama de classes do sistema. Nesse diagrama
+vale destacar o uso do padrões de projeto: **_Composite_**, **_Invenção Pura_**, **_Strategy_**,
+
 ![Diagrama-de-Model-Iteração-6](http://imgur.com/A0AVgj2.png)
 
 ###### 6.2 _DAO_
+
+Na visão do pacote de _DAO_ podem ser vistas as classes pertencentes ao pacote responsáveis pela persistência no banco e as classes responsáveis por realizar a conexão com o banco.
 
 ![Imgur](http://i.imgur.com/QO3Orx2.png)
 
