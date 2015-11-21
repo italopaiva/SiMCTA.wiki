@@ -121,7 +121,7 @@ Nesta camada foi utilizada **Invenção Pura** da classe abstrata _DAO_ para def
 
 ###### 6.3 _View_
 
-A modelagem das classes da camada de View destacam o uso dos Padrões de Projeto **_Decorator_** e **_Template_** **_Method_**.
+A modelagem das classes da camada de View destacam o uso dos Padrões de Projeto **_Decorator_** para decorar os formulários de CRUD das diversas classes com as respectivas operações e **_Template_** **_Method_** para definir a ordem de criação dos elementos na tela.
 
 ![Diagrama-de-View-Iteração-4](http://i.imgur.com/6NBeU5v.png)
 
