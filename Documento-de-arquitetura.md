@@ -11,6 +11,7 @@ Data|Versão|Descrição|Autor
 06/09/2015|1.0|Criação do documento|Emilie Morais
 26/09/2015|1.5|Atualização da definição da arquitetura e diagramas de classes| Ítalo Paiva
 21/11/2015|2.0|Atualização do documento | Ítalo Paiva
+21/11/2015|2.1|Ajustes no textos do documento e na seção de casos de uso| Emilie Morais
 
 
 #### 1.                  Introdução
@@ -21,9 +22,9 @@ A finalidade do documento de arquitetura é apresentar uma visão acerca da arqu
 Esse documento trata de elementos arquiteturais e leva em consideração as especificações do casos de uso e o diagrama de classes.
 
 ##### 1.3               Referências
-[Casos de Uso](Iteração-1#casos-de-uso)
+[Casos de Uso](Requisitos-e-rastreabilidade)
 
-[Diagrama de Classes](Diagrama-de-Classes-1)
+[Diagrama de Classes](Diagrama-de-Classe-Iteração-6)
 
 ##### 1.4               Visão Geral
 
@@ -31,14 +32,15 @@ Nesse documento é apresentada a representação da arquitetura, suas metas e re
 
 #### 2.                  Representação da Arquitetura
 
-
 Para o SiMCTA é proposta uma arquitetura de quatro camadas, sendo elas: _Model, View, Controller_ e _DAO_.
 
 A camada _Model_ é responsável por estabelecer o domínio da aplicação na solução proposta, contendo as regras de negócio inerentes ao contexto. Ela se comunica diretamente apenas com as camadas _Controller_ e _DAO_.
 
-A camada _Controller_ é responsável por processar as informações provenientes da _View_, ou seja, solicitadas pelo usuário, controlando o fluxo da aplicação e utilizando ou alterando dados da _Model_. Essa camada também estabelece comunicação com o banco de dados por intermédio da camada _DAO_.
+A camada _Controller_ é responsável por processar as informações provenientes da _View_, ou seja, informações solicitadas pelo usuário, controlando o fluxo da aplicação e utilizando ou alterando dados da _Model_. Essa camada também estabelece comunicação com o banco de dados por intermédio da camada _DAO_.
 
-Dessa forma, a camada _DAO_ (Data Access Object) é responsável por comunicar diretamente com o banco de dados. Na imagem abaixo pode ser vista a estrutura de comunicação estabelecida entre as camadas.
+Dessa forma, a camada _DAO (Data Access Object)_ é responsável por realizar a persistência no banco de dados.
+
+Na imagem abaixo pode ser vista a estrutura de comunicação estabelecida entre as camadas.
 
 ![arquitetura](http://i.imgur.com/hJJkSJH.png)
 
@@ -49,23 +51,23 @@ A arquitetura escolhida permite ao sistema uma maior modularização, facilitand
 O sistema deve ser implementado utilizando a linguagem Java e o banco de dados MySQL.
 
 #### 4.                  Visão de Casos de Uso
-Os casos de uso selecionados para a definição da arquitetura foram os casos de uso alocados para a
-[1ª iteração](Iteração-1) e [2ª iteração](Iteração-2) do projeto.
 
-ID|Caso de Uso
----|---------------------
-UC01| Cadastrar Curso
-UC02| Alterar Curso
-UC03| Consultar Curso
-UC04| Alterar Status do Curso
-UC05| Cadastrar pacote
-UC06| Alterar pacote
-UC07| Consultar pacote
-UC08| Alterar Status do Pacote
+Os casos de uso relevantes para a arquitetura são:
 
+[UC01-Cadastrar curso](UC01---Cadastrar-curso)
+
+[UC05-Cadastrar pacote](UC05---Cadastrar-pacote)
+
+[UC09-Matricular aluno](UC09---Matricular-aluno)
+
+[UC18-Abrir turma](UC18---Abrir-turma)
+
+[UC21-Matricular aluno na turma](UC21---Matricular-alunos-na-turma)
+
+![diagrama-caso-uso-arquitetura](http://i.imgur.com/QV1TCea.png)
 
 ##### 4.1               Realizações de Casos de Uso
-Os [diagramas de sequência](Diagramas-de-sequência-para-a-iteração-1) dos casos de uso permitem a visualização do comportamento da comunicação entre as camadas.
+Os [diagramas de sequência](Diagramas-de-sequência-para-a-iteração-6) dos casos de uso permitem a visualização do comportamento da comunicação entre as camadas.
 
 #### 5.                  Visão Lógica
 
@@ -88,15 +90,26 @@ A imagem abaixo exemplifica as comunicações entre as camadas elucidadas acima.
 
 #### 6.                  Visão de Implementação
 
+A visão de implementação está dividida em pacotes de acordo com as camadas estabelecidas.
+
 ###### 6.1 _Model_
 
+Na camada de _Model_ foram diagramadas duas visões, uma visão geral apresentando apenas os nomes das classes que compõem a camada e uma visão específica sendo representada pelo diagrama de classes.
+
 ###### Pacote Model - Geral
+Na visão geral do pacote está representada uma classe genérica criada para o pacote, onde todas as classes pertencentes a essa camada são subclasse dessa classe.
+
 ![Diagrama-model-geral-4-iteracao](http://i.imgur.com/cW9bFPw.png)
 
 ###### Pacote Model - Específico
+Na visão específica do pacote está representado o diagrama de classes do sistema. Nesse diagrama
+vale destacar o uso do padrões de projeto: **_Invenção Pura_**, **_Indirection_**, **_Composite_** e  **_Strategy_**,
+
 ![Diagrama-de-Model-Iteração-6](http://imgur.com/A0AVgj2.png)
 
 ###### 6.2 _DAO_
+
+Na visão do pacote de _DAO_ podem ser vistas as classes pertencentes ao pacote responsáveis pela persistência no banco e as classes responsáveis por realizar a conexão com o banco.
 
 ![Imgur](http://i.imgur.com/QO3Orx2.png)
 
@@ -114,10 +127,15 @@ A modelagem seguinte apresenta uma solução utilizando uma indireção aplicada
 
 #### 7.    Visão de dados
 
-### Modelo conceitual
+Na visão de dados são apresentados os dois modelos que representam as entidades e relacionamentos no banco de dados.
+
+##### Modelo conceitual
+
+No modelo conceitual é apresentado o Diagrama Entidade-Relacionamento.
 
 ![der-6](http://imgur.com/mrvwQB1.png)
 
-### Modelo lógico
+##### Modelo lógico
 
+No modelo lógico é apresentado o diagrama de esquema do banco de dados.
 ![de-6](http://imgur.com/zqt51j4.png)
