@@ -2,13 +2,14 @@
 
 ##  ***SiMCTA***
    
-### **Versão 1.1**
+### **Versão 2.0**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 06/09/2015|1.0|Criação do documento|Emilie Morais
-26/09/2015|1.1|Atualização da definição da arquitetura e diagramas de classes| Ítalo Paiva
+26/09/2015|1.5|Atualização da definição da arquitetura e diagramas de classes| Ítalo Paiva
+21/11/2015|2.0|Atualização do documento | Ítalo Paiva
 
 
 #### 1.                  Introdução
@@ -25,16 +26,16 @@ Esse documento trata de elementos arquiteturais e leva em consideração as espe
 
 ##### 1.4               Visão Geral
 
-Nesse documento é apresentada a representação da arquitetura, suas metas e restrições, as diferentes visões, como: caso de uso, lógica, de processos, de implantação, de implementação e de dados.
+Nesse documento é apresentada a representação da arquitetura, suas metas e restrições, as diferentes visões, como: caso de uso, lógica, de implantação, de implementação e de dados.
 
 #### 2.                  Representação da Arquitetura
 
 
 Para o SiMCTA a arquitetura proposta é a de quatro camadas, sendo: _Model, View, Controller_ e _DAO_. 
 
-A camada _Model_ é responsável por estabelecer o modelo que representa a classe, dessa forma, contém seus atributos. Ela se comunica diretamente apenas com as camadas _Controller_ e _DAO_.
+A camada _Model_ é responsável por estabelecer o domínio da aplicação na solução proposta, contendo as regras de negócio inerentes ao contexto. Ela se comunica diretamente apenas com as camadas _Controller_ e _DAO_.
 
-A camada _Controller_ é responsável por processar as informações provenientes da _View_, ou seja, solicitadas pelo usuário, utilizando ou alterando dados da _Model_. Essa camada também estabelece comunicação com o banco de dados por intermédio da camada _DAO_.
+A camada _Controller_ é responsável por processar as informações provenientes da _View_, ou seja, solicitadas pelo usuário, controlando o fluxo da aplicação e utilizando ou alterando dados da _Model_. Essa camada também estabelece comunicação com o banco de dados por intermédio da camada _DAO_.
 
 Dessa forma, a camada _DAO_ (Data Access Object) é responsável por comunicar diretamente com o banco de dados. Na imagem abaixo pode ser vista a estrutura de comunicação estabelecida entre as camadas.
  
@@ -72,21 +73,40 @@ através da comunicação com a _Model_ e com a _DAO_ e retorna o resultado para
 
 ##### 5.1               Visão Geral
 Para a arquitetura definida os pacotes devem ser estruturados conforme a imagem abaixo.
-![Imgur](http://i.imgur.com/2Gj4bGs.png)
+![Imgur](http://i.imgur.com/up5ROxT.png)
 
-#### 8.                  Visão de Implementação
+#### 6.                  Visão de Implementação
 
-##### 8.1              Camadas
+###### 6.1 _Model_
 
-Foram elaborados dois diagramas de classes, apenas para as camadas _Model_ e _DAO_.
-###### 8.2.1 _Model_
-![Imgur](http://i.imgur.com/V9n1YIR.png)
+###### Pacote Model - Geral
+![Diagrama-model-geral-4-iteracao](http://i.imgur.com/cW9bFPw.png)
 
-###### 8.2.2 _DAO_
+###### Pacote Model - Específico
+![Diagrama-de-Model-Iteração-6](http://imgur.com/A0AVgj2.png)
+
+###### 6.2 _DAO_
 
 ![Imgur](http://i.imgur.com/QO3Orx2.png)
 
+###### 6.3 _View_
 
+A modelagem das classes da camada de View destacam o uso dos Padrões de Projeto **_Decorator_** e **_Template_** **_Method_**.
 
+![Diagrama-de-View-Iteração-4](http://i.imgur.com/6NBeU5v.png)
 
+###### 6.4 _Controller_
 
+A modelagem seguinte apresenta uma solução utilizando uma indireção aplicada com o padrão **_Template_** **_Method_** em uma herança incompleta para as classes responsáveis pela matrícula do aluno em curso.
+
+![Diagrama-controller-4-iteracao](http://i.imgur.com/55uFgDc.png)
+
+#### 7.    Visão de dados
+
+### Modelo conceitual
+
+![der-6](http://imgur.com/mrvwQB1.png)
+
+### Modelo lógico
+
+![de-6](http://imgur.com/zqt51j4.png)
