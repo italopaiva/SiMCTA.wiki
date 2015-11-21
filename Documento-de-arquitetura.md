@@ -10,6 +10,7 @@ Data|Versão|Descrição|Autor
 06/09/2015|1.0|Criação do documento|Emilie Morais
 26/09/2015|1.5|Atualização da definição da arquitetura e diagramas de classes| Ítalo Paiva
 21/11/2015|2.0|Atualização do documento | Ítalo Paiva
+21/11/2015|2.1|Ajustes no textos do documento e na seção de casos de uso| Emilie Morais
 
 
 #### 1.                  Introdução
