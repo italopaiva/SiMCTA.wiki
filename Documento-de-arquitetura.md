@@ -13,6 +13,7 @@ Data|Versão|Descrição|Autor
 21/11/2015|2.0|Atualização do documento | Ítalo Paiva
 21/11/2015|2.0|Ajustes no textos do documento e na seção de casos de uso| Emilie Morais
 21/11/2015|2.0|Atualização da seção da Visão Lógica | Ítalo Paiva
+21/11/2015|2.0|Atualização da seção da Visão de Implantação | Ítalo Paiva
 
 #### 1.                  Introdução
 Esse documento apresenta uma visão acerca da arquitetura de software utilizada para o desenvolvimento do SiMCTA.
