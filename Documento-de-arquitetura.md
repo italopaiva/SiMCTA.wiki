@@ -20,9 +20,9 @@ A finalidade do documento de arquitetura é apresentar uma visão acerca da arqu
 Esse documento trata de elementos arquiteturais e leva em consideração as especificações do casos de uso e o diagrama de classes.
 	
 ##### 1.3               Referências
-[Casos de Uso](Iteração-6#casos-de-uso)
+[Casos de Uso](Requisitos-e-rastreabilidade)
 
-[Diagrama de Classes](Diagrama-de-Classes-6)
+[Diagrama de Classes](Diagrama-de-Classe-Iteração-6)
 
 ##### 1.4               Visão Geral
 
