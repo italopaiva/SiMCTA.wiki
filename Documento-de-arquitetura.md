@@ -80,10 +80,15 @@ A visão de implementação está dividida em pacotes de acordo com as camadas e
 
 ###### 6.1 _Model_
 
+Na camada de _Model_ foram diagramadas duas visões, uma visão geral apresentando apenas os nomes das classes que compõem a camada e uma visão específica sendo representada pelo diagrama de classes.
+
 ###### Pacote Model - Geral
+Na visão geral do pacote estão representadas as classes do domínio.
+
 ![Diagrama-model-geral-4-iteracao](http://i.imgur.com/cW9bFPw.png)
 
 ###### Pacote Model - Específico
+Na visão específica do pacote está representado o diagrama de classes do sistema.
 ![Diagrama-de-Model-Iteração-6](http://imgur.com/A0AVgj2.png)
 
 ###### 6.2 _DAO_
