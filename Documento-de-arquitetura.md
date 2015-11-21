@@ -113,10 +113,15 @@ A modelagem seguinte apresenta uma solução utilizando uma indireção aplicada
 
 #### 7.    Visão de dados
 
-### Modelo conceitual
+Na visão de dados são apresentados os dois modelos que representam as entidades e relacionamentos no banco de dados. 
+
+##### Modelo conceitual
+
+No modelo conceitual é apresentado o Diagrama Entidade-Relacionamento.
 
 ![der-6](http://imgur.com/mrvwQB1.png)
 
-### Modelo lógico
+##### Modelo lógico
 
+No modelo lógico é apresentado o diagrama de esquema do banco de dados.
 ![de-6](http://imgur.com/zqt51j4.png)
