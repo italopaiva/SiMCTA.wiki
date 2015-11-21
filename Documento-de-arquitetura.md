@@ -20,9 +20,9 @@ A finalidade do documento de arquitetura é apresentar uma visão acerca da arqu
 Esse documento trata de elementos arquiteturais e leva em consideração as especificações do casos de uso e o diagrama de classes.
 	
 ##### 1.3               Referências
-[Casos de Uso](Iteração-1#casos-de-uso)
+[Casos de Uso](Iteração-6#casos-de-uso)
 
-[Diagrama de Classes](Diagrama-de-Classes-1)
+[Diagrama de Classes](Diagrama-de-Classes-6)
 
 ##### 1.4               Visão Geral
 
@@ -30,14 +30,13 @@ Nesse documento é apresentada a representação da arquitetura, suas metas e re
 
 #### 2.                  Representação da Arquitetura
 
-
 Para o SiMCTA a arquitetura proposta é a de quatro camadas, sendo: _Model, View, Controller_ e _DAO_. 
 
 A camada _Model_ é responsável por estabelecer o domínio da aplicação na solução proposta, contendo as regras de negócio inerentes ao contexto. Ela se comunica diretamente apenas com as camadas _Controller_ e _DAO_.
 
-A camada _Controller_ é responsável por processar as informações provenientes da _View_, ou seja, solicitadas pelo usuário, controlando o fluxo da aplicação e utilizando ou alterando dados da _Model_. Essa camada também estabelece comunicação com o banco de dados por intermédio da camada _DAO_.
+A camada _Controller_ é responsável por processar as informações provenientes da _View_, ou seja, informações solicitadas pelo usuário, controlando o fluxo da aplicação e utilizando ou alterando dados da _Model_. Essa camada também estabelece comunicação com o banco de dados por intermédio da camada _DAO_.
 
-Dessa forma, a camada _DAO_ (Data Access Object) é responsável por comunicar diretamente com o banco de dados. Na imagem abaixo pode ser vista a estrutura de comunicação estabelecida entre as camadas.
+Dessa forma, a camada _DAO (Data Access Object)_ é responsável por realizar a persistência no banco de dados. Na imagem abaixo pode ser vista a estrutura de comunicação estabelecida entre as camadas.
  
 ![arquitetura](http://i.imgur.com/hJJkSJH.png)
 
@@ -48,23 +47,19 @@ A arquitetura escolhida permite ao sistema uma maior modularização, facilitand
 O sistema deve ser implementado utilizando a linguagem Java e o banco de dados MySQL.
 
 #### 4.                  Visão de Casos de Uso
-Os casos de uso selecionados para a definição da arquitetura foram os casos de uso alocados para a 
-[1ª iteração](Iteração-1) e [2ª iteração](Iteração-2) do projeto.
 
-ID|Caso de Uso
----|---------------------
-UC01| Cadastrar Curso
-UC02| Alterar Curso
-UC03| Consultar Curso
-UC04| Alterar Status do Curso
-UC05| Cadastrar pacote
-UC06| Alterar pacote
-UC07| Consultar pacote
-UC08| Alterar Status do Pacote
+Os casos de uso relevantes para a arquitetura são:
 
+[uc-cadastrar-pacote](UC05---Cadastrar-pacote)
+[uc-cadastrar-curso](UC01---Cadastrar-curso)
+[uc-abrir-turma](UC19---Abrir-turma)
+[uc-matricular-aluno](UC09---Matricular-aluno)
+[uc-matricular-aluno-na-turma](UC21---Matricular-alunos-na-turma)
+
+![diagrama-caso-uso-arquitetura](http://i.imgur.com/QV1TCea.png)
 
 ##### 4.1               Realizações de Casos de Uso
-Os [diagramas de sequência](Diagramas-de-sequência-para-a-iteração-1) dos casos de uso permitem a visualização do comportamento da comunicação entre as camadas.
+Os [diagramas de sequência](Diagramas-de-sequência-para-a-iteração-6) dos casos de uso permitem a visualização do comportamento da comunicação entre as camadas.
 
 #### 5.                  Visão Lógica
 
@@ -76,6 +71,8 @@ Para a arquitetura definida os pacotes devem ser estruturados conforme a imagem 
 ![Imgur](http://i.imgur.com/up5ROxT.png)
 
 #### 6.                  Visão de Implementação
+
+A visão de implementação está dividida em pacotes de acordo com as camadas estabelecidas.
 
 ###### 6.1 _Model_
 
