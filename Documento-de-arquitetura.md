@@ -50,10 +50,11 @@ O sistema deve ser implementado utilizando a linguagem Java e o banco de dados M
 
 Os casos de uso relevantes para a arquitetura são:
 
-[uc-cadastrar-pacote](UC05---Cadastrar-pacote)
 [uc-cadastrar-curso](UC01---Cadastrar-curso)
+
+[uc-cadastrar-pacote](UC05---Cadastrar-pacote)
+
 [uc-abrir-turma](UC19---Abrir-turma)
-[uc-matricular-aluno](UC09---Matricular-aluno)
 [uc-matricular-aluno-na-turma](UC21---Matricular-alunos-na-turma)
 
 ![diagrama-caso-uso-arquitetura](http://i.imgur.com/QV1TCea.png)
