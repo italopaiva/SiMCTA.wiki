@@ -74,6 +74,8 @@ Os [diagramas de sequência](Diagramas-de-sequência-para-a-iteração-6) dos ca
 O usuário estabelece comunicação com a _View_, a qual requisita algum tipo de ação do sistema, assim a _View_ solicita para a _Controller_ a ação requerida. A _Controller_ processa as informações
 através da comunicação com a _Model_ e com a _DAO_, esta que se comunica com o banco de dados, e retorna o resultado para a _View_ apresentando para o usuário.
 
+##### 5.1               Responsabilidades por camada
+
 A camada _View_ deve conter apenas as classes responsáveis pelos componentes gráficos e visuais de interação com o usuário. As classes desta camada só se comunicam com as classes da camada _Controller_, enviando requisições, e com as classes do pacote _Datatype_ para a criação de tipos de dados simples.
 
 A camada _Controller_ contém as classes responsáveis por receber as requisições das classes da _View_ e para se comunicar com as classes das camadas _Model_ e _DAO_. Esta camada pode se comunicar com todas as classes das outras camadas, de modo estabelecer o fluxo da aplicação.
@@ -82,7 +84,7 @@ A camada _Model_ contém as classes que representam o domínio da aplicação, c
 
 A camada de _DAO_ contém as classes de comunicação com o banco de dados para a persistência e recuperação dos dados. As classes desta camada podem se comunicar com as classes da camada _Controller_, devolvendo status de operações ou resultados de consultas, e com as classes da camada _Model_ para criar os objetos que serão retornados em consultas.
 
-##### 5.1               Visão Geral
+##### 5.2               Visão Geral
 
 A imagem abaixo exemplifica as comunicações entre as camadas elucidadas acima.
 
