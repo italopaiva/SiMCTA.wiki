@@ -41,3 +41,8 @@
 |-------|--------------|
 |01|Teste do UC02|
 
+
+###### Métricas
+
+[Métricas da Iteração 1](Métricas-iteração-1)
+
