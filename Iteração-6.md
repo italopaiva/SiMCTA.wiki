@@ -28,6 +28,10 @@
 
 [UC22 - Fechar turma](UC22---Fechar-turma)
 
+[UC23 - Alterar senha do diretor](UC23---Alterar-senha-do-diretor)
+
+[UC24 - Alterar notas e faltas dos alunos da turma](UC24---Alterar-notas-e-faltas)
+
 #### Finalizar casos de uso em débito
 [UC18 - Abrir turma](UC18---Abrir-turma)
 
