@@ -41,7 +41,7 @@ Ator | Sistema
 3. Informa a senha e confirma.|
  | 4. Valida a senha informada. [\[RN28\]](Regras-de-negócio#autentica%C3%A7%C3%A3o-do-diretor)[FE01]
  | 5. Apresenta os campos "Senha atual" e "Nova senha" para preenchimento.
-6. Preenche os dados e solicita a alteração da senha.
+6. Preenche os dados e solicita a alteração da senha.|
  | 7. Valida a senha atual e atualiza a senha. [\[RN28\]](Regras-de-negócio#autentica%C3%A7%C3%A3o-do-diretor)[FE02]
  | 8. Informa que a senha foi alterada com sucesso. 
 
