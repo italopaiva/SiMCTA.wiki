@@ -51,3 +51,7 @@
 |02|UC13|
 |03|UC17|
 |04|Finalização da aplicação do padrão Decorator|
+
+###### Métricas
+
+[Métricas Iteração 4](Métricas-iteração-4)
