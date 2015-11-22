@@ -40,7 +40,7 @@ Ator | Sistema
  | 2. Apresenta os dados da turma.
 3. Seleciona a opção que permite alterar as notas e faltas dos alunos da turma. | 
  | 4. Apresenta os alunos daquela turma e suas notas e faltas.
-5. Altera as notas e/ou faltas do aluno desejado. [\[RN22\]\[RN23\]\[RN24\]\[RN25\]](Regras-de-negócio#situa%C3%A7%C3%A3o-acad%C3%AAmica-do-aluno)|
+5. Altera as notas e/ou faltas do aluno desejado. [\[RN22\]\[RN23\]\[RN24\]\[RN25\]](Regras-de-negócio#situa%C3%A7%C3%A3o-acad%C3%AAmica-do-aluno) [\[FE01\]](UC22---Fechar-turma#42-fluxo-de-exce%C3%A7%C3%A3o)|
  | 6. Atualiza os dados da situação acadêmica dos alunos da turma.
  | 7. Informa que a atualização foi feita com sucesso com sucesso.
 
