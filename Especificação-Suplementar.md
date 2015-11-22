@@ -53,7 +53,7 @@ Wiki. Wikipédia. Disponível em: <https://pt.wikipedia.org/wiki/Wiki>. Acessado
 ROGERS, Y.; SHARP, H.; PREECE, J. Design de interação: além da interação humano-computador. 3ª edição. Porto Alegre: Bookman, 2013. 600p.
 
 ##### 1.5 Visão Geral
-Este documento está estruturado em forma de seções enumerados em ordem crescente que abordam, cada uma, a partir do item 2 um requisito específico do sistema. Desta forma, nas seções 2, 3, 4, 5 e 6, são apresentados os requisitos referentes a Funcionalidade, Usabilidade, Confiabilidade, Desempenho e Suportabilidade, respectivamente. Já a seção 7 elenca as Restrições de Design e a seção 8, os Requisitos de Sistema de Ajuda. Nas últimas seções são descritos, em sequência, da seção 9 a 11, os requisitos associados a Interfaces, Observações Legais e Direitos Autorais, e, por fim, Padrões Aplicáveis.
+Este documento está estruturado em forma de seções enumerados em ordem crescente que abordam, cada uma, a partir do item 2 um requisito específico do sistema. Desta forma, nas seções 2, 3, 4, 5 e 6, são apresentados os requisitos referentes a Funcionalidade, Usabilidade e Suportabilidade, respectivamente. Já a seção 5 elenca as Restrições de Design e a seção 6, os Requisitos de Sistema de Ajuda. Nas últimas seções são descritos, em sequência, da seção 7 a 9, os requisitos associados a Interfaces, Observações Legais e Direitos Autorais, e, por fim, Padrões Aplicáveis.
 
 #### 2. Funcionalidade
 
@@ -101,32 +101,32 @@ Para a realização dos testes unitários será utilizado o framework JUnit, ver
 
 O controle das versões do código fonte e de toda documentação do sistema será realizado por meio da ferramenta GitHub. No caso da documentação será utilizada a própria Wiki do GitHub.
 
-##### 6.5               Restrições de Design e Arquitetura
+##### 5.5               Restrições de Design e Arquitetura
 O sistema será desenvolvido sob o paradigma orientado a objetos.
 
-#### 7.                  Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
+#### 6.                  Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
 O sistema deve fornecer pelo menos um documento em formato de texto, .pdf, para orientar os usuários na utilização do sistema em operações mais complexas.
 
-#### 8.             Interfaces
+#### 7.             Interfaces
 
-##### 8.1            Interfaces de Usuário
+##### 7.1            Interfaces de Usuário
 A iteração do usuário com o sistema se dará por meio de uma janela padrão a ser exibida no monitor de vídeo, por meio da qual o usuário poderá realizar as funcionalidades disponíveis no sistema, visualizando e inserindo dados. E, em alguns casos, serão acionadas pequenas janelas de alertas, avisos e pedidos de confirmação, para orientar o usuário no uso do sistema.
 
-##### 8.2            Interfaces de Hardware
+##### 7.2            Interfaces de Hardware
 * Monitor de vídeo;
 * Teclado;
 * Mouse;
 * Impressora.
 
-##### 8.3            Interfaces de Software
+##### 7.3            Interfaces de Software
 Não haverá interfaces de software com outros componentes.
 
-##### 8.4            Interfaces de Comunicações
+##### 7.4            Interfaces de Comunicações
 Caso o SGBD MySQL esteja hospedado em um outro computador ou servidor diferente ao da aplicação, as configurações de endereço e porta deverão ser alteradas manualmente, de acordo com os dados desse outro computador.
 
-#### 9.             Observações Legais, de Direitos Autorais etc
+#### 8.             Observações Legais, de Direitos Autorais etc
 É necessário manter a confidencialidade dos dados dos alunos da escola sob pena de responsabilidade pela divulgação de informações.
 
-#### 10.             Padrões Aplicáveis
-##### 10.1            Compatibilidade com o sistema operacional
+#### 9.             Padrões Aplicáveis
+##### 9.1            Compatibilidade com o sistema operacional
 É esperado que o sistema seja compatível com o sistema operacional Windows XP ou superior.
