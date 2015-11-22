@@ -45,11 +45,13 @@ Na imagem abaixo pode ser vista a estrutura de comunicação estabelecida entre 
 
 ![arquitetura](http://i.imgur.com/hJJkSJH.png)
 
-#### 3.                  Metas e Restrições de Arquitetura
+#### 3.                  Metas, Restrições e Decisões Arquiteturais
 
 A arquitetura escolhida permite ao sistema uma maior modularização, facilitando a manutenção do software e a integração com futuros módulos previstos.
 
 O sistema deve ser implementado utilizando a linguagem Java e o banco de dados MySQL.
+
+As decisões arquiteturais críticas foram documentas como [Memórias Técnicas](Memórias-técnicas).
 
 #### 4.                  Visão de Casos de Uso
 
