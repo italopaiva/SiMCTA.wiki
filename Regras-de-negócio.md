@@ -131,3 +131,8 @@ Campo| Formato| Obrigatoriedade| Valor
 Número de faltas|Número|Sim| Padrão: 00
 Nota|Número|Sim| Padrão 00,0 
 Situação| Texto | Sim | Padrão: AAAAAA (Ex: APROVADO)
+
+##### Autenticação do diretor
+ID| Descrição
+-----|----------------------------------------------------------------
+RN28| A autenticação do diretor deve ser feita mediante uma senha pessoal de 4 a 10 caracteres.
