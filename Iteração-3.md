@@ -45,3 +45,6 @@
 |04|UC11|
 |05|UC12|
 |06|UC13|
+
+###### Métricas
+[Métricas Iteração 3](Métricas-iteração-3)
