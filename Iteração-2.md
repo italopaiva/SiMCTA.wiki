@@ -39,3 +39,7 @@
 |01|UC06|
 |02|UC07|
 |03|UC08|
+
+###### Métricas
+
+[Métricas Iteração 2](Métricas-iteração-2)
