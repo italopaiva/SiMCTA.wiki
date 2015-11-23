@@ -103,7 +103,7 @@ Iteração|Casos de Uso|Objetivos|Data de início|Data de Fim
 3|UC09 UC10 UC11 UC12 UC13|Refinar os artefatos da fase de Concepção e Elaboração, Produzir incremento de software e Integrar incremento de software| 28/09 | 11/10
 4|UC14 UC15 UC16 UC17|Refinar os artefatos da fase de Concepção e Elaboração, Produzir incremento de software e Integrar incremento de software e finalizar a Release 1| 12/10 | 25/10
 5|UC18 UC19 UC20|Refinar os artefatos da fase de Concepção e Elaboração, Produzir incremento de software, Integrar incremento de software e Preparar para implantação| 26/10 | 08/11
-5|UC21 UC22|Finalizar os artefatos da fase de Concepção e Elaboração, Produzir incremento de software, Integrar incremento de software e Realizar a implantação| 09/11 | 22/11
+5|UC21 UC22 UC23 UC24|Finalizar os artefatos da fase de Concepção e Elaboração, Produzir incremento de software, Integrar incremento de software e Realizar a implantação| 09/11 | 22/11
 
 ##### 4.2.2     Releases     
 
