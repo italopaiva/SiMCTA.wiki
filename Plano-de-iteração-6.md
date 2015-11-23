@@ -34,7 +34,7 @@ O plano está organizado nos seguintes aspectos:
 
 
 #### 2.                  Plano
-![Cronograma](http://i.imgur.com/xVToQjl.png)
+![Cronograma](http://i.imgur.com/d551RuH.png)
 
 #### 3.                  Recursos
 Serão utilizados todos os recursos alocados para o projeto, definidos no  [Plano de Desenvolvimento de Software](https://github.com/italopaiva/SiMCTA/wiki/Plano-de-Desenvolvimento-de-Software).
