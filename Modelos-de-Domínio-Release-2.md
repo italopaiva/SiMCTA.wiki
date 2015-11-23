@@ -18,4 +18,4 @@
 ![Modelo-de-domínio-5ª-Iteração](http://i.imgur.com/AE4yvzT.png)
 
 ##6ª Iteração
-![modelo-dominio-6-iteracao](http://i.imgur.com/QwKaoqD.png)
+![Modelo-de-domínio-6ª-Iteração](http://i.imgur.com/AE4yvzT.png)
