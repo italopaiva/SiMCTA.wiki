@@ -32,14 +32,16 @@
 
 [UC24 - Alterar notas e faltas dos alunos da turma](UC24---Alterar-notas-e-faltas)
 
-#### Finalizar casos de uso em débito
+#### Finalizar casos de uso em débito da iteração anterior ([5ª Iteração](Iteração-5))
+
+[UC10 - Alterar aluno](UC10---Alterar-aluno)
+
+[UC13 - Matricular aluno em novo curso](UC13---Matricular-aluno-em-novo-curso)
+
 [UC18 - Abrir turma](UC18---Abrir-turma)
 
 [UC20 - Consultar turma](UC20---Consultar-turma)
 
-[UC13 - Matricular aluno em novo curso](UC13---Matricular-aluno-em-novo-curso)
-
 #### Preparar implantação
 
 #### Fim da iteração
-
