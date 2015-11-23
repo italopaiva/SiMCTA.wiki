@@ -44,7 +44,8 @@
 
 #### Preparar implantação
 
->>[Estrutura de implantação](Documento-de-arquitetura-#visaoimplata38kação)
+>>[Estrutura de implantação](Documento-de-arquitetura#8---vis%C3%A3o-de-implanta%C3%A7%C3%A3o)
+
 >>[Manual de Usuário](https://drive.google.com/file/d/0B28JW3Vcm0jLdG5ZektyTkc1RTQ/view?usp=sharing)
 
 #### Fim da iteração
