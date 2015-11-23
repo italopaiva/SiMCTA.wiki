@@ -27,6 +27,8 @@
 
 >> [1ª Release](Release-1)
 
+>> [2ª Release](Release-2)
+
 >**Iterações**
 
 >> [1ª Iteração](Iteração-1)
