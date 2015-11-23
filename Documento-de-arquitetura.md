@@ -109,7 +109,7 @@ Na visão geral do pacote está representada uma classe genérica criada para o 
 ![Diagrama-model-geral-4-iteracao](http://i.imgur.com/cW9bFPw.png)
 
 ###### Pacote Model - Específico
-Na visão específica do pacote está representado o diagrama de classes do sistema. Nesta camada foi utilizada uma **__Indireção__** com a **_Invenção Pura_** das classes _Service_ e _ServiceItem_, que não faziam parte do domínio mas foram criadas para aliviar outras classes e facilitar a implementação. Foram utilizados os padrões **_Composite_** para representar a relação Todo-Parte entre Pacote e cursos, e **_Strategy_** para definir as diferentes estratégias para se calcular a duração de um pacote e de um curso.
+Na visão específica do pacote está representado o diagrama de classes do sistema. Nesta camada foi utilizada uma **__Indireção__** com a **_Invenção Pura_** das classes _Service_ e _ServiceItem_, que não faziam parte do domínio mas foram criadas para aliviar outras classes e facilitar a implementação. Foram utilizados os padrões **_Composite_** para representar a relação Todo-Parte entre Pacote e cursos.
 
 ![Diagrama-de-Model-Iteração-6](http://imgur.com/A0AVgj2.png)
 
