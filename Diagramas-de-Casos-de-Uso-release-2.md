@@ -21,6 +21,6 @@
 ![UseCase3](http://imgur.com/55faeDB.png)
 
 ##6ª Iteração
-![UseCase3](http://imgur.com/Xm9QhwG.png)
+![UseCase3](http://imgur.com/8XW8B8j.png)
 
 
