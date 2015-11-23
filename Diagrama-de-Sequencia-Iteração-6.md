@@ -46,6 +46,10 @@
 
 ![diagrama-sequencia-uc12](http://i.imgur.com/GIA4gAP.png)
 
+### [UC13 - Matricular aluno em novo curso](UC13--Matricular aluno em novo curso)
+
+![diagrama-sequencia-uc13](http://i.imgur.com/slE9ubu.png)
+
 ### [UC14 - Cadastrar Professor](UC14--Cadastrar-Professor)
 
 ![diagrama-sequencia-uc14](http://imgur.com/kcd8bOz.png)
