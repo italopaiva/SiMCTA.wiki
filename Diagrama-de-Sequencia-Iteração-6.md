@@ -76,6 +76,10 @@
 
 ![diagrama-sequencia-uc19](http://i.imgur.com/XDoP4NN.png)
 
+### [UC20 - Consultar turma](UC20---Consultar-turma)
+
+![diagrama-sequencia-uc20](http://i.imgur.com/lxdWAyW.png)
+
 ### [UC21 - Matricular alunos na turma](UC21---Matricular-alunos-na-turma)
 
 ![diagrama-sequencia-uc21](http://i.imgur.com/if317y0.png)
