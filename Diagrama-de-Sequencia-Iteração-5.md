@@ -75,3 +75,7 @@
 ### [UC19 - Alterar turma](UC19---Alterar-turma)
 
 ![diagrama-sequencia-uc19](http://i.imgur.com/XDoP4NN.png)
+
+### [UC20 - Consultar turma](UC20---Consultar-turma)
+
+![diagrama-sequencia-uc20](http://i.imgur.com/lxdWAyW.png)
