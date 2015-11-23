@@ -43,5 +43,6 @@
 [UC20 - Consultar turma](UC20---Consultar-turma)
 
 #### Preparar implantação
+>>[Manual de Usuário](https://drive.google.com/file/d/0B28JW3Vcm0jLdG5ZektyTkc1RTQ/view?usp=sharing)
 
 #### Fim da iteração
