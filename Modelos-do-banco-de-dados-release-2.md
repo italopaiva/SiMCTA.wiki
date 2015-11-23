@@ -19,4 +19,4 @@
 ##6ª Iteração
 ![DER-4ªiteração](http://imgur.com/mrvwQB1.png)
 
-**Observações:** Para visualização dos modelos lógicos acessar as iterações. ([1ª](Iteração-1),[2ª](Iteração-2),[3ª](Iteração-3),[4ª](Iteração-4), [5ª](Iteração-5),[6ª](Iteração-6).
+**Observações:** Para visualização dos modelos lógicos acessar as iterações. ([1ª](Iteração-1),[2ª](Iteração-2),[3ª](Iteração-3),[4ª](Iteração-4), [5ª](Iteração-5),[6ª](Iteração-6)).
