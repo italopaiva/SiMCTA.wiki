@@ -1,0 +1,1 @@
+![Modelo-de-domínio-5ª-Iteração](http://i.imgur.com/AE4yvzT.png)
