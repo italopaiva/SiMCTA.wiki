@@ -15,7 +15,7 @@
 # Release 2
 
 ##5ª Iteração
-![Modelo-de-domínio-5ª-Iteração](http://i.imgur.com/AE4yvzT.png)
+![Modelo-de-domínio-5ª-Iteração]((http://i.imgur.com/jLrXT9b.png)
 
 ##6ª Iteração
 ![Modelo-de-domínio-6ª-Iteração](http://i.imgur.com/AE4yvzT.png)
