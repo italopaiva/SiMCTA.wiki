@@ -33,7 +33,7 @@ Os requisitos estão organizados seguindo a seguinte rastreabilidade:
      * Consultar professor
      * Alterar Status do professor
 
-3. *Gerenciar os cursos existentes*
+3. *Gerenciar os serviços existentes*
 
   * **Gerenciamento dos cursos**
      * Cadastrar curso
