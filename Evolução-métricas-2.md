@@ -29,5 +29,3 @@ As métricas foram rodadas a cada iteração, aqui serão mostradas apenas a evo
 ##Iteração 5
 ![it1-sistema](http://i.imgur.com/jXktFgN.png)
 
-##Iteração 6
-
