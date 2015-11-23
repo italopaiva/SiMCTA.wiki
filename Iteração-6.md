@@ -9,13 +9,13 @@
 
 [Plano de Iteração](Plano-de-iteração-6)
 
-[Modelos de banco de dados](Modelos-do-banco-de-dados-6ª-iteração)
+[Modelos de Banco de Dados](Modelos-do-banco-de-dados-6ª-iteração)
 
 [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso-iteração-6)
 
-[Casos de teste](Casos-de-teste-da-6ª-iteração)
+[Casos de Teste](Casos-de-teste-da-6ª-iteração)
 
-[Modelo de domínio](Modelo-de-domínio-6-iteração)
+[Modelo de Domínio](Modelo-de-domínio-6-iteração)
 
 [Diagrama de Classe](Diagrama-de-Classe-Iteração-6)
 
