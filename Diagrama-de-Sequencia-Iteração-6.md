@@ -79,3 +79,7 @@
 ### [UC22 - Fechar turma](UC22---Fechar-turma)
 
 ![diagrama-sequencia-uc22](http://imgur.com/BevdUdr.png)
+
+### [UC24 - Alterar notas e faltas dos alunos da turma](UC24---Alterar-notas-e-faltas)
+
+![diagrama-sequencia-uc22](http://i.imgur.com/mV6j3G7.png)
