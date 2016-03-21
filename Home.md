@@ -44,7 +44,7 @@
 
 Membro|Usuário no git
 ------------ | -------------
-Emilie Morais|[@Emiliemorais](https://github.com/Emiliemorais)
-Edson Gomes|[@edinhogomes](https://github.com/edinhogomes)
-Hugo Martins|[@hugomartins013](https://github.com/hugomartins013)
-Ítalo Paiva|[@italopaiva](https://github.com/italopaiva)
+Filipe Ribeiro|[@filiperibeiro77](https://github.com/filiperibeiro77)
+Leandro Alves|[@leandrokanis](https://github.com/leandrokanis)
+Ruan Donato|[@ruandonato](https://github.com/ruandonato)
+Victor Fernandes|[@victorhmf](https://github.com/victorhmf)
